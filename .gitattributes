@@ -1,0 +1,10 @@
+# 纯文本统一按 LF 存进仓库，工作区按各平台习惯检出
+* text=auto
+*.dll binary
+*.exe binary
+*.ico binary
+*.txt text eol=lf
+*.md text eol=lf
+*.cs text eol=lf
+*.csproj text eol=lf
+*.iss text eol=lf

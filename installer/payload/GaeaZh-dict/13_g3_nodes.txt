@@ -1,0 +1,836 @@
+# Gaea 3 节点名 / 属性名 / 枚举取值（由 Gaea 3.0.0.3000 的 Gaea.Nodes.dll 反射与 Humanize 结果生成）
+Accentuation	强调
+ACES 2.0 (Gaea Default)	ACES 2.0（Gaea 默认）
+Adaptive Target Vertices	自适应目标顶点数
+Adaptive target vertices	自适应目标顶点数
+Add input	添加输入
+Added	已添加
+Adhered Snow Mass	附着雪量
+Aggressive mode	激进模式
+Air density	空气密度
+Allow unclamped	允许超限
+Alternate snowfall	交替降雪
+Alternate style	交替样式
+Altitude bias	海拔偏置
+Altitude falloff	海拔衰减
+Ambient color	环境色
+Ambient intensity	环境光强度
+Ambient light	环境光
+Ambient occlusion	环境光遮蔽
+Amount multiplier	强度倍数
+Angular	角度
+Angular diameter	角直径
+Angular jitter	角度抖动
+Animation speed	动画速度
+Anisotropy Azimuth	各向异性方位角
+Anisotropy azimuth	各向异性方位角
+AO Quality	环境光遮蔽质量
+Apply tilt	应用倾斜
+Arc	弧线
+Arc Start	弧线起点
+Arc start	弧线起点
+Arc Sweep	弧线扫掠
+Arc sweep	弧线扫掠
+Area effect	范围效果
+Artistic control	艺术控制
+Aspect Ratio	宽高比
+Aspect ratio	宽高比
+Author	作者
+Auto octaves	自动倍频
+Autolevel channels	自动色阶通道
+Automatic colors	自动配色
+Automatic size	自动尺寸
+Avoid trees	避开树木
+Balance Slope	平衡坡度
+Balance slope	平衡坡度
+Base Elevation	基准海拔
+Base Height Kilometers	基准高度（千米）
+Base height kilometers	基准高度（千米）
+Base Height Meters	基准高度（米）
+Base height meters	基准高度（米）
+Base Height Normalized	基准高度（归一化）
+Base height normalized	基准高度（归一化）
+Base level	基准高度
+Basin	盆地
+Bed Load Discharge Amount	推移质输沙量
+Bed load discharge amount	推移质输沙量
+Bed Load Discharge Angle	推移质输沙角
+Bed load discharge angle	推移质输沙角
+Bevel	倒角
+Bias angle	偏置角度
+Bias type	偏置类型
+Blend 2	混合 2
+Blend 3	混合 3
+Blend 4	混合 4
+Blend 5	混合 5
+Blend 6	混合 6
+Blend 7	混合 7
+Blend 8	混合 8
+Blend layers	混合图层
+Blend mode	混合模式
+Blend with Previous	与上一项混合
+Blob	团块
+Boundary thickness	边界厚度
+Breakage count	破碎数量
+Broad	宽泛
+Bucket size	分组大小
+CAJ clustering	CAJ 聚类
+Candidates in Thousands	候选数（千）
+Canopy	树冠
+Capsule	胶囊
+Capsule Length	胶囊长度
+Capsule length	胶囊长度
+Capture	捕获
+Capture Gradient	捕获渐变
+Center	中心
+Center pivot	中心轴点
+Channel depth	河道深度
+Channel width	河道宽度
+Clamp product	钳制乘积
+Clearing Amount	空地数量
+Clearing amount	空地数量
+Clearing Size	空地大小
+Clearing size	空地大小
+Clearing Softness	空地柔和度
+Clearing softness	空地柔和度
+Clearings	空地
+Cliffs	悬崖
+Clip mode	裁剪模式
+Clover	三叶草
+Coarse Sediments Discharge Amount	粗颗粒输沙量
+Coarse sediments discharge amount	粗颗粒输沙量
+Coarse Sediments Discharge Angle	粗颗粒输沙角
+Coarse sediments discharge angle	粗颗粒输沙角
+Coast Distance	海岸距离
+Coast distance	海岸距离
+Coastal erosion	海岸侵蚀
+Cohesion	黏聚力
+Color bias	颜色偏置
+Color by ID	按 ID 着色
+Color hold	颜色保持
+Color Management	色彩管理
+Color Management is only availabe with EXR.	色彩管理仅在 EXR 下可用。
+Color Production	色彩生成
+Color Source	颜色源
+Color source	颜色源
+Color Space	色彩空间
+Color Variation	颜色变化
+ColorGrade	色彩分级
+Comparison	比较
+Compensate height	补偿高度
+Composite	合成
+Config Source	配置源
+Config source	配置源
+Connect a color map to get more options.	连接颜色贴图以获得更多选项。
+Connect a Point Cloud node to this node's Output to save headwater positions as a point cloud.	将点云节点连接到本节点的输出，可将源头位置保存为点云。
+Construction	建造
+Construction Layers	建造图层
+Construction layers	建造图层
+Contour Phase	等高线相位
+Contour phase	等高线相位
+Contour Spacing	等高线间距
+Contour spacing	等高线间距
+Contour thickness	等高线粗细
+Convexity Bias	凸度偏置
+Convexity bias	凸度偏置
+Coordinate axes jitter	坐标轴抖动
+Corner angle	转角度数
+Correlation	相关性
+Cosine	余弦
+Crater Depth	陨石坑深度
+Crater depth	陨石坑深度
+Create Hashmap	创建哈希映射
+Create hashmap	创建哈希映射
+Create normals	生成法线
+Crop to square	裁剪为正方形
+Cross Thickness	十字粗细
+Cross thickness	十字粗细
+Crown Size	冠幅尺寸
+Crown size	冠幅尺寸
+Crumble Depth	崩塌深度
+Crumble depth	崩塌深度
+Crumble Strength	崩塌强度
+Crumble strength	崩塌强度
+Curve spline	曲线样条
+Custom Config	自定义配置
+Custom config	自定义配置
+Custom Destination Space	自定义目标色彩空间
+Custom destination space	自定义目标色彩空间
+Custom Display	自定义显示
+Custom display	自定义显示
+Custom Node	自定义节点
+Custom node	自定义节点
+Custom Port	自定义端口
+Custom port	自定义端口
+Custom Source Space	自定义源色彩空间
+Custom source space	自定义源色彩空间
+Custom View	自定义视图
+Custom view	自定义视图
+CutNoise	切割噪波
+Debris amount	碎石量
+Debris Size	碎石尺寸
+Debris size	碎石尺寸
+Default value	默认值
+Deformation	形变
+Density Cutoff	密度截止
+Density Variation	密度变化
+Density variation	密度变化
+Deposition boost	沉积增强
+Deposits 2	沉积 2
+Destination Space	目标色彩空间
+Destination space	目标色彩空间
+Detail Scale	细节尺度
+Detail sensitivity	细节敏感度
+Detail size	细节尺寸
+Detail warp	细节扭曲
+DetectEdges	边缘检测
+Diagonal breakage	对角破碎
+Diagonal breakage direction	对角破碎方向
+Diamond	菱形
+Direct light	直射光
+Directional precipitation	定向降水
+Discard Alternate	丢弃备选输入
+Discard alternate	丢弃备选输入
+Dispersion	色散
+Displacement	置换
+Display View	显示视图
+DisplayView	显示视图
+Distance function	距离函数
+Distance metric	距离度量
+Distance to Edge	到边缘距离
+Dome	穹顶
+Dont resize textures	不缩放纹理
+Dot size	点尺寸
+Draft Quality	草稿质量
+Draft quality	草稿质量
+Draw Rivers	绘制河流
+Draw rivers	绘制河流
+Draw Road	绘制道路
+Draw road	绘制道路
+Drop to floor	落到地面
+Dummy	占位
+Dunes	沙丘
+Edge behaviour	边缘行为
+Edge Power	边缘幂次
+Edge power	边缘幂次
+Edge Profile	边缘轮廓
+Edge profile	边缘轮廓
+Edge Smoothing	边缘平滑
+Edge Softness	边缘柔和度
+Edge softness	边缘柔和度
+Edit mode	编辑模式
+Ellipse	椭圆
+Emission	发射
+Enforce linear gamma	强制线性伽马
+Enforce quantization	强制量化
+Enhance b	增强蓝
+Enhance g	增强绿
+Enhance r	增强红
+Equalize gradient	均衡渐变
+Erosion 1	侵蚀 1
+Erosion 2	侵蚀 2
+Erosion scale	侵蚀尺度
+Erosion1	侵蚀 1
+Exclude Existing Snow	排除已有积雪
+Exclude existing snow	排除已有积雪
+Exclude Existing Water	排除已有水体
+Exclude existing water	排除已有水体
+Exclusion Expansion	排除扩张
+Exclusion expansion	排除扩张
+Exclusion Trim	排除修剪
+Exclusion trim	排除修剪
+Existing Factors	现有因素
+Expansive	扩张型
+Exponential	指数
+Export Headwaters	导出源头
+Export headwaters	导出源头
+Export macro	导出宏
+Export point cloud	导出点云
+Extra	额外
+Extra cliff details	额外崖壁细节
+Fade edges	边缘淡化
+Falloff jitter	衰减抖动
+Feather	羽化
+Feature scale	特征尺度
+Feature Size	特征尺寸
+Feature size	特征尺寸
+Filename	文件名
+FileSequence	文件序列
+Filled	填充
+Fit curve	适配曲线
+Flip y	垂直翻转
+Flood control	洪水控制
+FloodFill	泛洪填充
+Flooding X4	泛滥 ×4
+Floodplain Embedding	河漫滩嵌入
+FloodplainEmbedding	河漫滩嵌入
+Flow breakage	水流破碎
+Flow breakage depth	水流破碎深度
+Flow Depth	水流深度
+Flow depth	水流深度
+Flow Downcutting	水流下切
+Flow downcutting	水流下切
+Flow length	水流长度
+Flow Lines	水流线
+Flow Spread	水流扩散
+Flow Strength	水流强度
+Flow strength	水流强度
+Flow Variation	水流变化
+Flow volume	水流量
+FlowLines	水流线
+Flows depth	水流深度
+Folder	文件夹
+Forest	森林
+Forest Amount	森林数量
+Forest amount	森林数量
+Fractal Gain	分形增益
+Fractal gain	分形增益
+Fracture	断裂
+Friendly Name	友好名称
+Friendly name	友好名称
+Fuzz	绒毛
+Gaea Default	Gaea 默认
+Gamma Value	伽马值
+Gamma value	伽马值
+Generate	生成
+Generate LODs	生成 LOD
+Generate normals	生成法线
+Gentle	柔和
+GI Intensity	全局光照强度
+GI intensity	全局光照强度
+GI Resolution	全局光照分辨率
+GI resolution	全局光照分辨率
+GI Trace Quality	全局光照追踪质量
+GI trace quality	全局光照追踪质量
+Glaciation	冰川作用
+Global Scale	全局尺度
+Global scale	全局尺度
+Gradient data	渐变数据
+Gradient style	渐变样式
+Grainy deposits	颗粒沉积
+Grid count	网格数量
+Grid intenstity	网格强度
+Grid style	网格样式
+Grid thickness	网格粗细
+Ground Albedo	地面反照率
+Ground brightness	地面亮度
+Grove Size	树林尺寸
+Grove size	树林尺寸
+Guided	引导
+Hardness Uniformity	硬度均匀度
+Height Falloff	高度衰减
+Height falloff	高度衰减
+Height Offset	高度偏移
+Height Offset Kilometers	高度偏移（千米）
+Height offset kilometers	高度偏移（千米）
+Height Offset Meters	高度偏移（米）
+Height offset meters	高度偏移（米）
+Height Offset Normalized	高度偏移（归一化）
+Height offset normalized	高度偏移（归一化）
+Height Range	高度范围
+Height range	高度范围
+High quality	高质量
+Highway	公路
+Houdini in	Houdini 输入
+If file exists	文件存在时
+Igneous	火成岩
+Ignore zero values	忽略零值
+Image	图像
+Imposing	雄伟
+Include existing snow	包含已有积雪
+Included	包含
+Inclusive	含端点
+Influence 2	影响 2
+Influenced by Snow	受积雪影响
+Influenced by Water	受水体影响
+Information Color Management	色彩管理信息
+Information color management	色彩管理信息
+Information houdini	Houdini 信息
+Inner Radius	内半径
+Inner radius	内半径
+Interior Profile	内部轮廓
+Interior profile	内部轮廓
+Interior Profile Power	内部轮廓幂次
+Interior profile power	内部轮廓幂次
+Invert input	反相输入
+Invert Mask	反转遮罩
+Invert mask	反转遮罩
+Invert output	反相输出
+Invert Threshold	反转阈值
+Invert threshold	反转阈值
+Inverted	反转
+Irregularity	不规则度
+Is optional	可选
+Jitter x	X 抖动
+Jitter y	Y 抖动
+Jitter z	Z 抖动
+Laminar flow	层流
+Land bias	陆地偏置
+Land contour intenstity	陆地等高线强度
+Land contours	陆地等高线
+Land palette	陆地色板
+Line intensity	线条强度
+Line thickness	线条粗细
+Linear	线性
+Local area	局部范围
+Local effect	局部效果
+LOD info	LOD 信息
+Longitudinal Smoothness	纵向平滑度
+Longitudinal smoothness	纵向平滑度
+Loose in Mode	松散输入模式
+Loose in mode	松散输入模式
+Macro Id	宏 ID
+Macro id	宏 ID
+Macro Octaves	宏倍频
+Maintain fine details	保持精细细节
+Maintain Proportions	保持比例
+Maintain proportions	保持比例
+Markers 1	标记 1
+Markers 2	标记 2
+Markers1	标记 1
+Markers2	标记 2
+Mask bias	遮罩偏置
+Mask Cutoff	遮罩截止
+Mask Expansion	遮罩扩张
+Mask Modification	遮罩修改
+Mask modification	遮罩修改
+Meander Wavelength	曲流波长
+Meander wavelength	曲流波长
+Meandering Iterations	曲流迭代
+Meandering iterations	曲流迭代
+Mechanism	机制
+Melt remnants	残雪
+Melt type	融化类型
+Merge	合并
+Mesh Info	网格信息
+Mesh info	网格信息
+Metric morph	度量变形
+Micro accent	微观强调
+Micro Shape	微观形状
+Microdetail preservation	微观细节保持
+Minerals	矿物
+Minimum Preview Density	最小预览密度
+Minimum preview density	最小预览密度
+Minus 2	减 2
+Minus 4	减 4
+Missing Node Data	缺少节点数据
+Missing node data	缺少节点数据
+Missing Node Type	缺少节点类型
+Missing node type	缺少节点类型
+Model Scale	模型尺度
+Modifications	修改
+Modulation direction	调制方向
+Moisture	湿度
+Moisture Altitude	湿度海拔
+Moisture altitude	湿度海拔
+Moisture Balance	湿度平衡
+Moisture balance	湿度平衡
+Moisture Influence	湿度影响
+Moisture influence	湿度影响
+Moisture Spread	湿度扩散
+Moisture spread	湿度扩散
+Moisture Variation	湿度变化
+Moisture variation	湿度变化
+Multiply by input	乘以输入
+Mutate seeds	变异种子
+Natural 2	自然 2
+Natural 3	自然 3
+Natural2	自然 2
+Natural3	自然 3
+Never cache	从不缓存
+No Erosion	无侵蚀
+No erosion	无侵蚀
+Node to Target	目标节点
+Noise type	噪波类型
+Normalize input	归一化输入
+Normalized coordinates	归一化坐标
+Num Terraces	阶地数量
+Num terraces	阶地数量
+Oceanic	海洋
+Offset x	X 偏移
+Offset y	Y 偏移
+Offset z	Z 偏移
+Offsets	偏移
+Opacity	不透明度
+Open editor	打开编辑器
+Open painter	打开绘制器
+Outline	轮廓
+Outline Thickness	轮廓粗细
+Outline thickness	轮廓粗细
+Output path	输出路径
+Outside	外部
+Overlap shapes	形状重叠
+Parabolic	抛物线
+Parametric	参数化
+Per Tile	按分块
+PerTile	按分块
+Pixel size	像素尺寸
+Plateau	高原
+Plus 2	加 2
+Plus 4	加 4
+Pond	水塘
+Port to Gather	汇集端口
+Post Process	后处理
+Preference	偏好
+Prep Bridge	准备桥接
+Prep bridge	准备桥接
+Preserve masks	保留遮罩
+Preserving	保留
+Preview Count	预览数量
+Preview count	预览数量
+Preview Info	预览信息
+Preview info	预览信息
+Preview Seed	预览种子
+Preview seed	预览种子
+Primed Build	预热构建
+Primed build	预热构建
+Production	生产
+Profile Asymmetry	轮廓不对称
+Profile asymmetry	轮廓不对称
+Profile Downcutting	轮廓下切
+Profile downcutting	轮廓下切
+Profile Power	轮廓幂次
+Profile power	轮廓幂次
+Protect range	保护范围
+Quick	快速
+Radial	径向
+Radial Steps	径向步数
+RadialSteps	径向步数
+Rain shadow	雨影
+Rain Shadow Variance	雨影方差
+Rain shadow variance	雨影方差
+Randomizations	随机化
+Real scale	真实尺度
+Recipes	配方
+Reflected light	反射光
+Relative density	相对密度
+Relative path	相对路径
+Relative Warp Anisotropy	相对扭曲各向异性
+Relative warp anisotropy	相对扭曲各向异性
+Relative Warp Size	相对扭曲尺寸
+Relative warp size	相对扭曲尺寸
+Render still rocks	渲染静态岩石
+Render style	渲染样式
+Render surface	渲染地表
+Render Water Surface	渲染水面
+Render water surface	渲染水面
+Repose Angle	休止角
+Repose angle	休止角
+Restrict to group	限制到编组
+RGB Spline	RGB 样条
+RGB spline	RGB 样条
+Ridges	山脊
+Rim Height	边缘高度
+Rim height	边缘高度
+Rim Offset	边缘偏移
+Rim offset	边缘偏移
+Rim Width	边缘宽度
+Rim width	边缘宽度
+Ring	环形
+Ring Radius	环半径
+Ring radius	环半径
+Ring Width	环宽
+Ring width	环宽
+Ripple	波纹
+River Editor	河流编辑器
+River Embedding	河流嵌入
+River Nodes	河流节点
+River nodes	河流节点
+River valley width	河谷宽度
+RiverEmbedding	河流嵌入
+Road	道路
+Road Editor	道路编辑器
+Road Influence	道路影响
+Road influence	道路影响
+Road Nodes	道路节点
+Road nodes	道路节点
+Road Width	道路宽度
+Road width	道路宽度
+Rock hardness	岩石硬度
+Rock softness	岩石软度
+Rockfield	岩石原野
+Rough edges	粗糙边缘
+Roundness	圆度
+Runout	冲出距离
+Saddle	鞍部
+Sand Amount	沙量
+Sand in Mode	沙输入模式
+Sand in mode	沙输入模式
+Sat Maps	卫星贴图
+SatMaps	卫星贴图
+Scale large	大尺度
+Scale small	小尺度
+Scale x	X 缩放
+Scale y	Y 缩放
+Scale z	Z 缩放
+Scree Expansion	碎石坡扩张
+Scree Flow Expansion	碎石流扩张
+Scree flow expansion	碎石流扩张
+Scree Flows	碎石流
+Scree flows	碎石流
+Sea Arrangement	海洋布局
+Sea arrangement	海洋布局
+Secondary breakage	次级破碎
+Sediment density	沉积物密度
+Sediment removal	沉积物移除
+Settle Thaw	沉降解冻
+Settle thaw	沉降解冻
+Shade bias	明暗偏置
+Shape detail scale	形状细节尺度
+Shape sharpness	形状锐度
+Shapes Separation	形状间隔
+Sharp buildup	尖锐堆积
+Shell	外壳
+Shell Inner Radius	外壳内半径
+Shell inner radius	外壳内半径
+Shift x	X 位移
+Shift y	Y 位移
+Shore height	海岸高度
+Shore size	海岸尺寸
+Show simplified	简化显示
+Sigmoid	S 形曲线
+Simplify Surface	简化表面
+Simplify surface	简化表面
+Simulate Scree	模拟碎石坡
+Simulate scree	模拟碎石坡
+Simulate Snow	模拟积雪
+Simulate snow	模拟积雪
+Size bias	尺寸偏置
+Size distribution	尺寸分布
+Size Igneous	尺寸（火成岩）
+Size igneous	尺寸（火成岩）
+Size Oceanic	尺寸（海洋）
+Size oceanic	尺寸（海洋）
+Size Sandstone	尺寸（砂岩）
+Size sandstone	尺寸（砂岩）
+Skirt	裙边
+Skirt Depth	裙边深度
+Skirt Depth Kilometers	裙边深度（千米）
+Skirt depth kilometers	裙边深度（千米）
+Skirt Depth Meters	裙边深度（米）
+Skirt depth meters	裙边深度（米）
+Skirt Depth Normalized	裙边深度（归一化）
+Skirt depth normalized	裙边深度（归一化）
+Slip off Angle	滑落角
+Slip off angle	滑落角
+Slope Compensation	坡度补偿
+Slope compensation	坡度补偿
+Slope coverage	坡度覆盖
+Slope falloff	坡度衰减
+Slope Range	坡度范围
+Slope range	坡度范围
+Small lakes	小湖泊
+Smooth edges	平滑边缘
+Smoother	更平滑
+Smootherstep	更平滑阶跃
+Smoothstep	平滑阶跃
+Snow Amount	积雪量
+Snow amount	积雪量
+Snow and Debris	积雪与碎石
+Snow line	雪线
+Soft shadows	柔和阴影
+Solid	实心
+Solid Color	纯色
+Solid color	纯色
+Source Space	源色彩空间
+Source space	源色彩空间
+Space	空间
+SpectralEmbedder	光谱嵌入器
+Spiral	螺旋
+Split	拆分
+Split to Tiles	拆分为分块
+Split to tiles	拆分为分块
+Squareness	方形度
+SRivers	河流
+Stacks	堆叠
+Standalone	独立
+Star	星形
+Star Points	星形顶点数
+Star points	星形顶点数
+Strata Details	地层细节
+Strata Seed	地层种子
+Strata seed	地层种子
+Strata Thickness	地层厚度
+Strata thickness	地层厚度
+Stratification	分层
+Strict Ranges	严格范围
+Stroke data	笔触数据
+Structual warp	结构扭曲
+Sub intensity	次级强度
+Substructure density	子结构密度
+Substructure depth	子结构深度
+Suitability	适宜度
+Sun azimuth	太阳方位角
+Sun color	太阳颜色
+Sun elevation	太阳高度角
+Sun intensity	太阳强度
+Superellipse	超椭圆
+Surface details	地表细节
+Suspended Load Discharge Amount	悬移质输沙量
+Suspended load discharge amount	悬移质输沙量
+Suspended Load Discharge Angle	悬移质输沙角
+Suspended load discharge angle	悬移质输沙角
+Swatch	色板
+Switch Inputs	切换输入
+Switch inputs	切换输入
+Switch route	切换路由
+Switches	开关
+Talus Detail	岩屑坡细节
+Talus detail	岩屑坡细节
+Talus Production	岩屑坡生成量
+Talus production	岩屑坡生成量
+Talus Runout	岩屑坡冲出距离
+Talus runout	岩屑坡冲出距离
+Taper amount	锥化量
+Taper snowfall	渐弱降雪
+Target size	目标尺寸
+Target Threshold	目标阈值
+Target threshold	目标阈值
+Terraced	阶地状
+Terrain scale	地形尺度
+Texture Falloff	纹理衰减
+Texture falloff	纹理衰减
+Texture Preset	纹理预设
+Texture preset	纹理预设
+Texture Scale U	纹理缩放 U
+Texture scale u	纹理缩放 U
+Texture Scale V	纹理缩放 V
+Texture scale v	纹理缩放 V
+Texture Source	纹理源
+Texture source	纹理源
+TextureBaker fits your maps to the mesh perfectly at any LOD.\n\nConnect Mesher/In port to a Mesher node that will be used to make a Mesh.\n\nAdd additional ports to connect to masks or color maps. To generate Tangent-space normal maps, check "General Normal Map".\n\nAn LOD will be generated for each input map corresponding to the number of LODs set in the Mesher node.	TextureBaker 能让贴图在任何 LOD 下都完美贴合网格。\n\n将 Mesher/In 端口连接到用于生成网格的 Mesher 节点。\n\n可添加额外端口来连接遮罩或颜色贴图。要生成切线空间法线贴图，请勾选“General Normal Map”。\n\n每个输入贴图都会按其对应的 LOD 生成一份，数量与 Mesher 节点中设置的 LOD 数量一致。
+Thickness Uniformity	厚度均匀度
+Threshold Feather	阈值羽化
+Threshold feather	阈值羽化
+Tile info	平铺信息
+Tiles Per Axis	每轴分块数
+Tiles per axis	每轴分块数
+Tilt amount	倾斜量
+Tilt seed	倾斜种子
+Toggle Tiling	切换平铺
+Toggle tiling	切换平铺
+Tolerance	容差
+Tolerance Color	容差颜色
+Tolerance color	容差颜色
+Topology warning	拓扑警告
+Transition Shape	过渡形状
+Transition shape	过渡形状
+Transition Width	过渡宽度
+Transition width	过渡宽度
+Transport distance	搬运距离
+Tree Height	树木高度
+Tree height	树木高度
+Tree Moisture	树木湿度
+Tree Seed	树木种子
+TreeMoisture	树木湿度
+Triangle Wave	三角波
+TriangleWave	三角波
+TriplanarDisplacement	三平面置换
+Turbulence large	大尺度湍流
+Turbulence small	小尺度湍流
+Twist	扭转
+Uniform Canopy	均匀树冠
+Uniform Downcutting	均匀下切
+Uniform downcutting	均匀下切
+Uniform variations	均匀变化
+UniformCanopy	均匀树冠
+Unreal friendly naming	Unreal 友好命名
+Unreal Friendly Naming:\nThis will prefix 'T_' in front of masks and textures and 'H_' in front of the heightfield.\n\nNOTE: The heightfield should always be the primary input. You can drop a connection on the middle of a node to add additional ports.	Unreal 友好命名：会在遮罩与纹理前加 'T_' 前缀，在高度场前加 'H_' 前缀。\n\n注意：高度场应始终作为主输入。可以把连线拖到节点中部来添加额外的输入端口。
+Up axis	上轴
+Uplift Remants	抬升残余
+Uplift remants	抬升残余
+Use Bevel	使用倒角
+Use bevel	使用倒角
+Use Rim	使用边缘
+Use rim	使用边缘
+Use the TextureBaker node to generate Tangent-space Normals and warp bitmaps for a mesh.	使用 TextureBaker 节点为网格生成切线空间法线和变形位图。
+Use Threshold	使用阈值
+Use threshold	使用阈值
+UV Mode	UV 模式
+UV mode	UV 模式
+UV origin	UV 原点
+V 3 Experimental	V3 实验性
+Valley Rendering Method	河谷渲染方式
+Valley rendering method	河谷渲染方式
+Valley Width	河谷宽度
+Valley width	河谷宽度
+Variable height	可变高度
+Variable name	变量名
+Variance	方差
+Variation Contrast	变化对比度
+Variation contrast	变化对比度
+Variation Size	变化尺寸
+Variation size	变化尺寸
+Variation Type	变化类型
+Variation type	变化类型
+Vector	矢量
+Vertices count	顶点数
+Vertices per side	每边顶点数
+View	视图
+View Layer	视图图层
+View layer	视图图层
+Warp amount	扭曲量
+Warp Attenuation	扭曲衰减
+Warp attenuation	扭曲衰减
+Warp by terrain	按地形扭曲
+Warp Complexity	扭曲复杂度
+Warp complexity	扭曲复杂度
+Warp Iterations	扭曲迭代
+Warp iterations	扭曲迭代
+Warp Octaves	扭曲倍频
+Warp octaves	扭曲倍频
+Warp Roughness	扭曲粗糙度
+Warp roughness	扭曲粗糙度
+Warp size	扭曲尺寸
+Warp strength	扭曲强度
+Warp style	扭曲样式
+Warp Type	扭曲类型
+Warp type	扭曲类型
+Washed out	泛白
+Water Affinity	亲水性
+Water affinity	亲水性
+Water bias	水体偏置
+Water contour intenstity	水体等高线强度
+Water contours	水体等高线
+Water floor	水底
+Water level	水位
+Water palette	水体色板
+Wave	波浪
+Waves Size	波浪尺寸
+Waves size	波浪尺寸
+Waves Strength	波浪强度
+Waves strength	波浪强度
+Wear Mode	磨损模式
+Wear mode	磨损模式
+Wedge	楔形
+White Caps	白浪
+White caps	白浪
+White Caps Size	白浪尺寸
+White caps size	白浪尺寸
+Wind Azimuth	风向方位角
+Wind azimuth	风向方位角
+Wind Direction	风向
+Wind direction large	大尺度风向
+Wind direction small	小尺度风向
+Wind Patch Animation Speed	风斑动画速度
+Wind patch animation speed	风斑动画速度
+Wind Patch Intensity	风斑强度
+Wind patch intensity	风斑强度
+Wind Patch Size	风斑尺寸
+Wind patch size	风斑尺寸
+X Offset	X 偏移
+X offset	X 偏移
+X Strength	X 强度
+X strength	X 强度
+Y Offset	Y 偏移
+Y offset	Y 偏移
+Y Strength	Y 强度
+Y strength	Y 强度
+Y up	Y 轴向上
+Z Offset	Z 偏移
+Z offset	Z 偏移
+Z scale	Z 缩放
+Z Strength	Z 强度
+Z strength	Z 强度
+Z up	Z 轴向上
+Zero	零

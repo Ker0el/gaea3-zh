@@ -1,0 +1,2044 @@
+# Gaea 3 界面文本（命令、选项页、对话框等，来自 Gaea 3 反编译的 XAML/resx/代码）
+(Ground Layer)	（地面层）
+(select an item)	（选择一项）
+({0}) Tab converted to group	({0}) 标签页已转换为编组
++ Camera	+ 相机
++ Marker	+ 标记
++ Note	+ 注释
+0 stops	0 个色标
+2D View	2D 视图
+2D view	2D 视图
+2D View: Show or focus the 2D View panel.	2D 视图：显示或聚焦 2D 视图面板。
+8K PREVIEW	8K 预览
+8K Previews	8K 预览
+[Reset Sky]	[重置天空]
+[{0}] is disabled!	[{0}] 已禁用！
+_Email	电子邮箱(_E)
+_Interface Scale	界面缩放(_I)
+_Message	消息(_M)
+_OK	确定(_O)
+_Open Last	打开上次(_O)
+_Subject	主题(_S)
+A bright day to create.	阳光明媚，适合创作。
+A fresh start.	全新的开始。
+A good day to stay in and create.	适合宅家创作的好日子。
+A good time to build something.	正是构建的好时机。
+A macro with the same ID exists in your current installation. Would you like to overwrite it?	当前安装中已存在相同 ID 的宏。是否覆盖？
+A major error occurred. Would you like Gaea to try and continue?	发生了严重错误。是否要让 Gaea 尝试继续运行？
+A major error occurred. Would you like Gaea to try and continue?\n\nYou should save your work (preferably as a new file) and restart Gaea to ensure stability.	发生了严重错误。是否要让 Gaea 尝试继续运行？\n\n为确保稳定，建议您先保存工作（最好另存为新文件），然后重启 Gaea。
+A new week begins.	新的一周开始了。
+A parameter layout cannot span editor groups.	参数布局不能跨越编辑器分组。
+A profile with this name already exists. Do you want to overwrite it?	已存在同名配置文件。是否覆盖？
+A QuadSpinner Software	QuadSpinner 出品
+A region with this name already exists. Please choose a different name.	已存在同名区域，请换一个名称。
+A season for new ideas.	孕育新点子的季节。
+A season for refinement.	精雕细琢的季节。
+About	关于
+About Gaea	关于 Gaea
+About Gaea: View Gaea version, license, and application information.	关于 Gaea：查看 Gaea 版本、授权和应用程序信息。
+About QuadSpinner Gaea 	关于 QuadSpinner Gaea
+Action failed	操作失败
+Action id cannot be empty.	操作 ID 不能为空。
+Activate license. See https://gaea.app/docs-activation	激活许可证。请参阅 https://gaea.app/docs-activation
+Activation Failed	激活失败
+Activation Successful	激活成功
+Active	已激活
+Active file name (without extension).	当前文件名（不含扩展名）。
+Adaptive (Sophia)	自适应（Sophia）
+Add a note to the graph for labels or documentation.	向图形中添加注释，用于标注或说明。
+Add all profiles	添加所有配置
+Add as Mask	添加为遮罩
+Add Current to Memory	将当前项添加到内存
+Add job	添加任务
+Add Modifier Menu	添加修改器菜单
+Add mutations	添加变异
+Add new port	添加新端口
+Add Note: Add a note to the graph for labels or documentation.	添加注释：向图形中添加注释，用于标注或说明。
+Add Port	添加端口
+Additional Settings	附加设置
+Additional Thanks	特别感谢
+Additive	相加
+Air Dens.	空气密度
+Albedo	反照率
+Alert action failed.	警报操作失败。
+Align	对齐
+Align Bottom	底部对齐
+Align Bottom: Align the selected nodes by their bottom edges.	底部对齐：按底边对齐所选节点。
+Align Center	水平居中
+Align Center: Align the selected nodes along a common horizontal center.	水平居中：沿共同的水平中心线对齐所选节点。
+Align Left: Align the selected nodes by their left edges.	左对齐：按左边对齐所选节点。
+Align Middle	垂直居中
+Align Middle: Align the selected nodes along a common vertical middle.	垂直居中：沿共同的垂直中线对齐所选节点。
+Align Right	右对齐
+Align Right: Align the selected nodes by their right edges.	右对齐：按右边对齐所选节点。
+Align the selected nodes along a common horizontal center.	沿共同的水平中心线对齐所选节点。
+Align the selected nodes along a common vertical middle.	沿共同的垂直中线对齐所选节点。
+Align the selected nodes by their bottom edges.	按底边对齐所选节点。
+Align the selected nodes by their left edges.	按左边对齐所选节点。
+Align the selected nodes by their right edges.	按右边对齐所选节点。
+Align the selected nodes by their top edges.	按顶边对齐所选节点。
+Align Top	顶部对齐
+Align Top: Align the selected nodes by their top edges.	顶部对齐：按顶边对齐所选节点。
+All Discrete GPUs are disabled!	所有独立 GPU 均已被禁用！
+All node properties linked to this variable will revert to normal.	链接到此变量的所有节点属性将恢复正常。
+All nodes captured.	已捕获所有节点。
+All nodes marked for export seem to be built. Would you like to try to save the current build directly?	所有标记为导出的节点似乎都已构建完成。是否要直接保存当前构建？
+All profiles	所有配置
+All variables deleted	已删除所有变量
+All variables in the current project will be removed	当前工程中的所有变量都将被移除
+All workers and the Network Manager must be able to access this folder.	所有工作节点和网络管理器都必须能够访问此文件夹。
+ALLOCATIONS	分配
+Allow heightfield values beyond 0..1	允许高度场数值超出 0..1
+Allow partial node selection	允许部分选择节点
+Allow values beyond declared parameter ranges	允许数值超出声明的参数范围
+Alt.	高度角
+Alternatively, you can bake a few nodes at a time, starting from the earliest node in the graph, and save memory.	或者，您可以从图形中最早的节点开始，每次只烘焙几个节点，以节省内存。
+Ambient	环境光
+An optimal settings profile has been created for Gaea and NVidia devices. You may need to restart Gaea for it to take effect.	已为 Gaea 和 NVIDIA 设备创建优化设置配置。可能需要重启 Gaea 才能生效。
+An SSD is recommended for cache storage.	建议使用 SSD 作为缓存存储。
+An unexpected error occurred while publishing.	发布时发生意外错误。
+Analysis is unavailable.	分析不可用。
+Animated Output	动画输出
+Any	任意
+Any baked child nodes will also be unbaked.	所有已烘焙的子节点也将取消烘焙。
+Any baked child nodes will also be unbaked.File will be saved after unbake.	所有已烘焙的子节点也将取消烘焙。取消烘焙后将保存文件。
+Any unsaved work will be lost. Choose "Not Now" if you want to save your work first.	所有未保存的工作都将丢失。如果希望先保存工作，请选择“稍后”。
+Appearance	外观
+Apply copied properties to the selected node.	将复制的属性应用到所选节点。
+Apply Optimal Settings	应用优化设置
+Are you sure you want to bake all nodes that require baking?	确定要烘焙所有需要烘焙的节点吗？
+Are you sure you want to clear all cache?	确定要清除所有缓存吗？
+Are you sure you want to continue?	确定要继续吗？
+Are you sure you want to convert this group to Tab.	确定要将此编组转换为标签页吗？
+Are you sure you want to convert this Tab to group.	确定要将此标签页转换为编组吗？
+Are you sure you want to deauthorize this installation?	确定要取消此安装的授权吗？
+Are you sure you want to deauthorize this installation?\n\nYour used license slot will be released and Gaea will revert back to the Community Edition.	确定要取消此安装的授权吗？\n\n已占用的授权名额将被释放，Gaea 将恢复为社区版。
+Are you sure you want to delete all variables?	确定要删除所有变量吗？
+Are you sure you want to delete the [{0}] variable?	确定要删除 [{0}] 变量吗？
+Are you sure you want to delete this expression?	确定要删除此表达式吗？
+Are you sure you want to delete this modifier?	确定要删除此修改器吗？
+Are you sure you want to execute a Network Build for this terrain?	确定要对此地形执行网络构建吗？
+Are you sure you want to remove current region	确定要移除当前区域吗？
+Are you sure you want to reset preferences in this tab to their default values?	确定要将此选项卡中的首选项重置为默认值吗？
+Are you sure you want to unbake all node? File will be saved after unbake.	确定要取消烘焙所有节点吗？取消烘焙后将保存文件。
+Are you sure you want to unbake this node?	确定要取消此节点的烘焙吗？
+Are you sure you want to unbake this node?\n\nAny baked child nodes will also be unbaked.	确定要取消此节点的烘焙吗？\n\n所有已烘焙的子节点也将取消烘焙。
+Are you sure you want to unbake this node?\n\nAny baked child nodes will also be unbaked.File will be saved after unbake.	确定要取消此节点的烘焙吗？\n\n所有已烘焙的子节点也将取消烘焙。取消烘焙后将保存文件。
+Are you sure you want to undo all changes and revert to the last saved state?	确定要撤销所有更改并恢复到上次保存的状态吗？
+Area	区域
+Area: 	区域：
+Arrange	排列
+Art and Training	美术与培训
+Artifact Explorer: Open the Artifact Manager to manage Gaea files, Cache folders, and other such data repositories.	工件浏览器：打开工件管理器，管理 Gaea 文件、缓存文件夹及其他此类数据存储位置。
+Assets: Show or focus the Assets panel.	资产：显示或聚焦资产面板。
+Authorization could not be completed. Please try again.	无法完成授权，请重试。
+Auto Layout	自动布局
+Automatically arrange nodes to improve graph layout.	自动排列节点以改善图形布局。
+Autosave Interval	自动保存间隔
+Autosaves	自动保存
+Autumn workspace ready.	秋季工作区已就绪。
+Az.	方位角
+Back to work.	继续工作吧。
+Bake Gates	烘焙门控
+Bake Gates: Bake nodes required by Gate nodes in the graph.	烘焙门控：烘焙图中门控节点所需的节点。
+Bake Node	烘焙节点
+Bake nodes required by Gate nodes in the graph.	烘焙图中门控节点所需的节点。
+Bake required nodes?	烘焙所需节点？
+Bake Selected ({0} nodes, {1})	烘焙所选（{0} 个节点，{1}）
+Bake Selected: Bake the selected nodes so their current results can be reused without recalculating them.	烘焙所选：烘焙所选节点，使其当前结果可被复用而无需重新计算。
+Bake the selected nodes so their current results can be reused without recalculating them.	烘焙所选节点，使其当前结果可被复用而无需重新计算。
+BAKED	已烘焙
+Baked Node	已烘焙节点
+Baking	烘焙中
+Baking at {0} may take some time depending on the number of nodes.	正在以 {0} 分辨率烘焙，所需时间取决于节点数量。
+Baking finished successfully	烘焙成功完成
+Baking finished successfully.	烘焙已成功完成。
+Baking is not available in the Commuity Edition as higher resolutions are not accessible.	社区版无法使用烘焙功能，因为无法访问更高的分辨率。
+Baking unavailable	烘焙不可用
+Balanced Tiled Processing	均衡分块处理
+Baseline report	基线报告
+Batch Build	批量构建
+Batch Build completed.	批量构建完成。
+Batch Build file saved.	批量构建文件已保存。
+Batch Build started.	批量构建已开始。
+Batch Build: Run builds using saved build profiles or batch configurations.	批量构建：使用已保存的构建配置或批量配置执行构建。
+Batch Builds are not available in your edition.	您的版本不支持批量构建。
+Benchmark completed.	基准测试完成。
+Benchmark failed.	基准测试失败。
+Best Match	最佳匹配
+Best match	最佳匹配
+Beta Testers	测试人员
+Bezier tangent mode	贝塞尔切线模式
+Black Render!	渲染结果全黑！
+Blue-White	蓝白
+Bookmark item could not be created.	无法创建书签项。
+Bookmark the selected node for quick navigation later.	收藏所选节点，便于之后快速导航。
+Bookmark: Bookmark the selected node for quick navigation later.	收藏：收藏所选节点，便于之后快速导航。
+Bottom Right	右下
+Bridge Examples / Recipes	桥接示例 / 配方
+Brightness range	亮度范围
+Brown	棕色
+Browse and open example projects.	浏览并打开示例工程。
+Browser Unavailable	浏览器不可用
+Budget file	预算文件
+BUILD	构建
+Build & Export	构建与导出
+Build cancelled.	构建已取消。
+Build Command Line	构建命令行
+Build completed.	构建完成。
+Build details	构建详情
+Build Estimate -	构建预估 -
+Build Export	构建并导出
+Build Export: Build the project outputs using the current Build settings.	构建导出：使用当前构建设置构建工程输出。
+Build exported!	构建已导出！
+Build failed.	构建失败。
+Build HQ	高质量构建
+Build HQ Preview (Up to current node)	高质量预览（至当前节点）
+Build HQ: 	高质量构建：
+Build ID: 	构建 ID：
+Build profile	构建配置
+Build profile {0} removed	构建配置 {0} 已移除
+Build Regions	构建区域
+Build resolution (X value).	构建分辨率（X 值）。
+Build Settings: Open the Build settings for the current project.	构建设置：打开当前工程的构建设置。
+Build the project outputs using the current Build settings.	使用当前构建设置构建工程输出。
+Build Time: 	构建时间：
+Build...	构建...
+Build: Show or focus the Build panel.	构建：显示或聚焦构建面板。
+Building {0} of {1}	正在构建 {0}/{1}
+Builds	构建输出
+Built	已构建
+Built-in · 512 colors	内置 · 512 色
+By Hue	按色相
+By Lightness	按明度
+By Luminance	按亮度
+By RGB	按 RGB
+By Saturation	按饱和度
+Bypass: Temporarily pass data around the selected node without deleting it.	旁路：临时绕过所选节点传递数据而不删除该节点。
+Bypassed	已绕过
+CACHE	缓存
+Cache cleared. Approximately {0} freed.	缓存已清除。约释放 {0}。
+Cache Folder	缓存文件夹
+Cache Memory	缓存内存
+Cached export failed.	缓存导出失败。
+Cached Nodes	已缓存节点
+Calculating...	正在计算...
+Camera	相机
+Camera & Toolbar	相机与工具栏
+Camera Settings	相机设置
+Cancel / Reset	取消 / 重置
+Cancel run	取消运行
+Cancellation requested!	已请求取消！
+Cancellation reset!	取消已重置！
+Cancelled	已取消
+Cannot bake macro node	无法烘焙宏节点
+Cannot delete tab	无法删除标签页
+Cannot revert	无法恢复
+Cannot Start Baking	无法开始烘焙
+Capture All Nodes	捕获所有节点
+Capture complete!	捕获完成！
+Capture Diagonal	对角捕获
+Capture Horizontal	水平捕获
+Capture Random	随机捕获
+Capture Vertical	垂直捕获
+Captured {0} of {1} frames...	已捕获第 {0} 帧，共 {1} 帧...
+CC BY 4.0 - Attribution	CC BY 4.0 - 署名
+CC BY-NC 4.0 - Attribution / Non-Commercial	CC BY-NC 4.0 - 署名 / 非商业性使用
+CC BY-SA 4.0 - Attribution / Share Alike	CC BY-SA 4.0 - 署名 / 相同方式共享
+CC0 1.0 - Public Domain	CC0 1.0 - 公有领域
+Centers	中心
+Change Gaea's Preferences and User Options to customize how Gaea works to your preferences.	更改 Gaea 的偏好设置和用户选项，按您的喜好自定义 Gaea 的工作方式。
+Change the resolution used for interactive previews.	更改交互预览所使用的分辨率。
+Change the scale of the Gaea user interface.	更改 Gaea 用户界面的缩放比例。
+Changing baking resolution will unbake any baked nodes!	更改烘焙分辨率将取消烘焙所有已烘焙的节点！
+Check for new version of Gaea.	检查是否有新版本的 Gaea。
+Check For Updates	检查更新
+Check For Updates: Check for new version of Gaea.	检查更新：检查是否有新版本的 Gaea。
+Check the screenshots folder.	请查看截图文件夹。
+Check whether a newer version of Gaea is available.	检查是否有更新版本的 Gaea 可用。
+Child Nodes	子节点
+Choices	选项
+Choose how you want to release this floating license	选择释放此浮动授权的方式
+Choose the color used to display masks in the viewport.	选择视口中用于显示遮罩的颜色。
+Choose the resolution used when baking nodes.	选择烘焙节点时使用的分辨率。
+Clay	黏土
+Clean Memory	清理内存
+Clean Memory: Clean or optimize memory for more efficiency.	清理内存：清理或优化内存以提高效率。
+Clean or optimize memory for more efficiency.	清理或优化内存以提高效率。
+Cleanup	清理
+Cleanup Options	清理选项
+Clear	清除
+Clear Cache	清除缓存
+Clear cache from all nodes. This will require all nodes to be rebuilt. Use when something is wrong or you need to refresh all nodes.	清除所有节点的缓存。这需要重新构建所有节点。在出现问题或需要刷新所有节点时使用。
+Clear Cache: Clear cache from all nodes. This will require all nodes to be rebuilt. Use when something is wrong or you need to refresh all nodes.	清除缓存：清除所有节点的缓存。这需要重新构建所有节点。在出现问题或需要刷新所有节点时使用。
+Clear Color	清除颜色
+Clear filters	清除筛选
+Clear Memory	清除内存
+Clear Passive Cache	清除被动缓存
+Clear Passive Cache: 	清除被动缓存：
+Clear search	清除搜索
+Clear the viewport when no node is selected.	未选择节点时清空视口。
+Clear viewport cache. Does not require rebuild.	清除视口缓存，无需重建。
+Clears the console.	清空控制台。
+Click a node in the graph	在图形中点击一个节点
+Click to add a point at this input value. Drag points horizontally. Ctrl snaps. Right-click removes a point.	点击在此输入值处添加点。水平拖动点，按住 Ctrl 吸附，右键移除点。
+Click to add points	点击添加点
+Click to add. Drag to edit. Ctrl snaps. Shift constrains axis. Alt is fine movement. Right-click removes a point.	点击添加，拖动编辑。Ctrl 吸附，Shift 约束轴向，Alt 精细移动，右键移除点。
+Click to set current node as Underlay / Height Reference	点击将当前节点设为底图 / 高度参考
+Cloning baked data for new file...	正在为新文件克隆烘焙数据...
+Close the current window.	关闭当前窗口。
+Close Window	关闭窗口
+CLUT library is not loaded.	尚未加载 CLUT 库。
+Collection complete.	收集完成。
+Collection did not complete.	收集未完成。
+Color Analysis	色彩分析
+Color details	颜色详情
+Color flow	色彩流动
+Color format	颜色格式
+Color properties	颜色属性
+Colorization	着色
+Colorization Options	着色选项
+Colorize by ID	按 ID 着色
+Combine As Inputs	合并为输入
+Combine As Inputs: Create a Combine setup using the selected nodes as inputs.	合并为输入：将所选节点作为输入创建一个合并节点。
+Combine As Layers	合并为图层
+Combine As Layers: Create a Layers setup using the selected nodes.	合并为图层：使用所选节点创建一个图层节点。
+Combine As Mixer	合并为混合器
+Combine As Mixer: Create a Mixer setup using the selected nodes.	合并为混合器：使用所选节点创建一个混合器节点。
+Combine multiple selected nodes using Combine.	使用合并节点合并多个所选节点。
+Combine multiple selected nodes using Layers.	使用图层节点合并多个所选节点。
+Combine multiple selected nodes using Mixer.	使用混合器合并多个所选节点。
+Command Finder	命令查找器
+Command Line Help	命令行帮助
+Command line: 	命令行：
+Command not available	命令不可用
+Command preview (PowerShell)	命令预览（PowerShell）
+Commands	命令
+Commit edits when focus leaves a field	焦点离开字段时提交编辑
+Common State	常见状态
+COMMUNITY	社区版
+Community	社区版
+Community + Support	社区版 + 支持
+Compact mode	紧凑模式
+Compare requires baseline and current reports.	比较需要基准报告和当前报告。
+Complete JSON report exported.	完整的 JSON 报告已导出。
+Completed	已完成
+Composition	合成
+Compute Devices	计算设备
+Confirm delete	确认删除
+Connect to Portal	连接到传送门
+Connection converted to portal.	连接已转换为传送门。
+Connection deleted.	连接已删除。
+Connection removed	连接已移除
+Connections	连接
+Connections converted to portal.	多个连接已转换为传送门。
+Connections: Show or focus the Connections panel.	连接：显示或聚焦连接面板。
+Conserve memory when displaying high-resolution terrains	显示高分辨率地形时节省内存
+Console	控制台
+Construction / God Mode is only available in Professional and Enterprise. It is fully-featured in design time with your edition, but it won't build when exporting.	建造 / God Mode 仅在专业版和企业版中可用。在您的版本中设计时可完整使用，但导出时无法构建。
+Construction boundary rendering failed.	构造边界渲染失败。
+Construction contribution boundary generation failed.	构造贡献边界生成失败。
+Construction Help	构建帮助
+Construction interactive preview failed.	构造交互预览失败。
+Control characters are not allowed in arguments.	参数中不允许使用控制字符。
+Control point	控制点
+Convert ({0}) Tab to Group?	要将 ({0}) 标签页转换为编组吗？
+Convert Group to Tab?	要将编组转换为标签页吗？
+Convert Selected Connections To Portals	将所选连接转换为传送门
+Convert Selected Connections To Portals: Replace the selected visible connections with Portal connections to reduce graph clutter.	将所选连接转换为传送门：用传送门连接替换所选可见连接，以减少图形杂乱。
+Convert to Portal	转换为传送门
+Cool	凉
+Coolest	最凉
+Coolness	冷度
+Copied to clipboard.	已复制到剪贴板。
+Copy	复制
+Copy as	复制为
+Copy command	复制命令
+Copy current format	复制当前格式
+Copy Nodes	复制节点
+Copy Properties: Copy the properties of the selected node.	复制属性：复制所选节点的属性。
+Copy Terminal	复制终端内容
+Copy the current selection to the clipboard.	将当前选择复制到剪贴板。
+Copy the properties of the selected node.	复制所选节点的属性。
+Copy the selected nodes to the clipboard.	将所选节点复制到剪贴板。
+Copy to Clipboard	复制到剪贴板
+Copy to clipboard?	要复制到剪贴板吗？
+Copy: Copy the current selection to the clipboard.	复制：将当前选择复制到剪贴板。
+Copying Terrain File	正在复制地形文件
+Copyright (C) 2017-2026 QuadSpinner. All rights reserved.	版权所有 (C) 2017-2026 QuadSpinner。保留所有权利。
+Correct path before proceeding	请先更正路径再继续
+Corrupt information detected	检测到损坏的信息
+Could not connect	无法连接
+Could not connect automatically. Please connect the port yourself.	无法自动连接。请手动连接该端口。
+Could not connect to the Gaea sharing service.	无法连接到 Gaea 共享服务。
+Could not display the migration report.	无法显示迁移报告。
+Could not load the image.	无法加载图像。
+Could not locate node: {0}	无法定位节点：{0}
+Could not open the download link.	无法打开下载链接。
+Could not open the WebView2 download URL	无法打开 WebView2 下载链接
+Could not save gradient metadata	无法保存渐变色元数据
+Could not start the installer	无法启动安装程序
+CPU Performance Warning	CPU 性能警告
+Crash	崩溃
+Create a build profile using the current settings. If a profile with the same name exists, you'll be asked to confirm overwriting it.	使用当前设置创建构建配置。如果存在同名配置，系统会要求您确认是否覆盖。
+Create a collapsible group for organizing nodes.	创建可折叠的编组以整理节点。
+Create a Combine setup using the selected nodes as inputs.	将所选节点作为输入创建一个合并节点。
+Create a copy of the selected node.	创建所选节点的副本。
+Create a Layers setup using the selected nodes.	使用所选节点创建一个图层节点。
+Create a Mixer setup using the selected nodes.	使用所选节点创建一个混合器节点。
+Create a new graph tab to organize part of the terrain graph separately.	创建新的图形标签页，单独组织部分地形图。
+Create a new terrain project from a template.	从模板创建新的地形工程。
+Create a new terrain project.	创建新的地形工程。
+Create blank file	创建空白文件
+Create Group	创建编组
+Create Profile	创建配置
+Create Stack	创建节点栈
+Created By	创建者
+Creates Gaea-specific device profiles. It does not change settings for other applications.	创建 Gaea 专用的设备配置，不会更改其他应用程序的设置。
+Creating NVidia profiles...	正在创建 NVIDIA 配置文件...
+Cumulative allocations, not current RAM	累计分配量，而非当前内存占用
+Current color	当前颜色
+Current date.	当前日期。
+current macro collection	当前宏集合
+Current Mutation.	当前变异。
+Current previews have NOT been cached. You should save unless you want previews to be rebuilt next time.	当前预览尚未缓存。建议保存，否则下次需要重新构建预览。
+Current region : 	当前区域：
+Current region : Whole Terrain	当前区域：整个地形
+Current region : {0}	当前区域：{0}
+Current report	当前报告
+Current time.	当前时间。
+Current timestamp (file time format).	当前时间戳（文件时间格式）。
+Custom Gradient saved	自定义渐变已保存
+Custom Layouts	自定义布局
+Custom locations, one path per line.	自定义位置，每行一个路径。
+Custom · 512 colors	自定义 · 512 色
+Customize	自定义
+Cut	剪切
+Cut Nodes	剪切节点
+Cut Selection	剪切所选
+Cut the current selection to the clipboard.	将当前选择剪切到剪贴板。
+Cut the selected nodes to the clipboard.	将所选节点剪切到剪贴板。
+Cut: Cut the current selection to the clipboard.	剪切：将当前选择剪切到剪贴板。
+Cycle Render Intent	切换渲染意图
+Dark to Light	深到浅
+Dark to light	由暗到亮
+DarkBlue	深蓝
+Darkest	最暗
+DarkYellow	深黄
+Data Path	数据路径
+Deactivate	取消激活
+Deactivate license. See https://gaea.app/docs-deactivation	停用许可证。请参阅 https://gaea.app/docs-deactivation
+Dead	已失效
+Deauthorize License	取消授权
+Default (Recommended)	默认（推荐）
+Default folder for Gaea project files.	Gaea 工程文件的默认文件夹。
+Default Locations	默认位置
+Default output location used by the <Builds> destination token.	<Builds> 目标标记所使用的默认输出位置。
+Default Resolutions	默认分辨率
+Default size	默认大小
+degrees	度
+Delete All	全部删除
+Delete All Cache	删除所有缓存
+Delete all points	删除所有点
+Delete all variables?	删除所有变量？
+Delete connection	删除连接
+Delete existing license	删除现有授权
+Delete Files	删除文件
+Delete Modifier?	删除修改器？
+Delete Note	删除注释
+Delete old logs and autosaves after 45 days	45 天后删除旧的日志和自动保存
+Delete selected points	删除所选点
+Delete the selected connection between nodes.	删除节点之间所选的连接。
+Delete the selected node.	删除所选节点。
+Delete Variable	删除变量
+Delete Viewport Cache	删除视口缓存
+Delete...	删除...
+Delete: Delete the selected node.	删除：删除所选节点。
+Describe your macro here. It will show up in the Toolbox tooltip.	在此描述您的宏。它将显示在工具箱的工具提示中。
+Destination node unavailable	目标节点不可用
+Destination port retired	目标端口已停用
+Destination port unavailable	目标端口不可用
+Detailed diagnostics require a report path.	详细诊断需要报告路径。
+DetailedDiagnostics	详细诊断
+Diagnose Gaea Crash?	诊断 Gaea 崩溃？
+Diagnostics	诊断
+Diagnostics could not be run when benchmarking.	基准测试期间无法运行诊断。
+Diagnostics: Open Gaea diagnostics and troubleshooting tools.	诊断：打开 Gaea 诊断与故障排除工具。
+Did not refresh. An existing build is in progress.	未刷新。已有构建正在进行中。
+Direct Processing	直接处理
+Direct processing	直接处理
+Directory of the active file.	当前文件所在目录。
+Disable GPU/XPU acceleration, defaulting to CPU-only mode.	禁用 GPU/XPU 加速，默认使用纯 CPU 模式。
+Disable Start Screen	禁用启动屏幕
+Disaster Recovery	灾难恢复
+Disaster Recovery Failed.	灾难恢复失败。
+Discard unsaved changes and return to the last manually saved version.	放弃未保存的更改并返回到上次手动保存的版本。
+Disconnect	断开连接
+Disconnect the selected node from its graph connections.	断开所选节点的图形连接。
+Disconnect: Disconnect the selected node from its graph connections.	断开连接：断开所选节点的图形连接。
+Discrete GPU	独立 GPU
+Dismiss	关闭
+Distance 2 Inv	距离 2 反转
+Distance Diff	距离差
+Distance Inv	距离反转
+Distribute	分布
+Distribute Horizontal	水平分布
+Distribute Horizontal: Space the selected nodes evenly from left to right.	水平分布：将所选节点从左到右均匀分布。
+Distribute Vertical	垂直分布
+Distribute Vertical: Space the selected nodes evenly from top to bottom.	垂直分布：将所选节点从上到下均匀分布。
+Do not override	不覆盖
+Do not share this with anyone except QuadSpinner staff!	除 QuadSpinner 工作人员外，请勿与任何人分享！
+Do you still want to mark this node for export?	仍要将此节点标记为导出吗？
+Do you want change file format for all nodes	是否要为所有节点更改文件格式
+Do you want to update the filename to match the new node name?	是否要将文件名更新为与新节点名称一致？
+Dominant colors	主色调
+Double-click a shortcode or press F2 to edit. Clear it to restore the default.	双击缩写码或按 F2 进行编辑。清空可恢复默认值。
+Double-click ports to connect	双击端口即可连接
+Down	下
+Download Update	下载更新
+Download WebView2 Runtime	下载 WebView2 运行时
+Downloaded	已下载
+Downloaded update failed hash verification.	已下载的更新未通过哈希校验。
+Downloading {0}%...	正在下载 {0}%...
+Drivers	驱动
+Drop an image here	将图像拖放到此处
+Dummy Nodes	占位节点
+Dummy nodes	虚拟节点
+Duplicate Name	名称重复
+Duplicate: Create a copy of the selected node.	创建副本：创建所选节点的副本。
+Edges + Centers	边缘 + 中心
+Edit	编辑
+Edit Annotation	编辑注释
+Edit blue channel	编辑蓝色通道
+Edit Draw Node	编辑绘制节点
+Edit green channel	编辑绿色通道
+Edit in CLUTer	在 CLUTer 中编辑
+Edit Metadata...	编辑元数据...
+EDIT MODE: Left click a label or right-click a variable entry to edit.	编辑模式：左键单击标签或右键单击变量项进行编辑。
+Edit Note	编辑注释
+Edit red channel	编辑红色通道
+Edit Regions	编辑区域
+Edit Variable ({0})	编辑变量（{0}）
+Editing	编辑中
+Edition: 	版本：
+Editor failed to update label.	编辑器更新标签失败。
+Elapsed: {0}	已用时间：{0}
+Elevation	海拔
+Elevation Flow	海拔流向
+Email	电子邮箱
+Empty	空
+Enable or disable more detailed diagnostic logging.	启用或禁用更详细的诊断日志记录。
+Enable verbose logging	启用详细日志
+Enable Verbose logging for diagnostics and technical usage purposes.	启用详细日志记录，用于诊断和技术用途。
+Enabled	已启用
+Enforce Safe Mode.	强制安全模式。
+Engine on. Build in progress. DO NOT SUSPEND!	引擎运行中，正在构建。请勿挂起！
+Engine on. Click to suspend.	引擎运行中。点击暂停。
+Engine Suspended. Click to resume.	引擎已暂停。点击恢复。
+Ensure all workers are running and their addresses have been entered in the Options.	请确保所有工作节点均在运行，并且已在选项中输入它们的地址。
+Ensure all workers are running and their addresses have been entered in the Options.\n\nIt is important that the Network Jobs path has been set up on this computer as well as on all the Workers, and the same path is centrally available to all. Otherwise the build may fail.	请确保所有工作节点均在运行，并且已在选项中输入它们的地址。\n\n重要的是，必须在此计算机及所有工作节点上设置好网络任务路径，并且该路径能被所有节点共同访问，否则构建可能会失败。
+Enter a filename to search...	输入要搜索的文件名...
+Enter an online floating license key (G3F).	输入在线浮动授权密钥 (G3F)。
+Enter to apply, Esc to cancel	回车应用，Esc 取消
+ENTERPRISE (FLOATING)	企业版（浮动授权）
+Enterprise license required.	需要企业版授权。
+Entries	条目数
+Erase	擦除
+ERROR	错误
+Error	错误
+Error!	错误！
+Error: 	错误：
+Errors	错误
+Est. Data Size	预估数据大小
+Estimated Size	预估大小
+Evaluating devices...	正在评估设备...
+Evening workspace ready.	夜间工作区已就绪。
+Everything is ready.	一切就绪。
+Example Explorer...	示例浏览器...
+Exclude the selected node when Gaea automatically chooses an underlay.	在 Gaea 自动选择底图时排除所选节点。
+Execute Command?	执行命令？
+Execute Network Build	执行网络构建
+Existing license was found. To proceed, the old license must be removed.	发现现有授权。要继续，必须先移除旧授权。
+Existing license was found. To proceed, the old license must be removed.\n\nProceed?	发现现有授权。要继续，必须先移除旧授权。\n\n是否继续？
+Exit	退出
+Exit Gaea.	退出 Gaea。
+Exit: Exit Gaea.	退出：退出 Gaea。
+Exp.	曝光
+Expand or collapse the Data View.	展开或折叠数据视图。
+Expires: 	到期：
+Exploratory	探索型
+Explorer	资源管理器
+Explorer: Show or focus the Explorer panel.	资源管理器：显示或聚焦资源管理器面板。
+Export a macro for reuse in other projects.	导出一个宏以便在其他工程中复用。
+Export BAT	导出 BAT
+Export complete Gaea statistics	导出完整的 Gaea 统计信息
+Export Files	导出文件
+Export Gaea statistics report	导出 Gaea 统计报告
+Export Graph	导出图形
+Export Graph: Export the selected graph for reuse elsewhere.	导出图形：导出所选图形以便在其他地方复用。
+Export Macro: Export a macro for reuse in other projects.	导出宏：导出一个宏以便在其他工程中复用。
+Export PS1	导出 PS1
+Export Template	导出模板
+Export Template: 	导出模板：
+Export the selected graph for reuse elsewhere.	导出所选图形以便在其他地方复用。
+Export tile	导出分块
+Export tiles	导出分块
+Exported {0} of {1}	已导出 {0}/{1}
+Exporting [{0:00}/{1:00}] - {2}...	正在导出 [{0:00}/{1:00}] - {2}...
+Exporting all assets, please wait this may take a while...	正在导出所有资源，请稍候，这可能需要一些时间...
+Exporting Cached Build	正在导出缓存构建
+Exports	导出
+Exposure and Intensity	曝光与强度
+Expression Examples	表达式示例
+Expression is valid.	表达式有效。
+Extended Diagnostics	扩展诊断
+Extended RAM recovery.	扩展内存恢复。
+Factory Reset...	恢复出厂设置...
+Fail	失败
+Failed	失败
+Failed ({0})	失败（{0}）
+Failed saving migratory copy.	保存迁移副本失败。
+Failed to copy property value	复制属性值失败
+Failed to create Preset.	创建预设失败。
+Failed to export Macro.	导出宏失败。
+Failed to get CPU and/or GPU devices. Please update your device drivers.	无法获取 CPU 和/或 GPU 设备。请更新设备驱动程序。
+Failed to get devices when loading Options dialog.	加载选项对话框时无法获取设备。
+Failed to open file.	打开文件失败。
+Failed to open file.\n\n{0}	打开文件失败。\n\n{0}
+Failed to open file: {0}	打开文件失败：{0}
+Failed to paste property value	粘贴属性值失败
+Failed to repair file.	修复文件失败。
+Failed to save file.	保存文件失败。
+Failed to save file.\n\n{0}	保存文件失败。\n\n{0}
+Failed when adding custom dialog locations.	添加自定义对话框位置失败。
+Fast	快速
+Fast Previews	快速预览
+Fast Tiled Processing	快速分块处理
+Fastest	最快
+Favorite	收藏
+Favorites	收藏
+Features	功能特性
+Feedback screenshot fail.	反馈截图失败。
+Field of view	视场角
+File Association Failed	文件关联失败
+File Dialog Shortcuts	文件对话框快捷方式
+File not found	未找到文件
+File not saved!	文件未保存！
+File open failed	文件打开失败
+Filename delimiter	文件名分隔符
+Filename_002_005.ext	Filename_002_005.ext
+Files & Paths	文件与路径
+Filter applied: {0}	已应用筛选：{0}
+Filter by node name or shortcode	按节点名称或缩写码筛选
+Filter Bypassed nodes	筛选已绕过的节点
+Filter similar SatMaps	筛选相似的卫星贴图
+Filters	筛选器
+Final size	最终尺寸
+Final size: 	最终尺寸：
+Finish editing the current shortcode.	请完成当前短代码的编辑。
+Flat mode toggle failed.	切换平面模式失败。
+Flip X	水平翻转
+Floating License releaased	浮动授权已释放
+Floating seat released. Refresh to acquire another seat.	浮动授权名额已释放。请刷新以获取新的名额。
+Floyd Steinberg	弗洛伊德-斯坦伯格
+Flyby	飞越
+Fog	雾
+Force all nodes to rebuild.	强制重新构建所有节点。
+Force Full Range	强制完整范围
+Force low resolution	强制低分辨率
+Force the Onboard dialog	强制显示入门对话框
+FOV (mm)	视场角 (mm)
+FOV (°)	视场角 (°)
+Freelook / First-Person	自由视角 / 第一人称
+Freezing Cached Data to Disk	正在将缓存数据写入磁盘
+From	从
+From {0}:	从 {0}：
+Fullscreen Terminal	全屏终端
+Fullscreen Terminal: 	全屏终端：
+Fullscreen Viewport	全屏视口
+Fullscreen Viewport: 	全屏视口：
+Gaea - Authorize	Gaea - 授权
+Gaea - CLI Usage	Gaea - 命令行用法
+Gaea - Progress	Gaea - 进度
+Gaea 1 key cannot be used.	无法使用 Gaea 1 密钥。
+Gaea 3 - Setup	Gaea 3 - 安装
+Gaea 3 Upgrade Guide	Gaea 3 升级指南
+Gaea 3.0 (3000) - Untitled	Gaea 3.0 (3000) - 未命名
+Gaea 3.0 (3000) Enterprise (Floating)	Gaea 3.0 (3000) 企业版（浮动授权）
+Gaea Build Swarm	Gaea 构建集群
+Gaea Build Swarm ready for execution.	Gaea 构建 Swarm 已就绪，可执行。
+Gaea could not initialize the optimized JIT CPU backend and is using the slower AOT fallback instead. This may reduce CPU computation performance, but does not affect GPU acceleration.	Gaea 无法初始化优化的 JIT CPU 后端，已改用较慢的 AOT 后备方案。这可能会降低 CPU 计算性能，但不影响 GPU 加速。
+Gaea could not initialize the optimized JIT CPU backend and is using the slower AOT fallback instead. This may reduce CPU computation performance, but does not affect GPU acceleration.\n\nWould you like to generate a diagnostics log to help us investigate the issue?	Gaea 无法初始化优化的 JIT CPU 后端，已改用较慢的 AOT 后备方案。这可能会降低 CPU 计算性能，但不影响 GPU 加速。\n\n是否生成诊断日志以帮助我们排查此问题？
+Gaea Dialog	Gaea 对话框
+Gaea failed during startup. Diagnose this issue?	Gaea 启动失败。是否诊断此问题？
+Gaea failed during startup. Diagnose this issue?\n\nIf this is the first time you are seeing this, please try starting Gaea again. If this crash happens frequently, please click YES to diagnose this issue.	Gaea 启动失败。是否诊断此问题？\n\n如果这是首次出现，请尝试重新启动 Gaea。如果此崩溃频繁发生，请点击“是”来诊断此问题。
+Gaea failed to export cached build. Would you like to proceed with a normal build?	Gaea 导出缓存构建失败。是否继续执行常规构建？
+Gaea Feedback Form	Gaea 反馈表单
+Gaea found orphan nodes in this file. Should it place them in new tabs for you to review? If you say NO, then the orphan nodes will be deleted.	Gaea 在此文件中发现了孤立节点。是否将它们放入新的选项卡以便检查？如果选择“否”，这些孤立节点将被删除。
+Gaea Help	Gaea 帮助
+Gaea is in CPU-only mode to provide maximum stability. You can turn it off to use additional devices such as GPU for faster processing.	Gaea 当前处于纯 CPU 模式，以提供最高的稳定性。您可以关闭此模式，以使用 GPU 等其他设备来加快处理速度。
+Gaea is in CPU-only mode to provide maximum stability. You can turn it off to use additional devices such as GPU for faster processing.\n\nIf you face any issues, you can go back to CPU-only mode through the Gaea Diagnostics application.	Gaea 当前处于纯 CPU 模式，以提供最高的稳定性。您可以关闭此模式，以使用 GPU 等其他设备来加快处理速度。\n\n如果遇到任何问题，可以通过 Gaea 诊断应用程序重新切回纯 CPU 模式。
+GAEA POOLS	GAEA 内存池
+Gaea Server timeout	Gaea 服务器超时
+Gaea Terrain Project	Gaea 地形工程
+Gaea Version	Gaea 版本
+Gaea Version {0} is available	Gaea 版本 {0} 已发布
+Gaea will now exit.	Gaea 现在将退出。
+Gaea: 	Gaea：
+GaeaScript	GaeaScript
+Gate Node	门控节点
+GC Allocated	GC 分配
+GC Memory: 	GC 内存：
+Generate Report	生成报告
+Get position from viewport	从视口获取位置
+Go to	转到
+Go To / Restore Camera	转到 / 恢复相机
+Go to {0} (Preview Locked)	转到 {0}（预览已锁定）
+Go to {0} (Underlay / Height Reference)	转到 {0}（底图 / 高度参考）
+Good afternoon.	下午好。
+Good evening.	晚上好。
+Good morning.	早上好。
+Good to see you.	很高兴见到你。
+GPL 3.0	GPL 3.0
+Gradient Metadata	渐变元数据
+Gradient Metadata -	渐变色元数据 -
+Gradient Metadata - {0}	渐变色元数据 - {0}
+Gradient Migration	渐变迁移
+Gradient Sampler	渐变采样器
+Gradient Test	渐变测试
+Gradient {0} was not found.	未找到渐变色 {0}。
+Graph color changed.	图形颜色已更改。
+Graph tab ({0}) renamed	图形标签页（{0}）已重命名
+Graph tab deleted	图形标签页已删除
+Graph toolbox	图形工具箱
+Graph: Show or focus the Graph panel.	图形：显示或聚焦图形面板。
+Grid & Snapping	网格与吸附
+Grid size	网格大小
+Ground	地面
+Grounding	贴地
+Group added.	编组已添加。
+Group Description	编组描述
+Group description	编组描述
+Group renamed: {0} renamed to {1}.	编组已重命名：{0} 重命名为 {1}。
+Group the selected nodes, or remove them from their current group.	将所选节点编组，或将其从当前编组中移除。
+Group tools by category	按类别分组工具
+Group/Ungroup	编组/取消编组
+Half Raw	Half Raw
+Half Raw 16	Half Raw 16
+Hardness	硬度
+Heavy	重型
+HEIGHT	高度
+Height offset	高度偏移
+Height-Scale Ratio: {1}	高宽比：{1}
+Help for Plugins	插件帮助
+Hidden	隐藏
+Hide bookmark shortcuts	隐藏书签快捷键
+Hide from library	从库中隐藏
+Hide graph tabs	隐藏图形标签页
+Hide Node Metrics	隐藏节点指标
+Hide performance metrics on nodes.	隐藏节点上的性能指标。
+High Quality Tiled Processing	高质量分块处理
+Highest Contrast	最高对比度
+Highest contrast	最高对比度
+Highlight frequently used nodes	高亮常用节点
+Highlight new and updated nodes	高亮新增和更新的节点
+Hints	提示
+History	历史
+Host machine name.	主机名。
+Hot / FLIR	热成像 / FLIR
+Hot Memory: 	热内存：
+HTML viewer unavailable. Text fallback.	HTML 查看器不可用，将使用纯文本显示。
+Icon Assignment Failed	图标指定失败
+Icon ID	图标 ID
+ID / Type	ID / 类型
+Idle threshold	空闲阈值
+Idle. Awaiting execution.	空闲。等待执行。
+If reporting a bug, please include steps to reproduce the bug or incorrect behavior.	报告问题时，请附上重现该问题或异常行为的步骤。
+If the error persists, please contact tech support and ask for a License Reset. We apologize for the inconvenience.	如果错误持续存在，请联系技术支持并申请重置授权。给您带来不便，我们深表歉意。
+If this is the first time you are seeing this, please try starting Gaea again. If this crash happens frequently, please click YES to diagnose this issue.	如果这是首次出现，请尝试重新启动 Gaea。如果此崩溃频繁发生，请点击“是”来诊断此问题。
+If you already have, you will find a user key or .lic which you can use to authorize Gaea 2.	如果已经升级，您会获得一个用户密钥或 .lic 文件，可用于授权 Gaea 2。
+If you deauthorize this license, it will revert to the Community Edition until a new license is manually loaded.	取消授权后，在手动加载新授权之前，将恢复为社区版。
+If you delete the variable, it will unbind any other properties it was bound to.	如果删除此变量，它将与所有已绑定的其他属性解除绑定。
+If you face any issues, you can go back to CPU-only mode through the Gaea Diagnostics application.	如果遇到任何问题，可以通过 Gaea 诊断应用程序重新切回纯 CPU 模式。
+If you have a project open in Gaea with this macro being used, you should reload that file for it to take effect.	如果您在 Gaea 中打开了正在使用此宏的工程，需要重新加载该文件才能生效。
+If you release the license, you will revert to the Community Edition until the next time you start Gaea or click Refresh License to attempt to reacquire a Floating License slot.	释放授权后，在下次启动 Gaea 或点击“刷新授权”尝试重新获取浮动授权名额之前，将恢复为社区版。
+If you release the license, you will revert to the Community Edition until the next time you start Gaea or click Refresh License to attempt to reacquire a Floating License slot.\n\nIf you deauthorize this license, it will revert to the Community Edition until a new license is manually loaded.	释放授权后，在下次启动 Gaea 或点击“刷新授权”尝试重新获取浮动授权名额之前，将恢复为社区版。\n\n取消授权后，在手动加载新授权之前，将恢复为社区版。
+Ignore cache	忽略缓存
+Ignore ColorSpace	忽略色彩空间
+Ignore ColorSpace in Build Settings. Useful for Normals and other technical maps.	在构建设置中忽略色彩空间。适用于法线等技术贴图。
+Ignore Underlay	忽略底图
+Ignore Underlay: Exclude the selected node when Gaea automatically chooses an underlay.	忽略底图：在 Gaea 自动选择底图时排除所选节点。
+IgnoreCache	忽略缓存
+Image Tiles	图像分块
+Image tiles	图像分块
+Import	导入
+Import a graph into the current project.	将图形导入当前工程。
+Import a macro into the current project.	将宏导入当前工程。
+Import an image for use in the current project.	导入一张图像到当前工程中使用。
+Import Graph	导入图形
+Import Graph: Import a graph into the current project.	导入图形：将图形导入当前工程。
+Import Image	导入图像
+Import Image: Import an image for use in the current project.	导入图像：导入一张图像到当前工程中使用。
+Import into current file	导入到当前文件
+Import Macro	导入宏
+Import Macro: Import a macro into the current project.	导入宏：将宏导入当前工程。
+Import Torlet	导入图形片段
+Import Torlet: 	导入图形片段：
+In practical terms, your meter/pixel ratio is more important in CG.	在实际操作中，CG 里更看重米/像素的比例。
+Include Diagnostics Log	包含诊断日志
+Include graph navigation in Undo history	在撤销历史中包含图形导航
+Include Screenshot of Main UI	包含主界面的截图
+Incompatible configuration detected!	检测到不兼容的配置！
+Incomplete report.	报告不完整。
+Index must be 0.	索引必须为 0。
+Influences	影响
+Initializing engine...	正在初始化引擎...
+Initializing hardware...	正在初始化硬件...
+Insert a Chokepoint into an existing connection to make complex connections easier to manage.	在现有连接中插入汇聚点，使复杂连接更易管理。
+Insert a Chokepoint to make downstream connections easier to reorganize.	插入一个汇聚点，使下游连接更易整理。
+Insert a node into an existing connection.	在现有连接中插入一个节点。
+Insert Chokepoint	插入汇聚点
+Insert chokepoint at...	在...处插入阻塞点
+Insert chokepoint in connection	在连接中插入汇聚点
+Insert chokepoint in connection: Insert a Chokepoint into an existing connection to make complex connections easier to manage.	在连接中插入汇聚点：在现有连接中插入汇聚点，使复杂连接更易管理。
+Insert Chokepoint: Insert a Chokepoint to make downstream connections easier to reorganize.	插入汇聚点：插入一个汇聚点，使下游连接更易整理。
+Insert node in connection	在连接中插入节点
+Insert node in connection: Insert a node into an existing connection.	在连接中插入节点：在现有连接中插入一个节点。
+Insert token	插入标记
+Install and Close Gaea	安装并关闭 Gaea
+Installing the update will close Gaea.	安装更新将关闭 Gaea。
+Installing the update will close Gaea.\n\nAny unsaved work will be lost. Choose "Not Now" if you want to save your work first.	安装更新将关闭 Gaea。\n\n所有未保存的工作都将丢失。如果希望先保存工作，请选择“稍后”。
+Instructions	说明
+Integrated GPU	集成 GPU
+Integration	集成
+Interaction	交互
+Interface	界面
+Interface Scale	界面缩放
+Interface Scale (100%)	界面缩放 (100%)
+Internal Command	内部命令
+Interpolation	插值
+Invalid characters in name.	名称中包含无效字符。
+Invalid color. Use #AARRGGBB.	无效颜色。请使用 #AARRGGBB 格式。
+Invalid height offset. Use meters with '.' as the decimal separator.	无效的高度偏移。请使用以“.”作为小数分隔符的米为单位。
+Invalid Location	无效位置
+Invalid migration report icons.	迁移报告图标无效。
+INVALID PATH. Check the path for illegal characters.	无效路径。请检查路径中是否含有非法字符。
+Invalid value	无效值
+Invert active curve output	反转当前曲线输出
+Invert the elevation mask, keeping geometric edge falloff.	反转海拔遮罩，同时保留几何边缘衰减。
+Is Building	正在构建
+It is important that the Network Jobs path has been set up on this computer as well as on all the Workers, and the same path is centrally available to all. Otherwise the build may fail.	重要的是，必须在此计算机及所有工作节点上设置好网络任务路径，并且该路径能被所有节点共同访问，否则构建可能会失败。
+It seems you have Export nodes prepared to send data to a plugin. Note that marking nodes for Export will NOT send data to plugins.	看起来您有准备向插件发送数据的导出节点。请注意，将节点标记为导出并不会向插件发送数据。
+It seems you have Export nodes prepared to send data to a plugin. Note that marking nodes for Export will NOT send data to plugins.\n\nDo you still want to mark this node for export?	看起来您有准备向插件发送数据的导出节点。请注意，将节点标记为导出并不会向插件发送数据。\n\n仍要将此节点标记为导出吗？
+Item snapping	项目吸附
+Job Builder	任务构建器
+JSON	JSON
+Keeping the systems warm.	让系统保持预热。
+Keeping things cool and productive.	保持冷静，高效产出。
+Keyboard Movement	键盘移动
+L Bottom	L 底部
+L Top	L 顶部
+Last render redraw failed.	上次渲染重绘失败。
+Lava / Heat	熔岩 / 热力
+Layout node applied on all nodes	布局节点已应用于所有节点
+Layout node applied on multiple selected nodes	布局节点已应用于多个选定节点
+Layout node applied on {0}	布局节点已应用于 {0}
+Let's make something remarkable.	让我们创造非凡之作。
+Let's start the week well.	让我们好好开启这一周。
+Library Preview Size	库预览大小
+License	授权
+License Acquired (Cloud)	已获取授权（云端）
+License Acquired (Local)	已获取授权（本地）
+License activation failed.	授权激活失败。
+License Agreement	许可协议
+License Authorized	授权已激活
+License could not be released. Contact tech support for manual deactivation.	无法释放授权。请联系技术支持进行手动停用。
+License deauthorized.	授权已取消。
+License has been released.	授权已释放。
+License Management	授权管理
+License Manager	授权管理器
+License Manager: Load a new license, or manage existing license.	授权管理：加载新授权或管理现有授权。
+License Released	授权已释放
+License released successfully. Gaea will now exit.	授权已成功释放。Gaea 现在将退出。
+License server	授权服务器
+License Type: 	授权类型：
+Licensed To: 	授权给：
+Light to Dark	浅到深
+Light to dark	由亮到暗
+Lightest	最亮
+LightOrange	浅橙
+Lime	青柠
+Limit node shortcuts to the graph	将节点快捷键限制在图形内
+Lists all commands.	列出所有命令。
+LO Ds	LOD 数量
+LO ds	LOD 数量
+Load a new license, or manage existing license.	加载新授权或管理现有授权。
+Load a saved workspace layout.	加载已保存的工作区布局。
+Load Bake Cache	加载烘焙缓存
+Load Bake Cache: 	加载烘焙缓存：
+Load Camera settings...	加载相机设置...
+Load from Clipboard	从剪贴板加载
+Load from file...	从文件加载...
+Load Layout	加载布局
+Load License...	加载授权...
+Load Offloaded Cache	加载已卸载的缓存
+Load Overlay	加载叠加图
+Load Position...	加载位置...
+Load State	加载状态
+Load variables from JSON file...	从 JSON 文件加载变量...
+Loaded Modules	已加载模块
+Loading Baked Cache	正在加载烘焙缓存
+Loading baked cache...	正在加载烘焙缓存...
+Loading engine...	正在加载引擎...
+Loading migration report…	正在加载迁移报告…
+Loading preview	正在加载预览
+Loading preview, please wait this may take a while...	正在加载预览，请稍候，这可能需要一些时间...
+Located {0} (#{1}).	已定位 {0}（#{1}）。
+Location of build files.	构建文件所在位置。
+Location: 	位置：
+Lock	锁定
+Lock Aspect	锁定宽高比
+Lock Node	锁定节点
+Lock Node Preview	锁定节点预览
+Lock Preview to Node	将预览锁定到节点
+Lock Preview to Node: Toggle whether the viewport preview is locked to the selected node.	将预览锁定到节点：切换视口预览是否锁定到所选节点。
+Lock the viewport preview to this node so upstream edits are shown through this point in the graph.	将视口预览锁定到此节点，使上游编辑通过图中的这一节点显示。
+Lock viewport to this node	将视口锁定到此节点
+LOCKED	已锁定
+Logged-in user name.	已登录的用户名。
+Macro Detected in Bake Chain	烘焙链中检测到宏
+Macro Exists	宏已存在
+Macro ID	宏 ID
+Macro ID preview: {0}	宏 ID 预览：{0}
+Magenta	洋红
+Maintenance	维护
+Make moved graph items align to the grid.	让移动的图形项对齐到网格。
+Make moved graph items align with nearby items.	让移动的图形项对齐到附近的项。
+Making use of the quiet weekend.	享受宁静的周末。
+Managed Heap	托管堆
+Management	管理
+Manager port	管理器端口
+Manual reset of Cancellation Token.	手动重置取消令牌。
+Map redraw failed.	贴图重绘失败。
+Mark all	全部标记
+Mark for Export: Toggle whether the selected node is marked for build output.	标记为导出：切换所选节点是否标记为构建输出。
+Mark Node For Save	标记节点待保存
+Mark none	全部取消标记
+Mark the selected node for build output.	将所选节点标记为构建输出。
+Markdown report exported.	Markdown 报告已导出。
+Marked For Export	已标记导出
+Marmoset Toolbag	Marmoset Toolbag
+Mask Colors	遮罩颜色
+Mask Display	遮罩显示
+Mask gradient	遮罩渐变
+Mask Mode	遮罩模式
+Masking	遮罩
+Match flexibility	匹配灵活度
+Matching minimum version...	正在匹配最低版本...
+Maximize or restore the Gaea window.	最大化或还原 Gaea 窗口。
+Maximize Window	最大化窗口
+Maximize Window: Maximize or restore the Gaea window.	最大化窗口：最大化或还原 Gaea 窗口。
+Maximum RAM Recovery	最大内存回收
+Maximum results	最大结果数
+Maya	Maya
+Measure	测量
+Measure Tools	测量工具
+MEMORY	内存
+Memory	内存
+Memory Corrupted. Unexpected memory address pointer.	内存损坏：出现意外的内存地址指针。
+Memory Dots	内存指示点
+Memory Optimization	内存优化
+Memory released is optimistic. Actual release may take longer.	释放的内存量是乐观估计，实际释放可能需要更长时间。
+Memory Warning!	内存警告！
+Message	消息
+Metric	公制
+Migration	迁移
+Migration Log Failure	迁移日志失败
+Migration Report	迁移报告
+Migration report	迁移报告
+Migration Report could not be shown.	无法显示迁移报告。
+Migration report exceeds the supported size limit.	迁移报告超出支持的大小限制。
+Migration report failed.	迁移报告失败。
+Mineral / Ore	矿物 / 矿石
+Minimize the Gaea window.	最小化 Gaea 窗口。
+Minimize Window	最小化窗口
+Minimize Window: Minimize the Gaea window.	最小化窗口：最小化 Gaea 窗口。
+Minimum allocation estimate. Releases are optimistic; actual memory demand may be higher.	最低分配预估值。释放量为乐观估计，实际内存需求可能更高。
+Missing	缺失
+Missing migration report asset.	缺少迁移报告资源。
+Missing node	缺失节点
+Missing node ({0})	缺失节点（{0}）
+MIT License	MIT 许可
+Mixed	混合
+Mixed flow	混合流
+Mixed Resolutions	混合分辨率
+mm	毫米
+Mode: 	模式：
+Modifier could not be applied.	无法应用修改器。
+Modify Gradient	修改渐变
+Monday systems are online.	周一系统已上线。
+Monitor {0}	显示器 {0}
+Monitor {0} (Primary)	显示器 {0}（主显示器）
+More details	更多详情
+Morning systems are online.	早晨系统已上线。
+Most Complex	最复杂
+Most complex	最复杂
+Most Neutral	最中性
+Most neutral	最中性
+Most Saturated	最饱和
+Most saturated	最高饱和度
+Most Vegetation	最多植被
+Most vegetation	最多植被
+Most Water	最多水体
+Most water	最多水体
+Mountain Classic	经典
+Mountain Expansive	扩张型
+Mountain Gentle	柔和
+Mountain Imposing	雄伟
+Mountain Peaks	山峰
+Mountain Standalone	独立
+Move	移动
+Move Node Down	下移节点
+Move Node Up	上移节点
+Move the selected nodes slightly downward.	将所选节点略微向下移动。
+Move the selected nodes slightly to the left.	将所选节点略微向左移动。
+Move the selected nodes slightly to the right.	将所选节点略微向右移动。
+Move the selected nodes slightly upward.	将所选节点略微向上移动。
+Multi Combine	多重合并
+Multi Layers	多层
+Multi Mixer	多路混合器
+Multiple nodes added.	已添加多个节点。
+Multiple nodes deleted.	已删除多个节点。
+Multiple nodes inserted in connection.	已在连接中插入多个节点。
+Mutate All	全部变异
+Mutate All: Randomize Seed properties across all applicable nodes to create a new terrain variation.	全部变异：随机化所有适用节点的种子属性，生成新的地形变化。
+Mutate Selected / All	变异所选 / 全部
+Mutate the selected nodes, or all applicable nodes when nothing is selected.	对所选节点进行变异；未选择时对所有适用节点变异。
+Mutate: Randomize Seed properties on the selected node to create a variation.	变异：随机化所选节点的种子属性以生成变化。
+Mute	静音
+My Account	我的账户
+Name cannot be empty.	名称不能为空。
+Name of the current Region, if any.	当前区域的名称（如有）。
+Name: 	名称：
+Named Nodes	已命名节点
+Navigate Existing Nodes	导航到现有节点
+Navigate to	导航到
+Needs Baking	需要烘焙
+Network & Licensing	网络与授权
+Network Build: 	网络构建：
+Network Jobs	网络任务
+Neutral	中性
+Neutral coverage	中性覆盖
+New draft	新建草稿
+New File	新建文件
+New File: Create a new terrain project.	新建文件：创建新的地形工程。
+New from Template	从模板新建
+New from template...	从模板新建...
+New from Template: Create a new terrain project from a template.	从模板新建：从模板创建新的地形工程。
+New graph tab ({0}) added	已添加新的图形标签页（{0}）
+New Graph Tab: Create a new graph tab to organize part of the terrain graph separately.	新建图形标签页：创建新的图形标签页，单独组织部分地形图。
+New Note added	已添加新注释
+New region added	已添加新区域
+New Tab	新建标签页
+Next to Project	工程旁
+Nickname	昵称
+Night mode engaged.	夜间模式已启用。
+No Build Profiles Found...	未找到构建配置...
+No cached outputs	无缓存输出
+No commands registered	未注册任何命令
+No custom layouts found	未找到自定义布局
+No data	无数据
+No desktop monitors were found.	未找到桌面显示器。
+No export nodes selected	未选择导出节点
+No filters	无筛选
+No free slots available.	没有可用的空闲名额。
+No matching commands	没有匹配的命令
+No migration report is available for this project.	此项目没有可用的迁移报告。
+No nodes to bake	没有可烘焙的节点
+No point selected	未选择点
+No protocol handler registered.	未注册协议处理程序。
+No published portals.	没有已发布的传送门。
+No Spline	无样条
+No spline	无样条线
+No valid license was acquired.	未获取到有效授权。
+No workers list set.You must set the worker IP address and port in Options dialog under network build.	未设置工作节点列表。您必须在网络构建的选项对话框中设置工作节点的 IP 地址和端口。
+NODE	节点
+Node added: {0}	已添加节点：{0}
+Node deleted: {0}.	节点已删除：{0}。
+Node icons	节点图标
+Node Info	节点信息
+Node is not connected	节点未连接
+Node renamed: {0} renamed to {1}.	节点已重命名：{0} 重命名为 {1}。
+Node Search	节点搜索
+Node Shortcodes	节点缩写码
+Node Time	节点耗时
+Node {0} added to bookmark	节点 {0} 已添加到书签
+Node {0} preview lock removed.	已移除节点 {0} 的预览锁定。
+Node {0} removed from bookmarks	节点 {0} 已从书签中移除
+Node {0} replaced with {1}.	节点 {0} 已替换为 {1}。
+Node(s) duplicated.	节点已复制。
+Node(s) marked for export.	节点已标记为导出。
+Node(s) were mutated.	节点已变异。
+Node(s) were reset.	节点已重置。
+Nodes are building, are you sure you want close the existing project?	节点正在构建，确定要关闭现有项目吗？
+Nodes are building?	节点正在构建中？
+Nodes must be baked	节点必须烘焙
+Nodes {0} inserted in connection.	已在连接中插入节点 {0}。
+NodeStack	节点栈
+Not a Gaea migration report.	不是 Gaea 迁移报告。
+Not available in this edition.	此版本中不可用。
+Not Now	稍后
+Note ({0}) deleted	注释（{0}）已删除
+Note: if you find yourself using this too frequently, you may want to Bake some nodes instead to free up memory.	提示：如果您发现自己过于频繁地使用此功能，不妨改为烘焙部分节点以释放内存。
+NOTE: The estimate shows the minimum amount of allocations. Actual numbers may be higher.	注意：此预估显示的是最低分配量，实际数值可能更高。
+Notes	备注
+Nudge Nodes	微移节点
+Nudge Nodes Down	向下微移节点
+Nudge Nodes Left	向左微移节点
+Nudge Nodes Right	向右微移节点
+Nudge Nodes Up	向上微移节点
+Official Layouts	官方布局
+Offload inactive cache from RAM to disk	将非活动缓存从内存卸载到磁盘
+OK	确定
+Ok	确定
+Old Beta File	旧版测试文件
+Old Files Only (45 days)	仅旧文件（45 天）
+Olive	橄榄
+Omit the primary port name from output filenames	输出文件名中省略主端口名称
+On-Screen Controls	屏幕控件
+Only allow commands from sources you trust.	仅允许来自可信来源的命令。
+Open an Autosave recovery point.	打开一个自动保存恢复点。
+Open an existing terrain project.	打开现有的地形工程。
+Open and suspend engine	打开并暂停引擎
+Open Autosave	打开自动保存
+Open Autosave Entry	打开自动保存记录
+Open Autosave: Open an Autosave recovery point.	打开自动保存：打开一个自动保存恢复点。
+Open Build Folder	打开构建文件夹
+Open Build Folder: Open the folder containing build output files.	打开构建文件夹：打开包含构建输出文件的文件夹。
+Open download page	打开下载页面
+Open Examples	打开示例
+Open Examples: Browse and open example projects.	打开示例：浏览并打开示例工程。
+Open File	打开文件
+Open file...	打开文件...
+Open File: Open an existing terrain project.	打开文件：打开现有的地形工程。
+Open Gaea diagnostics and troubleshooting tools.	打开 Gaea 诊断与故障排除工具。
+Open Gaea settings and preferences.	打开 Gaea 设置和偏好。
+Open Image	打开图像
+Open Last	打开上次
+Open Last Debug State	打开上次调试状态
+Open Last File	打开上次文件
+Open Last File: Open the most recently used terrain project.	打开上次的文件：打开最近使用过的地形工程。
+Open license management and activation options.	打开授权管理与激活选项。
+Open or Close Spline	打开或闭合样条
+Open queue	打开队列
+Open region controls for building or refining selected areas of the terrain separately.	打开区域控制，以分别构建或细化地形的选定区域。
+Open Screenshots Folder: Open the folder containing saved screenshots.	打开截图文件夹：打开包含已保存截图的文件夹。
+Open the Artifact Manager to manage Gaea files, Cache folders, and other such data repositories.	打开工件管理器，管理 Gaea 文件、缓存文件夹及其他此类数据存储位置。
+Open the Build settings for the current project.	打开当前工程的构建设置。
+Open the feedback tool to send comments or report an issue.	打开反馈工具以发送意见或报告问题。
+Open the folder containing build output files.	打开包含构建输出文件的文件夹。
+Open the folder containing saved screenshots.	打开包含已保存截图的文件夹。
+Open the Gaea console.	打开 Gaea 控制台。
+Open the Gaea start page.	打开 Gaea 起始页。
+Open the Gaea2Houdini integration tools.	打开 Gaea2Houdini 集成工具。
+Open the Gaea2Unreal integration tools.	打开 Gaea2Unreal 集成工具。
+Open the global Command Finder to search for and execute any command.	打开全局命令查找器，搜索并执行任意命令。
+Open the matching project and terrain to locate this node.	打开匹配的项目和地形以定位此节点。
+Open the menu for adding a modifier to the selected node.	打开为所选节点添加修改器的菜单。
+Open the most recently used terrain project.	打开最近使用过的地形工程。
+Open the Portal menu to create, remove, or connect Portal connections for the selected node.	打开传送门菜单，为所选节点创建、移除或连接传送门连接。
+Open the selected Autosave entry.	打开所选的自动保存条目。
+Open this report in Gaea to locate affected nodes.	在 Gaea 中打开此报告以定位受影响的节点。
+Opening file...	正在打开文件...
+Operation	操作
+Optimal settings could not set. Please try again later, or contact Tech Support.	无法设置优化设置。请稍后重试，或联系技术支持。
+Optimal Settings Enforced	已强制应用优化设置
+Optimization complete. Approximately {0} freed.	优化完成。约释放 {0}。
+Optimize RAM	优化内存
+Option 1	选项 1
+Option 2	选项 2
+Option 3	选项 3
+Options could not load monitors!	选项无法加载显示器列表！
+Options: Change Gaea's Preferences and User Options to customize how Gaea works to your preferences.	选项：更改 Gaea 的偏好设置和用户选项，按您的喜好自定义 Gaea 的工作方式。
+Orange	橙色
+Orbit	环绕
+Ordered values	有序数值
+Original Order	原始顺序
+Original order	原始顺序
+Original type not recorded	未记录原始类型
+Orphan Variables Detected	检测到孤立变量
+Orphans	孤立节点
+Other changes	其他更改
+Other Commands	其他命令
+Other locations remain accessible by entering a path or using the breadcrumb bar.	输入路径或使用面包屑导航栏仍可访问其他位置。
+Other States	其他状态
+Other Uses:	其他用途：
+Outgoing Connections	输出连接
+Output as	输出为
+Output override	输出覆盖
+Output:	输出：
+Output: 	输出：
+OUTPUTS	输出
+Overlap	重叠
+Overlay columns	叠加列
+Overlay Detected:	检测到叠加层：
+Overlay Detected: {0}	检测到叠加层：{0}
+Overlays	叠加层
+Override Resolution	覆盖分辨率
+Override Resolution: 0	覆盖分辨率：0
+Override Resolution: 1024	覆盖分辨率：1024
+Override Resolution: 2048	覆盖分辨率：2048
+Override Resolution: 256	覆盖分辨率：256
+Override Resolution: 4096	覆盖分辨率：4096
+Override Resolution: 512	覆盖分辨率：512
+Override Resolution: 8192	覆盖分辨率：8192
+Overrides only	仅显示覆盖项
+Overwrite {0}	覆盖 {0}
+Paint	绘制
+Paint toward the selected height	向所选高度绘制
+Painter Additive	画笔 叠加
+Painter Erase	画笔 擦除
+Painter Hardness	画笔 硬度
+Painter Intensity	画笔 强度
+Painter Lite	画笔 精简
+Painter Size	画笔 大小
+Panel density	面板密度
+Parameter Editing	参数编辑
+Passive Baking When Idle	空闲时被动烘焙
+Passive Baking When Idle: 	空闲时被动烘焙：
+Passive cache deleted.	被动缓存已删除。
+Passive cache was not found.	未找到被动缓存。
+Paste clipboard contents.	粘贴剪贴板内容。
+Paste color	粘贴颜色
+Paste copied or cut nodes into the graph.	将复制或剪切的节点粘贴到图形中。
+Paste Nodes	粘贴节点
+Paste Properties: Apply copied properties to the selected node.	粘贴属性：将复制的属性应用到所选节点。
+Paste Selection	粘贴所选
+Paste: Paste clipboard contents.	粘贴：粘贴剪贴板内容。
+Path has Risky Characters	路径包含风险字符
+Peak RAM: 	峰值内存：
+PERFORMANCE	性能
+Persist Bake Data	保留烘焙数据
+Persist Bake Data: 	保留烘焙数据：
+Picker options	取色器选项
+Pin frequently used nodes	固定常用节点
+Pink	粉色
+Pinned colors	固定的颜色
+Pivot	轴心
+Pivot X	轴心 X
+Pivot Y	轴心 Y
+Please choose a different location.	请选择其他位置。
+Please install the latest Visual C++ runtime to ensure Gaea functions correctly.	请安装最新的 Visual C++ 运行时以确保 Gaea 正常运行。
+Please note, some advanced features such as Prime Folders may not work.	请注意，某些高级功能（如预热文件夹）可能无法使用。
+Please try again later or download the installer manually.	请稍后重试，或手动下载安装程序。
+Please visit the website https://quadspinner.com/FAQ for more information.	请访问 https://quadspinner.com/FAQ 了解更多信息。
+Please wait	请稍候
+Please wait, collecting diagnostics data...	请稍候，正在收集诊断数据...
+Please wait, initializing...	请稍候，正在初始化...
+Please wait, loading devices...	请稍候，正在加载设备...
+Please wait, recreating previews...	请稍候，正在重建预览...
+Please wait, scanning compute devices...	请稍候，正在扫描计算设备...
+Please wait, this may take some time...	请稍候，这可能需要一些时间...
+Please wait...	请稍候...
+Plugins	插件
+PLY Binary (.ply)	PLY 二进制 (.ply)
+Pooled	已池化
+Populate Recent Projects on startup	启动时填充最近工程
+Port added	已添加端口
+Port removed	已移除端口
+Portals	传送门
+Portals: Open the Portal menu to create, remove, or connect Portal connections for the selected node.	传送门：打开传送门菜单，为所选节点创建、移除或连接传送门连接。
+Position X	位置 X
+Position Y	位置 Y
+Potential Export Conflict	潜在导出冲突
+Prefer Dropdowns instead of Option Grids	优先使用下拉菜单而非选项网格
+Preferences	首选项
+Preferences may be corrupted. Reset to defaults?	首选项可能已损坏。是否重置为默认值？
+Preferred devices loaded.	首选设备已加载。
+Preflight	预检
+Preparing caches 8K Preview	正在准备 8K 预览缓存
+Preparing Diagnostics Log	正在准备诊断日志
+Preserve Detail	保留细节
+Preset	预设
+Preset colors	预设颜色
+Preset Name cannot be empty.	预设名称不能为空。
+Presets, screenshots, and other user-level Gaea files.	预设、截图及其他用户级 Gaea 文件。
+Preview	预览
+Preview Density	预览密度
+Preview Features	预览功能
+Preview locked to Node {0}.	预览已锁定到节点 {0}。
+Previous color - click to restore	上一个颜色 - 点击恢复
+Previous recovery data	之前的恢复数据
+Primary Cache	主缓存
+Primary Only	仅主缓存
+Prioritize nodes with higher usage	优先考虑使用频率较高的节点
+Privacy & Diagnostics	隐私与诊断
+Privacy Policy	隐私政策
+Proceed?	是否继续？
+Processing bucket	处理桶
+Processing buckets	处理桶
+Product: 	产品：
+Profile name	配置名称
+PROJECT	项目
+Project Thumbnails	工程缩略图
+PROJECT · {0}	项目 · {0}
+Project:	工程：
+Projects	工程
+Properties: Show or focus the Properties panel.	属性：显示或聚焦属性面板。
+Property Expanders: Expand One at a Time	属性展开器：一次只展开一个
+Property {0} bound to variable {1}	属性 {0} 已绑定到变量 {1}
+Proxy	代理
+Publish	发布
+Publish Resource	发布资源
+Published portals.	已发布的传送门。
+Published successfully.	发布成功。
+Publishing failed.	发布失败。
+Publishing was cancelled.	发布已取消。
+Purge unnecessary cache during builds	构建期间清除不必要的缓存
+Purple	紫色
+QUADSPINNER	QUADSPINNER
+Queue cancelled.	队列已取消。
+Queue execution finished. See individual job status.	队列执行完成，请查看各任务状态。
+Quick Navigation	快速导航
+R Bottom	R 底部
+R Top	R 顶部
+Raise terrain by the selected height per stroke	每笔按所选高度抬升地形
+Randomize Seed properties across all applicable nodes to create a new terrain variation.	随机化所有适用节点的种子属性，生成新的地形变化。
+Randomize Seed properties on the selected node to create a variation.	随机化所选节点的种子属性以生成变化。
+Readout unavailable	读数不可用
+Readouts	读数
+Readouts: Show or focus the Readouts panel.	读数：显示或聚焦读数面板。
+Ready	就绪
+Ready for the next task.	准备好迎接下一个任务。
+Ready to export	可导出
+Ready when you are.	随时待命。
+Real scale {0}m/px	真实比例：{0}m/px
+Real scale {0}m/px\nHeight-Scale Ratio: {1}	真实比例：{0}m/px\n高宽比：{1}
+Realistic	写实
+Rebuild All	全部重建
+Rebuild all nodes in the graph.	重新构建图形中的所有节点。
+Rebuild Nodes	重建节点
+Rebuild the selected node to refresh its result.	重新构建所选节点以刷新其结果。
+Recall	调用
+Recent	最近
+Recent colors	最近使用的颜色
+Recent Seeds	最近的种子
+Record Animation: 	录制动画：
+Record Animations	录制动画
+Recover RAM while preserving performance.	在保持性能的同时回收内存。
+Recovered Graph {0}	已恢复的图形 {0}
+RECOVERY DATA	恢复数据
+Recovery metadata unavailable	恢复元数据不可用
+Red-White	红白
+Redo	重做
+Redo (Ctrl+Y)	重做 (Ctrl+Y)
+Redo the most recently undone change.	重做最近一次撤销的更改。
+Reduce 10 Random Stops	精简为 10 个随机色标
+Reduce Half	减半
+Reduce Stops	减少色标
+Reference opacity	参考不透明度
+Refresh All	全部刷新
+Refresh All: Rebuild all nodes in the graph.	全部刷新：重新构建图形中的所有节点。
+Refresh Selected / All	刷新所选 / 全部
+Refresh the selected nodes, or all nodes when nothing is selected.	刷新所选节点；未选择时刷新所有节点。
+Refresh: Rebuild the selected node to refresh its result.	刷新：重新构建所选节点以刷新其结果。
+Refreshing all	正在全部刷新
+Refreshing all nodes. Please wait, this may take a few moments...	正在刷新所有节点，请稍候，这可能需要一点时间...
+Region 001	区域 001
+Region A	区域 A
+Region B	区域 B
+Region deleted	已删除区域
+Region deleted {0}	已删除区域 {0}
+Release License	释放授权
+Release License?	释放授权？
+Release Notes	发行说明
+Released	已释放
+Remember Layout on Close	关闭时记住布局
+Remember Layout on Close: 	关闭时记住布局：
+Remember the current workspace layout when Gaea closes.	在 Gaea 关闭时记住当前工作区布局。
+Remove	移除
+Remove baking from all baked nodes in the project.	移除工程中所有已烘焙节点的烘焙。
+Remove baking from the selected nodes so they can be recalculated and edited normally.	移除所选节点的烘焙，使其可正常重新计算和编辑。
+Remove First 10 Stops	移除前 10 个色标
+Remove from history	从历史记录中移除
+Remove from the list	从列表中移除
+Remove Last 10 Stops	移除后 10 个色标
+Remove Portal	移除传送门
+Remove region	移除区域
+Remove?	移除？
+Removed	已移除
+Rename the selected node.	重命名所选节点。
+Rename Variable	重命名变量
+Rename...	重命名...
+Rename: Rename the selected node.	重命名：重命名所选节点。
+Render Quality	渲染质量
+Rendering 8K Preview	正在渲染 8K 预览
+Rendering at {0} x {1}	正在渲染 {0} x {1}
+Rented	已租用
+Repair attempt failed.	修复尝试失败。
+Repair attempt was successful.	修复尝试成功。
+Repair File	修复文件
+Repair File: 	修复文件：
+Repaired	已修复
+Replace Node	替换节点
+Replace Node: Replace the selected node while preserving the surrounding graph where possible.	替换节点：替换所选节点，并尽可能保留周围的图形。
+Replace the selected node while preserving the surrounding graph where possible.	替换所选节点，并尽可能保留周围的图形。
+Replace the selected visible connections with Portal connections to reduce graph clutter.	用传送门连接替换所选可见连接，以减少图形杂乱。
+Report exceeds 32 MB.	报告超过 32 MB。
+Report is too large.	报告过大。
+Report path	报告路径
+Requires a restart and produces substantially larger logs.	需要重启，并会生成大得多的日志。
+Requires a restart.	需要重启。
+Requires attention	需要注意
+Requires driver update	需要更新驱动
+Reset active curve to linear	将当前曲线重置为线性
+Reset All	全部重置
+Reset Autosave	重置自动保存
+Reset Autosave: Restart the current Autosave interval timer.	重置自动保存：重新开始当前的自动保存间隔计时器。
+Reset background	重置背景
+Reset Camera	重置相机
+Reset Cancellation Token	重置取消令牌
+Reset composition, masking and terrain integration (existing composition reset)	重置合成、遮罩和地形集成（将重置现有合成）
+Reset Elevation	重置海拔
+Reset Layout	重置布局
+Reset Layout: Reset the workspace layout.	重置布局：重置工作区布局。
+Reset Page	重置页面
+Reset Preferences	重置首选项
+Reset Settings to Factory Defaults?	要将设置恢复为出厂默认值吗？
+Reset the graph to its default zoom level.	将图形重置为默认缩放级别。
+Reset the selected node to its default settings.	将所选节点重置为默认设置。
+Reset the workspace layout.	重置工作区布局。
+Reset to default	重置为默认
+Reset to Default Layout	重置为默认布局
+Reset to Factory Defaults	恢复出厂设置
+Reset to Factory Defaults: 	恢复出厂设置：
+Reset Transform	重置变换
+Reset: Reset the selected node to its default settings.	重置：将所选节点重置为默认设置。
+Resolution (0 = default)	分辨率（0 = 默认）
+Resolution and target node cannot be negative.	分辨率和目标节点不能为负数。
+Resolution changed	分辨率已更改
+Resolution limit for {0} Edition	{0} 版的分辨率限制
+Resource	资源
+Resource publish failed.	资源发布失败。
+Resource Type	资源类型
+Resources	资源
+Restart Gaea	重启 Gaea
+Restart Gaea for all devices to be loaded.	重启 Gaea 以加载所有设备。
+Restart Gaea for new license server location to take effect.	重启 Gaea 使新的授权服务器地址生效。
+Restart Gaea with all devices enabled!	请启用所有设备后重新启动 Gaea！
+Restart the current Autosave interval timer.	重新开始当前的自动保存间隔计时器。
+Restore the previous window layout	恢复之前的窗口布局
+Retired port	已停用端口
+Reverse Flow	反转流向
+Reverse Q/E vertical pan direction	反转 Q/E 垂直平移方向
+Reverse Stops	反转色标
+Revert To Saved	还原到已保存
+Revert to saved state?	恢复到已保存的状态？
+Revert To Saved: Discard unsaved changes and return to the last manually saved version.	还原到已保存：放弃未保存的更改并返回到上次手动保存的版本。
+Review	审阅
+Review items	检查项目
+Review Orphan Nodes?	检查孤立节点？
+RGB 8-bit	RGB 8 位
+RGB Float	RGB 浮点
+Run builds using saved build profiles or batch configurations.	使用已保存的构建配置或批量配置执行构建。
+Run queue	运行队列
+Run the node once	运行节点一次
+Running in background...	正在后台运行...
+Running {0} of {1}	正在运行 {0}/{1}
+Safe Action: Files are not deleted, but sent to the Recycle Bin.	安全操作：文件不会被删除，而是移入回收站。
+Safety Autosave	安全自动保存
+Sample Reference	示例参考
+Samples Captured: {0}/{1}	已捕获样本：{0}/{1}
+Save .bak file when saving Projects	保存工程时保存 .bak 文件
+Save 2D View	保存 2D 视图
+Save a new incremented copy of the current project without overwriting the previous copy.	保存当前工程的新增量副本，不覆盖之前的副本。
+Save a screenshot of the viewport.	保存视口的截图。
+Save an image of the graph to a chosen file.	将图形图像保存到指定文件。
+Save as SatMap	另存为卫星贴图
+Save cache to disk when closing a project	关闭工程时将缓存保存到磁盘
+Save cached build?	保存缓存构建？
+Save Camera settings as...	相机设置另存为...
+Save changes to the current terrain project.	将更改保存到当前地形工程。
+Save Color Map to File	将颜色贴图保存到文件
+Save Current as Default	将当前保存为默认
+Save Current as Default: Save the current workspace layout as the default.	将当前保存为默认：将当前工作区布局保存为默认布局。
+Save Current Node preview	保存当前节点预览
+Save File	保存文件
+Save File As	文件另存为
+Save File As: Save the current terrain project to a new file.	另存为：将当前地形工程保存为新文件。
+Save File to Proceed	保存文件以继续
+Save File: Save changes to the current terrain project.	保存文件：将更改保存到当前地形工程。
+Save Graph Screenshot	保存图形截图
+Save Graph Screenshot As	图形截图另存为
+Save Graph Screenshot As: Save an image of the graph to a chosen file.	图形截图另存为：将图形图像保存到指定文件。
+Save Image...	保存图像...
+Save image...	保存图像...
+Save Incremental: Save a new incremented copy of the current project without overwriting the previous copy.	增量保存：保存当前工程的新增量副本，不覆盖之前的副本。
+Save JSON Schema...	保存 JSON 架构...
+Save Layout	保存布局
+Save Layout...	保存布局...
+Save Layout: Save the current workspace layout.	保存布局：保存当前工作区布局。
+Save Position...	保存位置...
+Save Preset	保存预设
+Save project and refresh	保存工程并刷新
+Save queue	保存队列
+Save Screenshot to Clipboard	保存截图到剪贴板
+Save Screenshot to Clipboard: 	将截图保存到剪贴板：
+Save Terrain	保存地形
+Save Terrain Template	保存地形模板
+Save terrain?	保存地形？
+Save the current terrain project to a new file.	将当前地形工程保存为新文件。
+Save the current workspace layout as the default.	将当前工作区布局保存为默认布局。
+Save the current workspace layout.	保存当前工作区布局。
+Save the viewport screenshot to a chosen file.	将视口截图保存到指定文件。
+Save Viewport Screenshot	保存视口截图
+Save Viewport Screenshot As	视口截图另存为
+Save Viewport Screenshot As: Save the viewport screenshot to a chosen file.	视口截图另存为：将视口截图保存到指定文件。
+Save Viewport Screenshot: Save a screenshot of the viewport.	保存视口截图：保存视口的截图。
+Saved Seeds	已保存的种子
+SAVING	正在保存
+Saving options file	正在保存选项文件
+Scale {0} × {1}	缩放 {0} × {1}
+Scan Hardware	扫描硬件
+Scores are heuristic color characteristics, not measured material percentages.	评分为启发式颜色特征，并非实测的材质百分比。
+Screenshot copied to clipboard	截图已复制到剪贴板
+Screenshot saved	截图已保存
+Screenshot to Clipboard	截图到剪贴板
+Screenshots	截图
+Search for and run Gaea commands from one place.	在一个地方搜索并运行 Gaea 命令。
+Search for nodes.	搜索节点。
+Search nodes...	搜索节点...
+Search PRESETS failed!	搜索预设失败！
+See documentation for more information.	更多信息请参阅文档。
+See https://quadspinner.com/legal for more information.	有关更多信息，请访问 https://quadspinner.com/legal。
+See more	查看更多
+See the User Guide for specific instructions.	具体说明请参阅用户指南。
+See what's new in this version of Gaea.	查看此版本 Gaea 的新功能。
+Seed must be an integer.	种子必须是整数。
+Select a node name to locate it in the matching open terrain.	选择一个节点名称以在匹配的已打开地形中定位它。
+Select a placement first.	请先选择一个放置位置。
+Select a terrain file.	请选择地形文件。
+Select All	全选
+Select all items in the current graph.	选择当前图形中的所有项。
+Select all nodes downstream of the selected node.	选择所选节点下游的所有节点。
+Select all nodes upstream of the selected node.	选择所选节点上游的所有节点。
+Select Ancestors	选择上游节点
+Select Ancestors: Select all nodes upstream of the selected node.	选择上游节点：选择所选节点上游的所有节点。
+Select Descendants	选择下游节点
+Select Descendants: Select all nodes downstream of the selected node.	选择下游节点：选择所选节点下游的所有节点。
+Select the folder under which multiple build folders will be stored and organized.	选择用于存储和整理多个构建文件夹的父文件夹。
+Selected elements contains elements from other graphs. Do you want to continue deleting selected items?	所选元素包含其他图形中的元素。是否继续删除所选项？
+Selected items moved to ({0}) Tab	已将所选项移动到 ({0}) 标签页
+Selected node is a Macro and cannot be baked.	所选节点是宏，无法烘焙。
+Selected nodes aligned bottom	所选节点已底部对齐
+Selected nodes aligned horizontally center	所选节点已水平居中对齐
+Selected nodes aligned left	所选节点已左对齐
+Selected nodes aligned right	所选节点已右对齐
+Selected nodes aligned top	所选节点已顶部对齐
+Selected nodes aligned vertically middle	所选节点已垂直居中对齐
+Selected nodes distributed horizontally	所选节点已水平分布
+Selected nodes distributed vertically	所选节点已垂直分布
+SELECTION	选区
+Send anonymous crash reports	发送匿名崩溃报告
+Send anonymous usage statistics	发送匿名使用统计
+Send Feedback	发送反馈
+Set at least one node for export to calculate a build estimate.	请至少设置一个导出节点以计算构建预估。
+Set Autosave Interval	设置自动保存间隔
+Set Autosave Interval: 10	设置自动保存间隔：10
+Set Autosave Interval: 15	设置自动保存间隔：15
+Set Autosave Interval: 30	设置自动保存间隔：30
+Set Autosave Interval: 5	设置自动保存间隔：5
+Set Autosave Interval: 999	设置自动保存间隔：999
+Set Bake Resolution	设置烘焙分辨率
+Set Bake Resolution: 1024	设置烘焙分辨率：1024
+Set Bake Resolution: 16384	设置烘焙分辨率：16384
+Set Bake Resolution: 2048	设置烘焙分辨率：2048
+Set Bake Resolution: 4096	设置烘焙分辨率：4096
+Set Bake Resolution: 8192	设置烘焙分辨率：8192
+Set Color	设置颜色
+Set Connection Color	设置连接颜色
+Set Group Color	设置编组颜色
+Set Group Icon	设置编组图标
+Set how often Gaea creates or reminds you about Autosave points.	设置 Gaea 创建或提醒自动保存点的频率。
+Set Mask Color	设置遮罩颜色
+Set Node Color	设置节点颜色
+Set Node Color:	设置节点颜色：
+Set Preview Resolution	设置预览分辨率
+Set Screenshot Supersample	设置截图超采样
+Set the Proxy URL.	设置代理 URL。
+Set the supersampling level used when capturing screenshots.	设置截图时使用的超采样级别。
+Set to 0 to disable periodic autosaves.	设为 0 可禁用定期自动保存。
+Set UI Scale	设置界面缩放
+Set UI Scale: 0.8	设置界面缩放：0.8
+Set UI Scale: 1.0	设置界面缩放：1.0
+Set UI Scale: 1.10	设置界面缩放：1.10
+Set UI Scale: 1.20	设置界面缩放：1.20
+Set UI Scale: 1.25	设置界面缩放：1.25
+Set UI Scale: 1.30	设置界面缩放：1.30
+Set UI Scale: 1.5	设置界面缩放：1.5
+Set UI Scale: 1.75	设置界面缩放：1.75
+Settings for this page cannot be reset.	此页面的设置无法重置。
+Share	分享
+Share / Publish Resource	分享 / 发布资源
+Share URI	分享 URI
+Share: 	分享：
+Shortcode	缩写码
+Shortcuts	快捷键
+Shortcuts with conflicts will not be saved.	存在冲突的快捷键不会被保存。
+Shortcuts: Show a list of shortcuts.	快捷键：显示快捷键列表。
+Show 2D Map	显示 2D 贴图
+Show a list of shortcuts.	显示快捷键列表。
+Show base marker	显示基部标记
+Show build time	显示构建时间
+Show compass	显示指南针
+Show Contours	显示等高线
+Show family name	显示系列名称
+Show graph grid	显示图形网格
+Show grid	显示网格
+Show Grid: 	显示网格：
+Show icons	显示图标
+Show inactive RGB curves	显示非活动的 RGB 曲线
+Show Measurement Tools	显示测量工具
+Show Migration Report	显示迁移报告
+Show Migration Report: 	显示迁移报告：
+Show Node Metrics	显示节点指标
+Show node toolbar	显示节点工具栏
+Show Node Viewport	显示节点视口
+Show Node Viewport: Show the selected node in the viewport.	显示节点视口：在视口中显示所选节点。
+Show on-screen data overlay	显示屏幕数据叠加层
+Show only custom locations in file dialogs	文件对话框中仅显示自定义位置
+Show or focus the 2D View panel.	显示或聚焦 2D 视图面板。
+Show or focus the Assets panel.	显示或聚焦资产面板。
+Show or focus the Build panel.	显示或聚焦构建面板。
+Show or focus the Connections panel.	显示或聚焦连接面板。
+Show or focus the Explorer panel.	显示或聚焦资源管理器面板。
+Show or focus the Graph panel.	显示或聚焦图形面板。
+Show or focus the Properties panel.	显示或聚焦属性面板。
+Show or focus the Readouts panel.	显示或聚焦读数面板。
+Show or focus the Terminal panel.	显示或聚焦终端面板。
+Show or focus the Toolbox panel.	显示或聚焦工具箱面板。
+Show or focus the Variables panel.	显示或聚焦变量面板。
+Show or focus the Viewport panel.	显示或聚焦视口面板。
+Show or hide performance metrics on nodes.	显示或隐藏节点上的性能指标。
+Show or hide the grid behind the graph.	显示或隐藏图形后面的网格。
+Show or hide the selected node's viewport gizmo, when available.	显示或隐藏所选节点的视口操纵器（如有）。
+Show or hide the Toolbox inside the Graph.	显示或隐藏图形内的工具箱。
+Show parameter ticks	显示参数刻度
+Show performance metrics on nodes.	显示节点上的性能指标。
+Show region reference image	显示区域参考图像
+Show Rule/Scale	显示标尺/比例
+Show Ruler in 2D Viewport	在 2D 视口中显示标尺
+Show selection in bright color	用亮色显示选区
+Show statistics for the current or most recent build.	显示当前或最近一次构建的统计信息。
+Show Statistics: Show statistics for the current or most recent build.	显示统计：显示当前或最近一次构建的统计信息。
+Show terrain footprints, mask contours, or actual terrain contributions.	显示地形轮廓、遮罩等高线或实际地形贡献。
+Show the current data as a 2D map.	将当前数据以 2D 贴图形式显示。
+Show the locked node preview in 2D.	以 2D 形式显示已锁定的节点预览。
+Show the selected node in the viewport.	在视口中显示所选节点。
+Show the viewport navigation hint at startup	启动时显示视口导航提示
+Show toolbox icons	显示工具箱图标
+Show/Hide grid	显示/隐藏网格
+Shows a welcome message	显示欢迎消息
+Shows build estimate	显示构建预估
+Shows debug info	显示调试信息
+Shows device information	显示设备信息
+Shows license information	显示许可证信息
+Shows version information	显示版本信息
+Silent	静默
+Single image	单张图像
+Skip the Onboard dialog	跳过入门对话框
+Slice after export	导出后切片
+Slow	慢速
+Slowest	最慢
+Snap nodes to grid	将节点吸附到网格
+Snap nodes to other nodes	将节点吸附到其他节点
+Snap To Grid	对齐到网格
+Snap to grid	吸附到网格
+Snap To Grid: 	吸附到网格：
+Snap To Items	对齐到元素
+Snap To Items: 	吸附到项目：
+Snapping	吸附
+Snow / Ice	雪 / 冰
+Soil / Clay	土壤 / 黏土
+Solo Mode	独奏模式
+Some nodes required for baking are currently bypassed. Please enable those nodes and try again.	某些烘焙所需的节点当前被旁路。请启用这些节点后重试。
+Sort	排序
+Sort: 	排序：
+Source image	源图像
+Source node unavailable	源节点不可用
+Source port unavailable	源端口不可用
+Space the selected nodes evenly from left to right.	将所选节点从左到右均匀分布。
+Space the selected nodes evenly from top to bottom.	将所选节点从上到下均匀分布。
+Spring workspace ready.	春季工作区已就绪。
+Stack / Unstack	堆叠 / 取消堆叠
+Stack added.	堆叠已添加。
+Stack description	堆叠描述
+Stack/Unstack	堆叠/取消堆叠
+Start Capture	开始捕获
+Start Gaea	启动 Gaea
+Start in Build Mode	以构建模式启动
+Start Page	起始页
+Start Page: Open the Gaea start page.	起始页：打开 Gaea 起始页。
+Starting benchmark...	正在开始基准测试...
+Starting download...	正在开始下载...
+Startup	启动
+State	状态
+State: 	状态：
+Statistics Unavailable	统计数据不可用
+Status	状态
+Status:	状态：
+Step	步骤
+Stop Capture	停止捕获
+Stop on error	出错时停止
+Storage	存储
+Store	存储
+Store baked cache centrally	集中存储烘焙缓存
+Store Smart Cache and Cache-to-Disk data centrally	集中存储智能缓存和磁盘缓存数据
+Store thumbnails	存储缩略图
+Stroke	笔触
+Subject	主题
+Success!	成功！
+Summer systems are online.	夏季系统已上线。
+Suspend or resume the Gaea processing engine.	暂停或恢复 Gaea 处理引擎。
+Swarm build failed.	Swarm 构建失败。
+Swarm Job Builder	Swarm 任务构建器
+Switch between the 2D and 3D viewport modes.	在 2D 和 3D 视口模式之间切换。
+Systems ready.	系统就绪。
+Tags (comma-separated)	标签（逗号分隔）
+Tan	棕褐
+Tangent	切线
+Target node	目标节点
+Teal	青绿
+Temp / Saturation / Contrast	色温 / 饱和度 / 对比度
+Temperature	温度
+Temporarily pass data around the selected node without deleting it.	临时绕过所选节点传递数据而不删除该节点。
+Temporarily show color or mask data without a terrain underlay.	临时显示颜色或遮罩数据而不显示地形底图。
+Temporary Cache	临时缓存
+Terminal	终端
+Terminal point	终点
+Terminal: Show or focus the Terminal panel.	终端：显示或聚焦终端面板。
+Terrain Content	地形内容
+Terrain file	地形文件
+Terrain Integration	地形集成
+Terrain suitability	地形适宜度
+Test Stack/Unstack	测试堆叠/取消堆叠
+Thank you for using genuine software!	感谢您使用正版软件！
+Thank you for your patience!	感谢您的耐心等待！
+Thank your for sending your feedback. We will use your feedback to improve Gaea.	感谢您发送反馈。我们将根据您的反馈改进 Gaea。
+The console is listening.	控制台正在监听。
+The console is ready for the evening.	控制台已为夜晚做好准备。
+The day is just getting started.	一天才刚刚开始。
+The day is moving along.	一天正在推进。
+The embedded browser could not start or has stopped working. Microsoft Edge WebView2 Runtime may be missing or damaged. Download and install the runtime, then reopen this window.	嵌入式浏览器无法启动或已停止工作。可能缺少 Microsoft Edge WebView2 Runtime 或该运行时已损坏。请下载并安装该运行时，然后重新打开此窗口。
+The file must be saved before baking.	烘焙前必须先保存文件。
+The file was not saved as it is read-only. You still have unsaved changes. Try saving to a new location.	文件为只读，未能保存。您仍有未保存的更改，请尝试保存到新位置。
+The file was not saved. You still have unsaved changes. Try saving to a new location.	文件未保存。您仍有未保存的更改，请尝试保存到新位置。
+The following path is incorrect or does not exist:	以下路径不正确或不存在：
+The following path is incorrect or does not exist:\n\n{0}	以下路径不正确或不存在：\n\n{0}
+The following Worker addresses are invalid and will be ignored.	以下工作节点地址无效，将被忽略。
+The following Worker addresses are invalid and will be ignored.\n\n{0}	以下工作节点地址无效，将被忽略。\n\n{0}
+The licensing operation failed. Please try again.	授权操作失败，请重试。
+The quiet hours are productive.	静谧时光，高效产出。
+The selected license determines how other users may use and redistribute this resource.	所选授权决定其他用户如何使用和再分发此资源。
+The server returned an empty publish response.	服务器返回了空的发布响应。
+The server returned an empty resource response.	服务器返回了空的资源响应。
+The server returned an empty update response.	服务器返回了空的更新响应。
+The update could not be completed	无法完成更新
+The update could not be downloaded	无法下载更新
+The update is ready to install	更新已准备好安装
+The update was downloaded successfully, but Gaea could not launch it.	更新已成功下载，但 Gaea 无法启动它。
+The value was not valid for this property.	该值对此属性无效。
+The weekend is in sight.	周末近在眼前。
+The weekend workspace is ready.	周末工作区已就绪。
+There are duplicate filenames! Click to fix them!	存在重复的文件名！点击修复！
+There are no nodes in the project	项目中没有节点
+There are nodes which must be baked before Regions can be activated. See the Data View filter "Requires Baking" for details.	有节点必须先烘焙才能激活区域。详情请参阅数据视图筛选器“需要烘焙”。
+There are unbaked generator nodes in the graph. They must be baked before a Network Build can be executed.	图形中存在未烘焙的生成器节点。必须先烘焙这些节点才能执行网络构建。
+There are unbaked generator nodes in the graph. They must be baked before a Tiled Build can be executed.	图形中存在未烘焙的生成器节点。必须先烘焙这些节点才能执行分块构建。
+There are unsaved changes in the current terrain. Do you want to save the current terrain before proceeding?	当前地形有未保存的更改。是否要在继续之前保存当前地形？
+There was an error activating your license. It appears to be a temporary issue with the license server. Please wait a few moments and try again.	激活授权时出错。这似乎是授权服务器的暂时性问题。请稍等片刻后重试。
+There was an error activating your license. It appears to be a temporary issue with the license server. Please wait a few moments and try again.\n\nIf the error persists, please contact tech support and ask for a License Reset. We apologize for the inconvenience.	激活授权时出错。这似乎是授权服务器的暂时性问题。请稍等片刻后重试。\n\n如果错误持续存在，请联系技术支持并申请重置授权。给您带来不便，我们深表歉意。
+There was an error loading your preferences.	加载首选项时出错。
+There was an error loading your preferences.\n\nWould you like to reset the settings? A backup will be created, just in case.	加载首选项时出错。\n\n是否重置设置？系统会先创建备份以防万一。
+There was an error saving the file.	保存文件时出错。
+These features are still being evaluated and may change between releases.	这些功能仍在评估中，可能会在版本之间发生变化。
+This bake may run out of RAM!	此次烘焙可能会耗尽内存！
+This command is not available for macro node	此命令对宏节点不可用
+This feature will be available soon in a post-release update to Gaea 3.0.0.3000.	此功能将在 Gaea 3.0.0.3000 发布后的更新中推出。
+This feature will be available soon in a post-release update to Gaea 3.0.0.3000.\n\nThank you for your patience!	此功能将在 Gaea 3.0.0.3000 发布后的更新中推出。\n\n感谢您的耐心等待！
+This file may have some corrupt remnants from an older version. Please go to the File Menu and select Repair to repair this file, save as a new file, then use it.	此文件可能残留有旧版本的损坏数据。请转到文件菜单并选择“修复”来修复此文件，另存为新文件后再使用。
+This file was created using the Gaea 3.0 Beta. Some nodes may not function well.	此文件由 Gaea 3.0 Beta 创建，部分节点可能无法正常工作。
+This file was not saved, so it cannot be reverted to the saved state.	此文件尚未保存，因此无法还原到已保存状态。
+This is a Note, can be used to describe details	这是一个注释节点，可用于描述细节
+This log will be added to your feedback to help us understand the state of the software.	此日志将随您的反馈一并发送，以帮助我们了解软件状态。
+This macro is not meant to be used with this version of Gaea.	此宏不适用于当前版本的 Gaea。
+This may slow down performance.	这可能会降低性能。
+This node depends on a Macro and cannot be baked.	此节点依赖于宏，无法烘焙。
+This node is bypassed and will not be processed.	此节点已旁路，不会被处理。
+This node is not suitable for Underlay usage.	此节点不适合用作底图。
+This node will change in a near future build.	此节点将在近期版本中发生变化。
+This variable name is reserved for internal use. Please use a different variable name.	此变量名为内部保留名称，请使用其他变量名。
+This will apply to all [{0}] nodes. Delete the "_default.preset" file in the presets folder to remove these defaults.	这将应用于所有 [{0}] 节点。若要移除此默认设置，请删除预设文件夹中的 "_default.preset" 文件。
+This will remove all node previews and require all nodes to be rebuilt.	这将移除所有节点预览，并需要重新构建所有节点。
+Thumbnails	缩略图
+Thumbprint	指纹
+Tile Settings	分块设置
+Tiled processing	分块处理
+Tiles per bucket	每桶分块数
+Time for something new.	是时候来点新东西了。
+Time to shape what comes next.	塑造未来的时刻到了。
+To	到
+To ensure proper data output to Houdini, unmark the nodes for export and create an Export node instead. You may need to repeat it per port.	为确保向 Houdini 正确输出数据，请取消节点的导出标记，改用导出节点。可能需要对每个端口重复此操作。
+To reset settings, Gaea will close and Gaea Diagnostics will open. Select Reset Options in the new dialog. Start Gaea again once the settings have been reset.	要重置设置，Gaea 将关闭并打开 Gaea Diagnostics。请在随后出现的对话框中选择“Reset Options（重置选项）”。设置重置完成后，请重新启动 Gaea。
+To reset settings, Gaea will close and Gaea Diagnostics will open. Select Reset Options in the new dialog. Start Gaea again once the settings have been reset.\n\nWould you like to continue?	要重置设置，Gaea 将关闭并打开 Gaea Diagnostics。请在随后出现的对话框中选择“Reset Options（重置选项）”。设置重置完成后，请重新启动 Gaea。\n\n是否继续？
+To unbake it, you should switch to Standard preview and then unbake it. You will then need to bake it again before Regions can be used again.	要取消烘焙，请切换到标准预览后再取消烘焙。之后重新使用区域前需要再次烘焙。
+To {0}:	到 {0}：
+Toggle 2D Mask Mode	切换 2D 遮罩模式
+Toggle 2D Viewport	切换 2D 视口
+Toggle 2D Viewport Area	切换 2D 视口区域
+Toggle Data View Collapse	切换数据视图折叠
+Toggle Engine	切换引擎
+Toggle Engine: Suspend or resume the Gaea processing engine.	切换引擎：暂停或恢复 Gaea 处理引擎。
+Toggle Flat View	切换平面视图
+Toggle Flat View: Temporarily show color or mask data without a terrain underlay.	切换平面视图：临时显示颜色或遮罩数据而不显示地形底图。
+Toggle Node Expansion	切换节点展开
+Toggle Node Metrics	切换节点指标
+Toggle Node Metrics: 	切换节点指标：
+Toggle Tile Preview	切换分块预览
+Toggle tiled preview mode.	切换分块预览模式。
+Toggle Underlay	切换底图
+Toggle Underlay: Use the selected heightfield as the terrain shown beneath downstream color or mask previews.	切换底图：将所选高度场用作下游颜色或遮罩预览下方显示的地形。
+Toggle whether the selected node is marked for build output.	切换所选节点是否标记为构建输出。
+Toggle whether the viewport preview is locked to the selected node.	切换视口预览是否锁定到所选节点。
+Toolbar layout	工具栏布局
+Toolbar position	工具栏位置
+Toolbox & Search	工具箱与搜索
+Toolbox in Graph	图形内工具箱
+Toolbox in Graph: Show or hide the Toolbox inside the Graph.	图形内工具箱：显示或隐藏图形内的工具箱。
+Toolbox: Show or focus the Toolbox panel.	工具箱：显示或聚焦工具箱面板。
+Tools	工具
+Top Right	右上
+Total Allocated: 	总分配：
+Total Cache: 	总缓存：
+Total Memory: 	总内存：
+Transfer to Node	转移到节点
+Transition	过渡
+Try a normal build?	尝试常规构建？
+Turntable	转台
+Type: 	类型：
+UDIM	UDIM
+UI Scale	界面缩放
+Uknown	未知
+Unable to capture the desktop.	无法捕获桌面。
+Unable to contact the sharing service.	无法联系共享服务。
+Unable to optimize memory usage further. Try again later	无法进一步优化内存使用。请稍后重试
+Unable to publish this resource.	无法发布此资源。
+Unable to start Swarm.	无法启动 Swarm。
+Unbake	取消烘焙
+Unbake All: Remove baking from all baked nodes in the project.	全部取消烘焙：移除工程中所有已烘焙节点的烘焙。
+Unbake everything?	取消全部烘焙？
+Unbake Node	取消烘焙节点
+Unbake Node?	取消烘焙节点？
+Unbake Selected: Remove baking from the selected nodes so they can be recalculated and edited normally.	取消烘焙所选：移除所选节点的烘焙，使其可正常重新计算和编辑。
+Unbaked generator nodes found	发现未烘焙的生成器节点
+Unbaking Critical Node	正在取消关键节点的烘焙
+Unbind	解除绑定
+Unbind and delete variable	解除绑定并删除变量
+Unbind only	仅解除绑定
+Unbind Variable	解除绑定变量
+Unbind {0} and delete variable?	解除绑定 {0} 并删除变量？
+Unbound	未绑定
+UNC PATHS ARE NOT SUPPORTED.	不支持 UNC 路径。
+UNDERLAY	底图
+Underlay / Height Reference	底图 / 高度参考
+Underlay not set	未设置底图
+Undo (Ctrl+Z)	撤销 (Ctrl+Z)
+Undo the most recent change.	撤销最近一次更改。
+Undo: 	撤销：
+Undo: Undo the most recent change.	撤销：撤销最近一次更改。
+Undo: {0}	撤销：{0}
+Unknown	未知
+Unknown build error	未知构建错误
+Unknown operation.	未知操作。
+Unpin	取消固定
+Unsupported environment	不支持的环境
+Untitled project	未命名项目
+Up	上移
+Update available	有可用更新
+Update downloaded	更新已下载
+Update Error	更新错误
+Update Failed	更新失败
+Update file format	更新文件格式
+Update from Current Camera	从当前相机更新
+Update manifest is invalid or incomplete.	更新清单无效或不完整。
+Update Save Definition	更新保存定义
+Update selected	更新所选项
+Updates	更新
+Upgrade Guide	升级指南
+Upgrade Guide: 	升级指南：
+URL	URL
+URL Protocol	URL 协议
+URL:Gaea Protocol	URL:Gaea 协议
+Use adaptive debounce for smoother node updates	使用自适应防抖以获得更平滑的节点更新
+Use compact interface	使用紧凑界面
+Use Expanded Color Picker	使用展开式取色器
+Use Proxy for all network communications.	所有网络通信均使用代理。
+Use Ranked Search Model	使用排序搜索模型
+Use saved settings	使用已保存的设置
+Use the selected heightfield as the terrain shown beneath downstream color or mask previews.	将所选高度场用作下游颜色或遮罩预览下方显示的地形。
+Useful with SSD storage. Inactive cache is restored automatically when needed.	配合 SSD 存储时很有用。非活动缓存在需要时会自动恢复。
+User domain.	用户域。
+Validation failed	验证失败
+Values	数值
+Variable	变量
+Variable drag-drop failed.	变量拖放失败。
+Variable for property {0} unbound	属性 {0} 的变量已解绑
+Variable for property {0} unbound and deleted	属性 {0} 的变量已解绑并删除
+Variable name [{0}] not allowed	变量名 [{0}] 不允许使用
+Variables (key:value per line)	变量（每行一个 键:值）
+Variables file	变量文件
+Variables must be unique key:value lines.	变量必须是唯一的 key:value 行。
+Variables: Show or focus the Variables panel.	变量：显示或聚焦变量面板。
+Vector Editor	矢量编辑器
+Vector Editor Help	矢量编辑器帮助
+Verbose Logging: 	详细日志：
+Version 3.0.6 (June 2026)	版本 3.0.6（2026 年 6 月）
+Version failed!	版本检查失败！
+Version passed!	版本检查通过！
+View and customize keyboard shortcuts.	查看并自定义键盘快捷键。
+View Gaea version, license, and application information.	查看 Gaea 版本、授权和应用程序信息。
+View information about new features and recent changes.	查看新功能和最近更改的信息。
+View original node JSON	查看原始节点 JSON
+View recovered JSON (partial)	查看恢复的 JSON（部分）
+Viewport: Show or focus the Viewport panel.	视口：显示或聚焦视口面板。
+Visible	可见
+Visual C++ Redist	Visual C++ 运行库
+Visual C++ Runtime is missing or damaged!	Visual C++ 运行时缺失或已损坏！
+Vivid	鲜艳
+Waiting for cancellation. Engine is still on! DO NOT SUSPEND!	正在等待取消。引擎仍在运行！请勿挂起！
+Warm	暖
+Warm Memory: 	温内存：
+Warmest	最暖
+Warmth	暖度
+Warn about orphan variables	对孤立变量发出警告
+WARNING! Intended for testing and specialized workflows. Nodes may not behave correctly outside their supported ranges.	警告！仅供测试和专用工作流使用。节点在受支持范围之外可能无法正常工作。
+Warning! There are one more nodes Marked for Export, however you seem to preparing this file for use with Houdini.	警告！还有节点被标记为导出，但您似乎正在为 Houdini 准备此文件。
+Warning! There are one more nodes Marked for Export, however you seem to preparing this file for use with Houdini.\n\nTo ensure proper data output to Houdini, unmark the nodes for export and create an Export node instead. You may need to repeat it per port.	警告！还有节点被标记为导出，但您似乎正在为 Houdini 准备此文件。\n\n为确保向 Houdini 正确输出数据，请取消节点的导出标记，改用导出节点。可能需要对每个端口重复此操作。
+WARNING: [+++] can only be added at the end of the path.	警告：[+++] 只能添加在路径末尾。
+WARNING: Requires all nodes to be rebuilt.	警告：需要重建所有节点。
+We do our best to implement feedback as best as possible, and as quickly as possible.	我们会尽最大努力尽快、尽可能好地落实反馈。
+WebView2 did not initialize.	WebView2 未初始化。
+WebView2 failed to initialize.	WebView2 初始化失败。
+WebView2 Runtime	WebView2 运行时
+Weekend session initialized.	周末会话已初始化。
+Welcome back.	欢迎回来。
+Welcome to Gaea	欢迎使用 Gaea
+Welcome to Gaea 3.0	欢迎使用 Gaea 3.0
+Welcome to Gaea 3.0 - 	欢迎使用 Gaea 3.0 - 
+Welcome to Gaea 3.0 - \n\nPlease wait, initializing...	欢迎使用 Gaea 3.0 - \n\n请稍候，正在初始化...
+Welcome to Gaea {0}	欢迎使用 Gaea {0}
+What's new in Gaea	Gaea 新功能
+What's New in Gaea 3	Gaea 3 新功能
+What's new in Gaea {0}?	Gaea {0} 的新功能
+What's New: See what's new in this version of Gaea.	新功能：查看此版本 Gaea 的新功能。
+Wheel: Size  |  Ctrl+Wheel: Hardness  |  Alt+Wheel: Height  |  Shift: Temporary Eraser	滚轮：尺寸  |  Ctrl+滚轮：硬度  |  Alt+滚轮：高度  |  Shift：临时橡皮擦
+when updating an existing macro (so it upgrades in place).	在更新现有宏时（以便就地升级）。
+Which files would you like to clean up?	要清理哪些文件？
+Which files would you like to clean up?\n\nLocation: 	要清理哪些文件？\n\n位置：
+Whole World	整个世界
+Windows	窗口
+Winter workspace ready.	冬季工作区已就绪。
+Work-in-Progress:	开发中：
+Work-in-Progress: 	开发中：
+Workers list not set	未设置工作节点列表
+Workers, one address per line in host:port format	工作节点，每行一个地址，格式为 host:port
+Working late?	加班到很晚？
+Workspace initialized.	工作区已初始化。
+Would you like to continue?	是否继续？
+Would you like to generate a diagnostics log to help us investigate the issue?	是否生成诊断日志以帮助我们排查此问题？
+Would you like to rename the associated variable [{0}] to [{1}]?	是否要将关联变量 [{0}] 重命名为 [{1}]？
+Would you like to reset the settings? A backup will be created, just in case.	是否重置设置？系统会先创建备份以防万一。
+Yellow	黄色
+You are about to unbind {0}. You can choose to keep the underlying variable it was bound to, or delete it.	您即将解除绑定 {0}。您可以选择保留它原来绑定的变量，或删除该变量。
+You are publishing your resource to the public. If you wish to share it privately, do not publish it here.	您正在将资源公开发布。如需私下分享，请勿在此发布。
+You are trying to use a Gaea 1 License key (.qkey) in Gaea 2. You may need to upgrade to Gaea 2 from your Gaea 1 license.	您正尝试在 Gaea 2 中使用 Gaea 1 授权密钥（.qkey）。您可能需要从 Gaea 1 授权升级到 Gaea 2。
+You are trying to use a Gaea 1 License key (.qkey) in Gaea 2. You may need to upgrade to Gaea 2 from your Gaea 1 license.\n\nIf you already have, you will find a user key or .lic which you can use to authorize Gaea 2.	您正尝试在 Gaea 2 中使用 Gaea 1 授权密钥（.qkey）。您可能需要从 Gaea 1 授权升级到 Gaea 2。\n\n如果已经升级，您会获得一个用户密钥或 .lic 文件，可用于授权 Gaea 2。
+You can force Gaea's engine to release as much unused RAM as possible (Garbage Collection) or clear various caches to free up memory.	您可以强制 Gaea 引擎尽可能释放未使用的内存（垃圾回收），或清除各类缓存以释放内存。
+You can now use all the features available in your edition.	现在您可以使用所在版本提供的全部功能。
+You can only drop one file.	一次只能拖放一个文件。
+You can re-activate your license on this computer. Releasing it only frees up an activation slot.	您可以在此计算机上重新激活授权。释放授权只会腾出一个激活名额。
+You can still send your feedback. Or close this dialog and try again.	您仍可发送反馈，或关闭此对话框后重试。
+You can use this command line directly from any command prompt.	您可以在任意命令提示符中直接使用此命令行。
+You can view or manage your license at any time from the License Manager.	您可以随时通过授权管理器查看或管理您的授权。
+You cannot add a Macro to its own source project.	不能将宏添加到其来源工程中。
+You cannot export a macro directly into the Macros folder. Check "Install in Gaea" to do this.	不能将宏直接导出到 Macros 文件夹。请勾选“安装到 Gaea”以执行此操作。
+You cannot export a macro directly into the Macros folder. Check "Install in Gaea" to do this.\n\nPlease choose a different location.	不能将宏直接导出到 Macros 文件夹。请勾选“安装到 Gaea”以执行此操作。\n\n请选择其他位置。
+You cannot have a Macro inside a Macro.	宏中不能嵌套宏。
+You cannot have duplicate MacroPort names.	宏端口名称不能重复。
+You cannot place Gaea Projects or User Files under the Gaea Installation Folder.	不能将 Gaea 工程或用户文件放在 Gaea 安装文件夹中。
+You cannot unbake this node. It requires to be baked for use in Regions.	无法取消此节点的烘焙。在区域中使用时必须保持烘焙。
+You cannot unbake this node. It requires to be baked for use in Regions.\n\nTo unbake it, you should switch to Standard preview and then unbake it. You will then need to bake it again before Regions can be used again.	无法取消此节点的烘焙。在区域中使用时必须保持烘焙。\n\n要取消烘焙，请切换到标准预览后再取消烘焙。之后重新使用区域前需要再次烘焙。
+You may not have enough memory. Do you still wish to proceed?	您的内存可能不足。仍要继续吗？
+You must drop a valid file.	必须拖放有效的文件。
+You must first run the node successfully once to copy the Data to another mode.	必须先将节点成功运行一次，才能将数据复制到其他模式。
+You must have at least one graph tab in your project. You cannot delete this tab until you create another one.	工程中必须至少保留一个图形选项卡，在创建新的选项卡之前无法删除此选项卡。
+You must have at least one MacroPort node named "In" and set to Input mode.	必须至少有一个名为“In”且设置为输入模式的 MacroPort 节点。
+You must have at least one MacroPort node named "Out" and set to Output mode.	必须至少有一个名为“Out”且设置为输出模式的 MacroPort 节点。
+You must have Gaea Professional or higher to export macros.	需要 Gaea Professional 或更高版本才能导出宏。
+You must name your MacroPorts.	必须为宏端口命名。
+You must save the file before executing a Batch Build.	执行批量构建前必须先保存文件。
+You must save the file before running a Network Build.	运行网络构建前必须先保存文件。
+You must save this file to bake it.	必须保存此文件才能烘焙。
+You must select an export option.	必须选择一个导出选项。
+You must set at least one node for export to get accurate numbers.	必须至少设置一个导出节点才能获得准确的数值。
+You need to bake {0} nodes, resulting in approximately {1}.	您需要烘焙 {0} 个节点，大约会占用 {1}。
+You need to bake {0} nodes, resulting in approximately {1}.\n\nYou may not have enough memory. Do you still wish to proceed?	您需要烘焙 {0} 个节点，大约会占用 {1}。\n\n您的内存可能不足。仍要继续吗？
+You should save your work (preferably as a new file) and restart Gaea to ensure stability.	为确保稳定，建议您先保存工作（最好另存为新文件），然后重启 Gaea。
+You're up-to-date!	已是最新版本！
+Your CPU does not support AVX2 instructions required to run Gaea.	您的 CPU 不支持运行 Gaea 所需的 AVX2 指令。
+Your CPU does not support AVX2 instructions required to run Gaea.\n\nPlease visit the website https://quadspinner.com/FAQ for more information.\n\nGaea will now exit.	您的 CPU 不支持运行 Gaea 所需的 AVX2 指令。\n\n请访问 https://quadspinner.com/FAQ 了解更多信息。\n\nGaea 现在将退出。
+Your CUDA version is below minimum. Please update your Nvidia drivers to use GPU Compute.	您的 CUDA 版本低于最低要求。请更新 NVIDIA 驱动以使用 GPU 计算。
+Your hardware thumbprint has been copied to the clipboard.	您的硬件指纹已复制到剪贴板。
+Your license has been successfully authorized.	您的许可证已成功授权。
+Your license is restricted to saving files up to {0} x {1}. Lower your resolution to save this image.	您的授权限制为最高保存 {0} x {1} 的文件。请降低分辨率以保存此图像。
+Your license key is:	您的授权密钥为：
+Your license key is:\n\n{0}\n\nCopy to clipboard?	您的授权密钥为：\n\n{0}\n\n要复制到剪贴板吗？
+Your used license slot will be released and Gaea will revert back to the Community Edition.	已占用的授权名额将被释放，Gaea 将恢复为社区版。
+Zoom 100%	缩放 100%
+Zoom 100%: Reset the graph to its default zoom level.	缩放 100%：将图形重置为默认缩放级别。
+Zoom Extents	缩放至全图
+Zoom Extents: Zoom the graph to show all nodes.	缩放至全图：缩放图形以显示所有节点。
+Zoom In	放大
+Zoom in on the graph.	放大图形。
+Zoom Out	缩小
+Zoom out of the graph.	缩小图形。
+Zoom Selection	缩放至选区
+Zoom Selection: Zoom the graph to fit the selected nodes.	缩放至选区：缩放图形以适应当前所选节点。
+Zoom the graph to fit the selected nodes.	缩放图形以适应当前所选节点。
+Zoom the graph to show all nodes.	缩放图形以显示所有节点。
+{0} (Home)	{0}（主目录）
+{0} (NOT FOUND!)	{0}（未找到！）
+{0} (Required)	{0}（必填）
+{0} ({1} Height, {2} Color)	{0}（高度 {1}，颜色 {2}）
+{0} / {1} - Map Viewer	{0} / {1} - 贴图查看器
+{0} bound to the variable [{1}]	{0} 已绑定到变量 [{1}]
+{0} contrast	对比度 {0}
+{0} converted to portal.	{0} 已转换为传送门。
+{0} currently allocated to Gaea's terrain engine.	当前已分配给 Gaea 地形引擎：{0}。
+{0} disconnected.	{0} 已断开连接。
+{0} files	{0} 个文件
+{0} is already used by {1}. Choose another shortcode for {2}.	“{0}”已被 {1} 使用。请为 {2} 选择其他短代码。
+{0} is being baked. Please wait...	正在烘焙 {0}，请稍候...
+{0} marked for export.	{0} 已标记为导出。
+{0} modifier added	已为 {0} 添加修改器
+{0} portal removed.	{0} 传送门已移除。
+{0} pts · {1} · Closed	{0} 个点 · {1} · 闭合
+{0} pts · {1} · Open	{0} 个点 · {1} · 开放
+{0} refreshed.	{0} 已刷新。
+{0} selected	已选择 {0} 个
+{0} unmarked for export.	{0} 已取消导出标记。
+{0} was mutated	{0} 已变异
+{0} was reset	{0} 已重置
+{0} x {1} ({2} files)	{0} x {1}（{2} 个文件）
+{0} › {1}	{0} › {1}
+↑↓ Navigate    Enter Run    Esc Close	↑↓ 导航    Enter 运行    Esc 关闭

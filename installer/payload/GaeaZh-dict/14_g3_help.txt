@@ -1,0 +1,1022 @@
+# Gaea 3 帮助与属性说明（来自 Resources\Documentation\Help.json 的 Description）
+Accumulates a selected custom output.	累积选定的自定义输出。
+Accumulates dune maps.	累积沙丘贴图。
+Accumulates tree maps from vegetation nodes.	累积来自植被节点的树木贴图。
+Accumulates tree moisture maps.	累积树木湿度贴图。
+Adds a skirt along the mesh boundary.	沿网格边界添加裙边。
+Adds another input to the Combine node.	为合并节点添加另一个输入。
+Adds another input to the mixer.	为混合器添加另一个输入。
+Adds another terrain input to the composition.	为合成添加另一个地形输入。
+Adds fine surface variation with controls for size, roughness and iterations.	添加细腻的表面变化，可控制尺寸、粗糙度和迭代次数。
+Adds grain-like detail to deposits.	为沉积物添加颗粒状细节。
+Adds roughness along glacier edges.	沿冰川边缘增加粗糙度。
+Adds variation to the gradient direction.	为渐变方向增加变化。
+Adjusts fill brightness.	调整填充亮度。
+Adjusts fill hue.	调整填充色相。
+Adjusts fill saturation.	调整填充饱和度。
+Adjusts flattening of the gradient profile.	调整渐变轮廓的平坦度。
+Adjusts the balance of moisture conditions.	调整湿度条件的平衡。
+Adjusts the balance of mountain slopes.	调整山坡坡度的平衡。
+Adjusts the brightness of the input colors.	调整输入颜色的亮度。
+Adjusts the contribution of frequency band 1.	调整频段 1 的贡献度。
+Adjusts the contribution of frequency band 2.	调整频段 2 的贡献度。
+Adjusts the contribution of frequency band 3.	调整频段 3 的贡献度。
+Adjusts the contribution of frequency band 4.	调整频段 4 的贡献度。
+Adjusts the contribution of frequency band 5.	调整频段 5 的贡献度。
+Adjusts the contribution of frequency band 6.	调整频段 6 的贡献度。
+Adjusts the contribution of frequency band 7.	调整频段 7 的贡献度。
+Adjusts the difference between lighter and darker colors.	调整明暗颜色之间的差异。
+Adjusts the distribution of shallow and deep colors.	调整浅色与深色的分布。
+Adjusts the exposure of the rendered image.	调整渲染图像的曝光。
+Adjusts the formation of distressed features.	调整破损特征的形态。
+Adjusts the intensity of the input colors.	调整输入颜色的强度。
+Adjusts the lightness of the input colors.	调整输入颜色的明度。
+Adjusts the power of the edge profile.	调整边缘轮廓的强度。
+Adjusts the power of the interior profile.	调整内部轮廓的强度。
+Adjusts the power of the selected profile.	调整所选轮廓的强度。
+Adjusts the sandstone component of the cliff formation.	调整悬崖构造中的砂岩成分。
+Adjusts the water mask response.	调整水体遮罩的响应。
+Adjusts water hue.	调整水体的色相。
+Adjusts water lightness.	调整水体的明度。
+Adjusts water saturation.	调整水体的饱和度。
+Allows values outside the normalized range.	允许数值超出归一化范围。
+Applies a power adjustment to the input values.	对输入值应用幂次调整。
+Applies a uniform color.	应用均匀的纯色。
+Applies color without a quick or custom mask.	不使用快速遮罩或自定义遮罩直接应用颜色。
+Applies common height, mask and color adjustments in one node. Use it to reshape value ranges or refine the appearance of a color map.	在单个节点中应用常用的高度、遮罩和颜色调整。可用它重塑数值范围或优化颜色贴图的外观。
+Applies displacement with separate controls for three projection axes.	分别控制三个投影轴来应用置换。
+Applies natural color variation.	应用自然的颜色变化。
+Assembles multiple terrain inputs into a single composition using individual placements, transforms and blending controls.	通过独立的放置、变换和混合控制，将多个地形输入组合为一个合成。
+Assigns a distinct color for identifying the node contribution.	分配一种独特的颜色以标识该节点的贡献。
+Assigns UVs separately to each tile.	为每个分块分别分配 UV。
+Automatically determines lighting colors.	自动确定光照颜色。
+Automatically determines the pixel size.	自动确定像素尺寸。
+Automatically levels the individual channels.	自动对各个通道进行色阶调整。
+Avoids all available existing trees.	避开所有可用的现有树木。
+Avoids trees from preceding nodes.	避开来自前序节点的树木。
+Biases the effect according to terrain convexity.	根据地形凸度偏置效果。
+Captures the current gradient.	捕获当前渐变。
+Centers the mesh pivot.	居中网格轴点。
+Changes the random variation in the tree preview.	更改树木预览中的随机变化。
+Changes the random variation while keeping the other settings unchanged.	在保持其他设置不变的情况下更改随机变化。
+Changes the variation of the strata pattern.	更改地层图案的变化。
+Clears cached data.	清除缓存数据。
+Clears cached imported data.	清除已导入数据的缓存。
+Clears cached sequence data.	清除序列数据的缓存。
+Clips the gradient at its boundaries.	在边界处裁剪渐变。
+Collects selected map types from available nodes, such as water, snow, debris or vegetation.	从可用节点收集选定的贴图类型，例如水体、积雪、碎石或植被。
+Combines channels into a color output.	将通道合并为颜色输出。
+Combines inputs using the selected blend operation.	使用选定的混合操作合并输入。
+Combines masks into a splat map.	将遮罩合并为混合贴图。
+Compensates displacement according to terrain slope.	根据地形坡度补偿置换。
+Contains additional controls for fine-tuning the effect.	包含用于微调效果的附加控制。
+Contains the drawn river paths.	包含绘制的河流路径。
+Contains the drawn road path.	包含绘制的道路路径。
+Controls additional processing and output options.	控制附加的处理与输出选项。
+Controls additional processing of the result.	控制结果的附加处理。
+Controls ambient light intensity.	控制环境光强度。
+Controls antialiasing of the imported object.	控制导入对象的抗锯齿。
+Controls atmospheric density.	控制大气密度。
+Controls atmospheric haze.	控制大气雾霾。
+Controls breakage associated with flow.	控制与水流相关的破碎。
+Controls breakage in the glacier surface.	控制冰川表面的破碎。
+Controls caching of the input data.	控制输入数据的缓存。
+Controls cascading snow features.	控制层叠积雪特征。
+Controls chipped surface features.	控制表面崩缺特征。
+Controls color tolerance when identifying regions.	控制识别区域时的颜色容差。
+Controls coloration for rivers.	控制河流的着色。
+Controls coloration for still water.	控制静水的着色。
+Controls debris-related settings.	控制与碎石相关的设置。
+Controls deformation of the pattern.	控制图案的变形。
+Controls deposited material.	控制沉积物材质。
+Controls diagonal breakage.	控制对角破碎。
+Controls displacement of the road surface.	控制道路表面的置换。
+Controls displacement of the surface.	控制表面的置换。
+Controls displacement strength for the X projection.	控制 X 投影的置换强度。
+Controls displacement strength for the Y projection.	控制 Y 投影的置换强度。
+Controls displacement strength for the Z projection.	控制 Z 投影的置换强度。
+Controls distortion of the feature.	控制特征的扭曲。
+Controls distortion of the pattern.	控制图案的扭曲。
+Controls distortion of the pond outline.	控制水塘轮廓的扭曲。
+Controls distribution and spacing of features.	控制特征的分布与间距。
+Controls downcutting of the channel profile.	控制河道轮廓的下切。
+Controls downward carving of the mountain terrain.	控制山体地形的向下切割。
+Controls downward carving of the terrain.	控制地形的向下切割。
+Controls edge softness.	控制边缘柔和度。
+Controls expansion of scree flow regions.	控制碎石流区域的扩张。
+Controls feature scale and proportions.	控制特征的尺度与比例。
+Controls fine detail on the snow surface.	控制积雪表面的精细细节。
+Controls fine talus detail.	控制碎石坡的精细细节。
+Controls flattening of the combined terrain.	控制合成地形的平坦度。
+Controls flow-related features.	控制与水流相关的特征。
+Controls forest distribution and density.	控制森林的分布与密度。
+Controls fractal detail.	控制分形细节。
+Controls glacier thickness.	控制冰川厚度。
+Controls gradient generation and mapping.	控制渐变的生成与映射。
+Controls how closely fractured features remain grouped.	控制破碎特征聚集的紧密程度。
+Controls how colors are generated and mapped.	控制颜色的生成与映射方式。
+Controls how colors are interpreted or converted for export.	控制导出时颜色的解释或转换方式。
+Controls how far colors are transported across the terrain.	控制颜色在地形上的搬运距离。
+Controls how generated colors are masked and combined with the preceding map.	控制生成的色彩如何被遮罩并与上一张贴图结合。
+Controls how moisture influences vegetation.	控制湿度对植被的影响。
+Controls how much of the terrain is affected by crumbling.	控制受崩解影响的地形范围。
+Controls how strongly the road modifies the terrain.	控制道路对地形的修改强度。
+Controls how the result is visualized.	控制结果的可视化方式。
+Controls image import settings.	控制图像导入设置。
+Controls irregularity of the sand pattern.	控制沙地图案的不规则度。
+Controls irregularity of the shape.	控制形状的不规则度。
+Controls irregularity of tree groupings.	控制树群分组的不规则度。
+Controls lake formation.	控制湖泊的形成。
+Controls layered rock features.	控制层状岩石特征。
+Controls lighting of the terrain.	控制地形光照。
+Controls melting of the snow.	控制积雪的消融。
+Controls moisture-related settings.	控制与湿度相关的设置。
+Controls offsets applied to the feature.	控制应用于特征的偏移。
+Controls output naming.	控制输出命名。
+Controls overlap between generated shapes.	控制生成形状之间的重叠。
+Controls pixel size.	控制像素尺寸。
+Controls placement of the generated feature.	控制生成特征的放置位置。
+Controls production of talus material.	控制碎石坡物料的生成量。
+Controls remnants of the uplift features.	控制抬升特征的残余。
+Controls roughness in the distortion pattern.	控制扭曲图案中的粗糙度。
+Controls sand emission.	控制沙的释放。
+Controls sand removal.	控制沙的移除。
+Controls secondary breakage in the glacier.	控制冰川中的次级破碎。
+Controls secondary structure in the glacier.	控制冰川中的次级结构。
+Controls sediment discharge settings.	控制输沙量设置。
+Controls separation between the rocks.	控制岩石之间的间距。
+Controls settling and thawing of snow.	控制积雪的沉降与解冻。
+Controls sharp buildup of snow.	控制积雪的陡峭堆积。
+Controls smoothing along the road path.	控制沿道路路径的平滑。
+Controls smoothing of the input.	控制输入数据的平滑。
+Controls smoothing of the profile.	控制轮廓的平滑。
+Controls snow and debris conditions.	控制积雪与碎石状况。
+Controls snow features.	控制积雪特征。
+Controls snow flow features.	控制积雪流动特征。
+Controls snowfall.	控制降雪。
+Controls stratified rock features.	控制层状岩石特征。
+Controls stretching of the mountain range.	控制山脉的拉伸。
+Controls surface texture.	控制表面纹理。
+Controls talus material and its distribution.	控制碎石坡物料及其分布。
+Controls the alpha channel contribution.	控制 Alpha 通道的贡献。
+Controls the amount of directional distortion.	控制定向扭曲的程度。
+Controls the amount of forest clearings.	控制森林空地的数量。
+Controls the amount of sand.	控制沙量。
+Controls the amount of simulated snow.	控制模拟积雪的量。
+Controls the amount of snowfall tapering.	控制降雪渐弱的程度。
+Controls the amplitude of the gradient.	控制渐变的幅度。
+Controls the animation speed of waves.	控制波浪的动画速度。
+Controls the animation speed of wind patches.	控制风斑的动画速度。
+Controls the apparent angular size of the sun.	控制太阳的视直径。
+Controls the appearance of lines.	控制线条的外观。
+Controls the appearance of the surface.	控制表面的外观。
+Controls the asymmetry of dune profiles.	控制沙丘轮廓的不对称性。
+Controls the bevel.	控制倒角。
+Controls the blend for layer 2.	控制第 2 层的混合。
+Controls the blend for layer 3.	控制第 3 层的混合。
+Controls the blend for layer 4.	控制第 4 层的混合。
+Controls the blend for layer 5.	控制第 5 层的混合。
+Controls the blend for layer 6.	控制第 6 层的混合。
+Controls the blend for layer 7.	控制第 7 层的混合。
+Controls the blend for layer 8.	控制第 8 层的混合。
+Controls the blend strength when using the quick mask.	控制使用快速遮罩时的混合强度。
+Controls the blue channel contribution.	控制蓝色通道的贡献。
+Controls the boundary of the combined region.	控制合并区域的边界。
+Controls the brightness of the ground.	控制地面亮度。
+Controls the colors used in the result.	控制结果中使用的颜色。
+Controls the components of the result.	控制结果的组成部分。
+Controls the contribution of mountain detail.	控制山体细节的贡献。
+Controls the contribution of successive fractal layers.	控制各层连续分形层的贡献。
+Controls the contribution of successive noise layers.	控制各层连续噪波层的贡献。
+Controls the convexity of the mountain form.	控制山体形态的凸度。
+Controls the correlation between pattern features.	控制图案特征之间的相关性。
+Controls the density of secondary structure.	控制次级结构的密度。
+Controls the density of transported color deposits.	控制搬运色沉积的密度。
+Controls the depth of channels in FlowLines mode.	控制水流线模式下的河道深度。
+Controls the depth of crumbling.	控制崩解的深度。
+Controls the depth of distressed features.	控制破损特征的深度。
+Controls the depth of flow-related breakage.	控制与水流相关破碎的深度。
+Controls the depth of fractures.	控制断裂的深度。
+Controls the depth of glacial features.	控制冰川特征的深度。
+Controls the depth of roughened features.	控制粗糙化特征的深度。
+Controls the depth of secondary structure.	控制次级结构的深度。
+Controls the depth of snow flow features.	控制积雪流动特征的深度。
+Controls the depth of the cliff features.	控制悬崖特征的深度。
+Controls the depth of the halftone pattern.	控制半调图案的深度。
+Controls the depth of the pond depression.	控制水塘凹陷的深度。
+Controls the diffusion of transported colors.	控制搬运颜色的扩散。
+Controls the discharge angle for bed-load sediment.	控制推移质沉积物的输沙角。
+Controls the discharge angle for coarse sediment.	控制粗颗粒沉积物的输沙角。
+Controls the discharge angle for suspended sediment.	控制悬移质沉积物的输沙角。
+Controls the dispersion of mineral-like features.	控制矿物状特征的分散度。
+Controls the distance of the coastal effect.	控制海岸效应的距离。
+Controls the distribution and shape of clearings.	控制空地的分布与形状。
+Controls the distribution of mountain features.	控制山体特征的分布。
+Controls the downward carving of rock features.	控制岩石特征的向下切割。
+Controls the duration of dune formation.	控制沙丘形成的时间。
+Controls the duration of glacial shaping.	控制冰川塑造的时间。
+Controls the duration of snow formation.	控制积雪形成的时间。
+Controls the elevation of the snow line.	控制雪线的高度。
+Controls the extent of talus travel.	控制碎石坡移动的范围。
+Controls the extent of the hill-forming effect.	控制造丘效应的范围。
+Controls the extent of the shattering effect.	控制碎裂效应的范围。
+Controls the falloff of the road texture.	控制道路纹理的衰减。
+Controls the flat region of the profile.	控制轮廓的平坦区域。
+Controls the formation and detail of the terrain feature.	控制地形特征的形成与细节。
+Controls the glacier height.	控制冰川高度。
+Controls the green channel contribution.	控制绿色通道的贡献。
+Controls the height of drawn features.	控制绘制特征的高度。
+Controls the height of preview trees.	控制预览树木的高度。
+Controls the height of the rocks.	控制岩石的高度。
+Controls the height of the vector shape.	控制矢量形状的高度。
+Controls the horizontal component of crumbling.	控制崩解的水平分量。
+Controls the horizontal displacement component.	控制水平置换分量。
+Controls the inclusion of strata features.	控制是否包含地层特征。
+Controls the influence of flow on vegetation.	控制水流对植被的影响。
+Controls the influence of ridges on vegetation.	控制山脊对植被的影响。
+Controls the influence of scree flows.	控制碎石流的影响。
+Controls the inner radius of the shape.	控制形状的内半径。
+Controls the intensity of global illumination.	控制全局光照的强度。
+Controls the intensity of snowfall.	控制降雪强度。
+Controls the intensity of sunlight.	控制阳光强度。
+Controls the intensity of the crumbling effect.	控制崩解效应的强度。
+Controls the intensity of the selected mountain effect.	控制所选山体效应的强度。
+Controls the irregularity of natural color variation.	控制自然颜色变化的不规则度。
+Controls the irregularity of the island shape.	控制岛屿形状的不规则度。
+Controls the isolation of the mountain form.	控制山体形态的独立性。
+Controls the iterations of river meandering.	控制河流曲流的迭代次数。
+Controls the land representation on the map.	控制地图上的陆地表现。
+Controls the length of flow features.	控制水流特征的长度。
+Controls the line work on the map.	控制地图上的线条绘制。
+Controls the mass of snow retained on terrain.	控制地形上保留的积雪量。
+Controls the noise pattern.	控制噪波图案。
+Controls the number of breakage features.	控制破碎特征的数量。
+Controls the number of pattern layers.	控制图案层数。
+Controls the number of random variations used by the warp.	控制扭曲使用的随机变化数量。
+Controls the number of scattered instances.	控制散布实例的数量。
+Controls the number of shattered features.	控制碎裂特征的数量。
+Controls the number of trees shown in the preview.	控制预览中显示的树木数量。
+Controls the orientation of the tilted feature.	控制倾斜特征的朝向。
+Controls the overall amount of forest.	控制森林的总量。
+Controls the overall appearance of the map.	控制地图的整体外观。
+Controls the overall displacement offset.	控制整体置换偏移。
+Controls the overall displacement strength.	控制整体置换强度。
+Controls the overall influence of the distress effect.	控制破损效应的整体影响。
+Controls the overall influence of the selected recipe.	控制所选配方的整体影响。
+Controls the overall scale of glacial features.	控制冰川特征的整体尺度。
+Controls the overall size of the gradient.	控制渐变的整体大小。
+Controls the overall size of the pond.	控制水塘的整体大小。
+Controls the overall structure of the terrain feature.	控制地形特征的整体结构。
+Controls the ozone contribution to atmospheric coloration.	控制臭氧对大气着色的贡献。
+Controls the primed build state.	控制预热构建状态。
+Controls the processing quality.	控制处理质量。
+Controls the profile of that transition.	控制该过渡的轮廓。
+Controls the proportion between the shape axes.	控制形状各轴之间的比例。
+Controls the quality of global illumination sampling.	控制全局光照采样的质量。
+Controls the radius of the blur.	控制模糊半径。
+Controls the rain shadow effect.	控制雨影效应。
+Controls the range of variation in the generated pattern.	控制生成图案的变化范围。
+Controls the red channel contribution.	控制红色通道的贡献。
+Controls the refraction effect.	控制折射效果。
+Controls the relationship between moisture and elevation.	控制湿度与海拔之间的关系。
+Controls the repetition frequency of patterned modes.	控制图案模式的重复频率。
+Controls the retention of the original colors during transport.	控制搬运过程中原始颜色的保留程度。
+Controls the rock hardness used for crumbling.	控制崩解所使用的岩石硬度。
+Controls the rotation of the feature.	控制特征的旋转。
+Controls the roughness of the generated detail.	控制生成细节的粗糙度。
+Controls the roundness of the shape.	控制形状的圆度。
+Controls the scale along the X axis.	控制沿 X 轴的缩放。
+Controls the scale along the Y axis.	控制沿 Y 轴的缩放。
+Controls the scale of density variation.	控制密度变化的尺度。
+Controls the scale of detail in erosion features.	控制侵蚀特征细节的尺度。
+Controls the scale of distressed features.	控制破损特征的尺度。
+Controls the scale of dune features.	控制沙丘特征的尺度。
+Controls the scale of edge detection.	控制边缘检测的尺度。
+Controls the scale of large noise features.	控制大尺度噪波特征的尺度。
+Controls the scale of small noise features.	控制小尺度噪波特征的尺度。
+Controls the scale of the fracture pattern.	控制断裂图案的尺度。
+Controls the scale of the inflated features.	控制膨胀特征的尺度。
+Controls the scale of the mineral pattern.	控制矿物图案的尺度。
+Controls the scale of the noise pattern.	控制噪波图案的尺度。
+Controls the scale of the sediment features.	控制沉积物特征的尺度。
+Controls the scale of the surface variation.	控制表面变化的尺度。
+Controls the scale of thermal erosion features.	控制热侵蚀特征的尺度。
+Controls the scale of uplift features.	控制抬升特征的尺度。
+Controls the scale of wave detail.	控制波浪细节的尺度。
+Controls the secondary scale of glacial features.	控制冰川特征的次级尺度。
+Controls the selection of the affected regions.	控制受影响区域的选择。
+Controls the separation between cliff features.	控制悬崖特征之间的间距。
+Controls the separation between fractured features.	控制断裂特征之间的间距。
+Controls the shape and its profile.	控制形状及其轮廓。
+Controls the sharpness of erosion features.	控制侵蚀特征的锐度。
+Controls the sharpness of mountain features.	控制山体特征的锐度。
+Controls the size of clearings.	控制空地的大小。
+Controls the size of debris features.	控制碎石特征的大小。
+Controls the size of igneous cliff features.	控制火成岩悬崖特征的大小。
+Controls the size of oceanic cliff features.	控制海洋悬崖特征的大小。
+Controls the size of sandstone cliff features.	控制砂岩悬崖特征的大小。
+Controls the size of shattered features.	控制碎裂特征的大小。
+Controls the size of the island.	控制岛屿的大小。
+Controls the size of the rocks.	控制岩石的大小。
+Controls the size of the swirl.	控制漩涡的大小。
+Controls the size of tree crowns.	控制树冠的大小。
+Controls the size of tree groupings.	控制树群的大小。
+Controls the size of whitecaps.	控制白浪的大小。
+Controls the size of wind patches.	控制风斑的大小。
+Controls the softness of forest boundaries.	控制森林边界的柔和度。
+Controls the source of the colors.	控制颜色的来源。
+Controls the spacing of bends along the river.	控制沿河流弯道的间距。
+Controls the spacing of uplift features.	控制抬升特征的间距。
+Controls the spread of glacial features.	控制冰川特征的扩散。
+Controls the spread of moisture.	控制湿度的扩散。
+Controls the spread of the pond shape.	控制水塘形状的延展。
+Controls the squareness of the superellipse.	控制超椭圆的方形度。
+Controls the stacked appearance of fractured features.	控制断裂特征的堆叠外观。
+Controls the strength of the blend with the previous color map.	控制与上一张颜色贴图的混合强度。
+Controls the strength of the color erosion effect.	控制颜色侵蚀效果的强度。
+Controls the strength of the gradient fill.	控制渐变填充的强度。
+Controls the strength of the mask.	控制遮罩的强度。
+Controls the strength of the peak selection.	控制峰顶选择的强度。
+Controls the strength of the swirl.	控制漩涡的强度。
+Controls the strength of wave detail.	控制波浪细节的强度。
+Controls the thickness of the cross arms.	控制十字臂的粗细。
+Controls the thickness of the strata.	控制地层的厚度。
+Controls the tolerance used to identify connected regions.	控制识别连通区域所使用的容差。
+Controls the transition profile.	控制过渡轮廓。
+Controls the transition toward the edge.	控制向边缘的过渡。
+Controls the treatment of rock edges.	控制岩石边缘的处理方式。
+Controls the turbulence of large noise features.	控制大尺度噪波特征的湍流。
+Controls the turbulence of small noise features.	控制小尺度噪波特征的湍流。
+Controls the use of existing terrain and environmental information.	控制是否使用现有地形与环境信息。
+Controls the vertical component of crumbling.	控制崩解的垂直分量。
+Controls the volume of flow features.	控制水流特征的流量。
+Controls the volume of flow used for color transport.	控制用于颜色搬运的水流量。
+Controls the whorl pattern.	控制涡纹图案。
+Controls the width of glacial features.	控制冰川特征的宽度。
+Controls the width of roughened features.	控制粗糙化特征的宽度。
+Controls transformation of the input.	控制输入的变换。
+Controls transitions around clearings.	控制空地周围的过渡。
+Controls twisting of the pattern.	控制图案的扭转。
+Controls uniform channel downcutting.	控制均匀的河道下切。
+Controls variation in forest density.	控制森林密度的变化。
+Controls variation in moisture.	控制湿度的变化。
+Controls variation in the colors.	控制颜色的变化。
+Controls variation in the drawn strokes.	控制绘制笔触的变化。
+Controls variation in the generated pattern.	控制生成图案的变化。
+Controls variation in the rain shadow effect.	控制雨影效应的变化。
+Controls variation in the rock noise pattern.	控制岩石噪波图案的变化。
+Controls wave size.	控制波浪大小。
+Controls whitecap detail.	控制白浪细节。
+Controls wind patch features.	控制风斑特征。
+Creates a capsule.	创建胶囊形状。
+Creates a clover-like shape.	创建三叶草形状。
+Creates a conical height profile.	创建锥形高度轮廓。
+Creates a conical interior.	创建锥形内部。
+Creates a crater-shaped feature.	创建陨石坑状特征。
+Creates a cross.	创建十字形状。
+Creates a directional linear gradient.	创建定向线性渐变。
+Creates a domed interior.	创建穹顶状内部。
+Creates a feature with angular variation.	创建带角度变化的特征。
+Creates a flat interior.	创建平坦内部。
+Creates a gentler mountain form.	创建较平缓的山体形态。
+Creates a gradient around a center point.	围绕中心点创建渐变。
+Creates a hard edge.	创建硬边缘。
+Creates a lit view of terrain with controls for sunlight, ambient lighting and atmosphere.	创建带光照的地形视图，可控制阳光、环境光与大气。
+Creates a mask highlighting edges in the input.	创建突出显示输入中边缘的遮罩。
+Creates a polygon.	创建多边形。
+Creates a pyramidal profile.	创建金字塔形轮廓。
+Creates a raised plateau.	创建凸起的高原。
+Creates a recessed basin.	创建凹陷的盆地。
+Creates a recessed interior.	创建凹陷内部。
+Creates a ridge-like interior.	创建山脊状内部。
+Creates a ring-shaped feature.	创建环形特征。
+Creates a ripple pattern.	创建波纹图案。
+Creates a rounded hemispherical profile.	创建圆润的半球形轮廓。
+Creates a rounded mask.	创建圆形遮罩。
+Creates a saddle-shaped profile.	创建鞍形轮廓。
+Creates a sawtooth pattern.	创建锯齿图案。
+Creates a shaped mask with feathering, thresholding and inversion controls.	创建可羽化、阈值和反转控制的形状遮罩。
+Creates a soft edge.	创建柔和边缘。
+Creates a soft-edged mask.	创建柔边遮罩。
+Creates a solid boundary treatment.	创建实心边界处理。
+Creates a spiral pattern.	创建螺旋图案。
+Creates a square mask.	创建方形遮罩。
+Creates a star.	创建星形。
+Creates a stepped interior.	创建阶梯状内部。
+Creates a stepped radial pattern.	创建阶梯状径向图案。
+Creates a triangular wave pattern.	创建三角波图案。
+Creates a wave pattern.	创建波浪图案。
+Creates a wedge-shaped feature.	创建楔形特征。
+Creates an arc.	创建弧线。
+Creates an expansive mountain form.	创建扩张型山体形态。
+Creates an identifying value map for the generated features.	为生成的特征创建标识值贴图。
+Creates an imposing mountain form.	创建雄伟的山体形态。
+Creates an irregular blob shape.	创建不规则团块形状。
+Creates an isolated mountain form.	创建孤立的山体形态。
+Creates bulkier sediment features.	创建更粗大的沉积物特征。
+Creates cliff formations with selectable oceanic, sandstone and igneous styles.	创建悬崖构造，可选海洋、砂岩和火成岩风格。
+Creates crumbling rock features.	创建崩解岩石特征。
+Creates finer sediment features.	创建更细腻的沉积物特征。
+Creates flow patterns with controls for flow length and volume.	创建水流图案，可控制水流长度与流量。
+Creates fractured terrain features with adjustable gaps, depth and direction.	创建断裂地形特征，可调整间隙、深度与方向。
+Creates glacial terrain features, crumbling rock or interconnected flow channels through three selectable modes.	通过三种可选模式创建冰川地形特征、崩解岩石或互连水流通道。
+Creates glacial terrain features.	创建冰川地形特征。
+Creates igneous-style cliffs.	创建火成岩风格悬崖。
+Creates interconnected flow channels and related erosion features.	创建互连水流通道及相关侵蚀特征。
+Creates layered fractal noise.	创建分层分形噪波。
+Creates masks and height profiles from vector shapes, including fills, outlines, contours and interior profiles.	由矢量形状创建遮罩与高度轮廓，包括填充、轮廓、等高线和内部轮廓。
+Creates oceanic cliff formations.	创建海洋悬崖构造。
+Creates or modifies map values using a mathematical expression.	使用数学表达式创建或修改贴图数值。
+Creates pond-like depressions with adjustable size, depth and placement.	创建水塘状凹陷，可调整大小、深度与位置。
+Creates ridge-like noise features.	创建山脊状噪波特征。
+Creates river channels from drawn paths, with controls for meanders, channel profiles and surrounding valleys.	由绘制的路径创建河道，可控制曲流、河道轮廓与周围河谷。
+Creates roads from drawn paths, with controls for width, terrain transitions and surface markings.	由绘制的路径创建道路，可控制宽度、地形过渡与路面标线。
+Creates rounded, billowy noise features.	创建圆润的絮状噪波特征。
+Creates sandstone-style cliffs.	创建砂岩风格悬崖。
+Creates stepped height transitions.	创建阶梯状高度过渡。
+Creates terrain color maps using flat colors, two-color gradients, custom gradients or SatMaps. Layer multiple Colorize nodes to build more complex color maps.	使用纯色、双色渐变、自定义渐变或卫星贴图创建地形颜色贴图。堆叠多个着色节点可构建更复杂的颜色贴图。
+Creates the selected shape using its height profile.	使用所选形状的高度轮廓创建形状。
+Creates wind-shaped dune formations with controls for dune profiles, wind direction and sand supply.	创建风成沙丘构造，可控制沙丘轮廓、风向与供沙量。
+Crops the imported image to a square.	将导入的图像裁剪为正方形。
+Curves the features inward.	使特征向内弯曲。
+Curves the features outward.	使特征向外弯曲。
+Disables caching for this import.	禁用此导入的缓存。
+Disables noise warping.	禁用噪波扭曲。
+Disables terrain erosion.	禁用地形侵蚀。
+Disables this optional operation.	禁用此可选操作。
+Displays an A/B comparison.	显示 A/B 对比。
+Displays color management information.	显示色彩管理信息。
+Displays compatibility information for the selected topology.	显示所选拓扑的兼容性信息。
+Displays excluded regions.	显示排除的区域。
+Displays forest clearings.	显示森林空地。
+Displays information about accumulation issues.	显示累积问题相关信息。
+Displays information about the current settings.	显示当前设置的相关信息。
+Displays information about the generated levels of detail.	显示生成的 LOD 相关信息。
+Displays information about the generated mesh.	显示生成的网格相关信息。
+Displays information about the Houdini input.	显示 Houdini 输入的相关信息。
+Displays information about the input tiles.	显示输入分块的相关信息。
+Displays information about the loop.	显示循环的相关信息。
+Displays information about the normal map.	显示法线贴图的相关信息。
+Displays moisture.	显示湿度。
+Displays scree influence.	显示碎石坡影响。
+Displays snow influence.	显示积雪影响。
+Displays the available original node data for manual recovery.	显示可用的原始节点数据以供手动恢复。
+Displays the composite vegetation result.	显示植被合成结果。
+Displays the difference between the inputs.	显示输入之间的差异。
+Displays the simplified layer controls.	显示简化的图层控制。
+Displays the tree visualization.	显示树木可视化。
+Displays the vegetation masks.	显示植被遮罩。
+Displays tree preview information.	显示树木预览信息。
+Displays vegetation density.	显示植被密度。
+Displays vegetation suitability.	显示植被适宜度。
+Does not apply a geometric shape.	不应用几何形状。
+Does not exclude existing trees.	不排除已有树木。
+Does not use a road texture preset.	不使用道路纹理预设。
+Does not use shape guidance.	不使用形状引导。
+Does not use space guidance.	不使用空间引导。
+Draws custom terrain features or masks using brush strokes in the Painter.	在绘制器中用笔触绘制自定义地形特征或遮罩。
+Edits the color stops of the custom gradient in CLUT mode.	在 CLUT 模式下编辑自定义渐变的色标。
+Edits the response curve used to remap the input.	编辑用于重映射输入的响应曲线。
+Embeds terrain features with adjustable transitions and target thresholds.	嵌入地形特征，可调整过渡与目标阈值。
+Embeds the river channel into the terrain.	将河道嵌入地形。
+Emphasizes mountain peaks.	突出山峰。
+Enables a rim around the shape.	启用形状周围的边缘。
+Enables ambient illumination.	启用环境照明。
+Enables ambient occlusion.	启用环境光遮蔽。
+Enables beveled edges.	启用倒角边缘。
+Enables direct sunlight.	启用直射阳光。
+Enables global illumination.	启用全局光照。
+Enables laminar flow for color transport.	启用层流进行颜色搬运。
+Enables oriented roughening.	启用定向粗糙化。
+Enables shadows.	启用阴影。
+Enables tapered snowfall.	启用渐弱降雪。
+Enables this erosion operation.	启用此侵蚀操作。
+Enables this export.	启用此导出。
+Enables threshold-based masking.	启用基于阈值的遮罩。
+Enables wave detail.	启用波浪细节。
+Excludes areas containing existing snow.	排除已有积雪的区域。
+Excludes areas containing existing water.	排除已有水体的区域。
+Expands the excluded regions.	扩大排除的区域。
+Exports a color map.	导出颜色贴图。
+Exports a heightfield.	导出高度场。
+Exports a mask.	导出遮罩。
+Exports a regular triangulated mesh.	导出规则三角网格。
+Exports a weight map.	导出权重贴图。
+Exports quadrilateral faces.	导出四边形面。
+Exports terrain as a mesh in supported 3D formats, with controls for topology, scale, UVs, tiling and levels of detail.	以受支持的 3D 格式将地形导出为网格，可控制拓扑、缩放、UV、平铺和 LOD。
+Exposes the adjustable variables of a reusable macro.	公开可复用宏的可调变量。
+Exposes the variables available for this macro.	公开此宏可用的变量。
+Extends the output range.	扩展输出范围。
+Extracts the boundary map.	提取边界贴图。
+Extracts the difference map.	提取差值贴图。
+Extracts the mixer mask.	提取混合器遮罩。
+Extracts the modifier mask.	提取修改器遮罩。
+Favors vegetation away from water.	偏向远离水体的植被。
+Favors vegetation near water.	偏向近水体的植被。
+Fills connected regions with a gradient.	用渐变填充连通区域。
+Fills connected regions with colors.	用颜色填充连通区域。
+Fills connected regions with solid values, gradients or colors.	用纯值、渐变或颜色填充连通区域。
+Fills connected regions with solid values.	用纯值填充连通区域。
+Fills the vector shape.	填充矢量形状。
+Generates a cut-noise pattern for terrain and surface detail.	生成用于地形与表面细节的切割噪波图案。
+Generates a field of rock-like features with adjustable size, separation and height.	生成岩石状特征场，可调整大小、间距和高度。
+Generates additional levels of detail.	生成额外的 LOD。
+Generates configurable geometric shapes and patterned heightfields using selectable shapes, profiles and modes.	使用可选形状、轮廓和模式生成可配置的几何形状与图案化高度场。
+Generates linear, radial and geometric height gradients for terrain primitives, masks and shaping.	为地形基础形体、遮罩和塑形生成长条形、径向和几何高度渐变。
+Generates mineral-like surface patterns for terrain texturing.	生成用于地形纹理的矿物状表面图案。
+GI Ray Quality	GI 光线质量
+Identifies the original node type that could not be restored.	标识无法恢复的原始节点类型。
+Imports a 3D object.	导入 3D 物体。
+Imports an image.	导入图像。
+Imports image or object data into a terrain graph, with controls for interpretation and placement.	将图像或物体数据导入地形图，可控制解释方式与放置位置。
+Includes existing snow in the snow calculation.	在积雪计算中包含已有积雪。
+Includes simulated scree in vegetation conditions.	在植被条件中包含模拟的碎石坡。
+Includes simulated snow in vegetation conditions.	在植被条件中包含模拟的积雪。
+Includes surface normals in the exported mesh.	在导出的网格中包含表面法线。
+Includes texture coordinates in the exported mesh.	在导出的网格中包含纹理坐标。
+Includes the headwater information in the export.	在导出中包含源头信息。
+Includes the water surface in the result.	在结果中包含水面。
+Includes walls at terrain edges.	在地形边缘包含侧壁。
+Increases the contribution of deposited sediment.	增加沉积物的贡献。
+Indicates whether the loop is primed.	指示循环是否已预热。
+Interprets image data as color rather than a grayscale heightfield.	将图像数据解释为颜色而非灰度高度场。
+Interprets the sequence as color images.	将序列解释为彩色图像。
+Introduces variation in the inflated features.	在膨胀特征中引入变化。
+Introduces variation in uplift feature placement.	在抬升特征的放置中引入变化。
+Inverts the generated values.	反转生成的值。
+Inverts the resulting mask.	反转生成的遮罩。
+Leaves the mesh without an added edge treatment.	网格不添加边缘处理。
+Limits the quick mask to a selected elevation range.	将快速遮罩限制在选定的海拔范围内。
+Limits the quick mask to a selected slope range.	将快速遮罩限制在选定的坡度范围内。
+Loads a sequence of image files from a folder, selecting an input by frame.	从文件夹加载图像序列，并按帧选择输入。
+Lowers the adjusted terrain toward the floor.	将调整后的地形向地面降低。
+Maps a custom multi-stop gradient.	映射自定义多色标渐变。
+Maps a gradient from the SatMap library.	映射配色库（SatMap）中的渐变。
+Maps a two-color gradient.	映射双色渐变。
+Marks the macro port as optional.	将宏端口标记为可选。
+Mirrors values at the map boundary.	在贴图边界处镜像数值。
+Moves imported geometry down to the floor.	将导入的几何体移至地面。
+Offsets the contour pattern.	偏移等高线图案。
+Offsets the distribution along the X axis.	沿 X 轴偏移分布。
+Offsets the distribution along the Y axis.	沿 Y 轴偏移分布。
+Offsets the gradient along the X axis.	沿 X 轴偏移渐变。
+Offsets the gradient along the Y axis.	沿 Y 轴偏移渐变。
+Offsets the natural color variation.	偏移自然颜色变化。
+Offsets the object along the X axis.	沿 X 轴偏移物体。
+Offsets the object along the Y axis.	沿 Y 轴偏移物体。
+Offsets the object along the Z axis.	沿 Z 轴偏移物体。
+Offsets the pattern vertically.	垂直偏移图案。
+Offsets the rim.	偏移边缘。
+Offsets the terrace pattern in the vertical direction.	沿垂直方向偏移阶地图案。
+Offsets the vector profile.	偏移矢量轮廓。
+Offsets the X projection.	偏移 X 投影。
+Offsets the Y projection.	偏移 Y 投影。
+Offsets the Z projection.	偏移 Z 投影。
+Omits UV mapping.	省略 UV 映射。
+Opens the expression editor.	打开表达式编辑器。
+Opens the interactive Painter.	打开交互式绘制器。
+Opens the layer blending controls.	打开图层混合控件。
+Opens the placement controls for arranging, transforming and blending terrain inputs.	打开放置控件，用于排列、变换和混合地形输入。
+Opens the quick mask controls for restricting coloration.	打开快速遮罩控件以限制着色范围。
+Opens the river path drawing editor.	打开河流路径绘制编辑器。
+Opens the road drawing editor.	打开道路绘制编辑器。
+Opens the vector shape editor.	打开矢量形状编辑器。
+Positions the feature toward the northeast.	使特征朝东北方向。
+Positions the feature toward the northwest.	使特征朝西北方向。
+Positions the feature toward the southeast.	使特征朝东南方向。
+Positions the feature toward the southwest.	使特征朝西南方向。
+Preserves available layer masks.	保留可用的图层遮罩。
+Processes at full resolution.	以全分辨率处理。
+Processes at half resolution.	以半分辨率处理。
+Processes at one-third resolution.	以三分之一分辨率处理。
+Processes at quarter resolution.	以四分之一分辨率处理。
+Produces a smooth surface.	生成平滑表面。
+Produces an eroded surface.	生成受侵蚀的表面。
+Produces flat line features.	生成平坦线条特征。
+Produces less distinct line features.	生成较不明显的线条特征。
+Produces sharp line features.	生成锐利线条特征。
+Produces softened line features.	生成柔化线条特征。
+Redistributes values across the available range.	在可用范围内重新分配数值。
+Reduces the tonal variation to discrete levels.	将色调变化减少为离散色阶。
+Remaps the values to span the available range.	重映射数值以覆盖可用范围。
+Remaps values to span the available range.	重映射数值以覆盖可用范围。
+Renders a gradient from the shape.	由形状渲染渐变。
+Renders a shell around the shape.	在形状周围渲染外壳。
+Renders contour lines.	渲染等高线。
+Renders the area outside the shape.	渲染形状外部的区域。
+Renders the outline.	渲染轮廓。
+Repeats the gradient with alternating direction.	以交替方向重复渐变。
+Repeats the gradient.	重复渐变。
+Represents a node that could not be restored or migrated. Preserves available original node data for inspection and manual recovery.	表示无法恢复或迁移的节点。保留可用的原始节点数据以供检查和手动恢复。
+Restricts the combined result to the supported value range.	将合成结果限制在受支持的数值范围内。
+Restricts the effect to selected regions.	将效果限制在选定区域。
+Restricts the generated values to the supported range.	将生成的数值限制在受支持的范围内。
+Restricts the water sources to nodes in the same group.	将水源限制在同一组的节点内。
+Reverses the direction of the mapping.	反转映射方向。
+Reverses the gradient mapping.	反转渐变映射。
+Reverses the threshold selection.	反转阈值选择。
+Rotates the imported object in pitch.	以俯仰旋转导入的对象。
+Rotates the imported object in roll.	以翻滚旋转导入的对象。
+Rotates the imported object in yaw.	以偏航旋转导入的对象。
+Rotates the shape.	旋转形状。
+Scales the imported object.	缩放导入的对象。
+Scales the scattered instances together.	统一缩放散布的实例。
+Scales the texture along its U coordinate.	沿纹理的 U 坐标缩放。
+Scales the texture along its V coordinate.	沿纹理的 V 坐标缩放。
+Scatters instances of an input terrain across a surface with controls for distribution, size, rotation and blending.	将输入地形的实例散布到表面上，可控制分布、大小、旋转和混合。
+Selects a broad range of peak features.	选择较大范围的峰顶特征。
+Selects a custom color management configuration.	选择自定义色彩管理配置。
+Selects a road marking or surface texture preset.	选择道路标线或表面纹理预设。
+Selects a SatMap from the gradient library. Use the library filters to find suitable palettes.	从渐变库中选择配色（SatMap）。可使用库筛选器查找合适的色板。
+Selects channel splitting, merging or splat map creation.	选择通道拆分、合并或混合贴图创建。
+Selects glacial shaping, rock crumbling or flow-line generation.	选择冰川塑造、岩石崩解或水流线生成。
+Selects hard or soft edges.	选择硬边缘或软边缘。
+Selects how the generated color combines with the previous color map.	选择生成的色彩与上一张颜色贴图的结合方式。
+Selects how the gradient behaves beyond its main range.	选择渐变超出主范围时的行为。
+Selects how the new color is restricted before blending.	选择混合前对新颜色的限制方式。
+Selects how the supplied sand input is treated.	选择如何处理提供的沙输入。
+Selects how UV coordinates are assigned across tiles.	选择在各分块间分配 UV 坐标的方式。
+Selects image or object import.	选择导入图像或物体。
+Selects preprocessing for the texture used to map colors.	选择用于映射颜色的纹理的预处理方式。
+Selects standard or natural color application.	选择标准或自然的颜色应用方式。
+Selects the ao quality option.	选择「AO 质量」选项。
+Selects the bias angle option.	选择「偏置角度」选项。
+Selects the blend mode option.	选择「混合模式」选项。
+Selects the bucket size option.	选择「分组大小」选项。
+Selects the channel carving style in FlowLines mode.	选择 FlowLines 模式下的河道雕刻风格。
+Selects the color production method.	选择颜色生成方式。
+Selects the color source option.	选择「颜色源」选项。
+Selects the config source option.	选择「配置源」选项。
+Selects the creep option.	选择「蠕动」选项。
+Selects the data option.	选择「数据」选项。
+Selects the deposits option.	选择「沉积」选项。
+Selects the depth option.	选择「深度」选项。
+Selects the destination space option.	选择「目标色彩空间」选项。
+Selects the detail option.	选择「细节」选项。
+Selects the direction option.	选择「方向」选项。
+Selects the edge behaviour option.	选择「边缘行为」选项。
+Selects the edge option.	选择「边缘」选项。
+Selects the edge profile option.	选择「边缘轮廓」选项。
+Selects the edge transition profile.	选择边缘过渡轮廓。
+Selects the enhance option.	选择「增强」选项。
+Selects the enhancement applied to the blue channel.	选择应用于蓝色通道的增强方式。
+Selects the enhancement applied to the green channel.	选择应用于绿色通道的增强方式。
+Selects the enhancement applied to the red channel.	选择应用于红色通道的增强方式。
+Selects the falloff profile.	选择衰减轮廓。
+Selects the file to import.	选择要导入的文件。
+Selects the flow option.	选择「水流」选项。
+Selects the folder containing the image sequence.	选择包含图像序列的文件夹。
+Selects the frame to load.	选择要加载的帧。
+Selects the geometric or patterned generation mode.	选择几何或图案生成模式。
+Selects the geometric shape of the gradient.	选择渐变的几何形状。
+Selects the gi resolution option.	选择「GI 分辨率」选项。
+Selects the height profile inside the shape.	选择形状内部的高度轮廓。
+Selects the height profile within the shape.	选择形状内部的高度轮廓。
+Selects the input used in the Houdini workflow.	选择 Houdini 工作流中使用的输入。
+Selects the interior profile option.	选择「内部轮廓」选项。
+Selects the layer to extract.	选择要提取的图层。
+Selects the level of detail for the mesh.	选择网格的 LOD 级别。
+Selects the level of mesh artifact reduction.	选择网格伪影消除级别。
+Selects the level to extract.	选择要提取的级别。
+Selects the location option.	选择「位置」选项。
+Selects the loose in mode option.	选择「松散输入模式」选项。
+Selects the map 1 option.	选择「贴图 1」选项。
+Selects the map 10 option.	选择「贴图 10」选项。
+Selects the map 2 option.	选择「贴图 2」选项。
+Selects the map 3 option.	选择「贴图 3」选项。
+Selects the map 4 option.	选择「贴图 4」选项。
+Selects the map 5 option.	选择「贴图 5」选项。
+Selects the map 6 option.	选择「贴图 6」选项。
+Selects the map 7 option.	选择「贴图 7」选项。
+Selects the map 8 option.	选择「贴图 8」选项。
+Selects the map 9 option.	选择「贴图 9」选项。
+Selects the map type to accumulate.	选择要累积的贴图类型。
+Selects the mechanism option.	选择「机制」选项。
+Selects the mesh topology.	选择网格拓扑。
+Selects the method of embedding the river or floodplain.	选择河道或河漫滩的嵌入方式。
+Selects the method used to convert color to grayscale.	选择将颜色转换为灰度的方法。
+Selects the mode option.	选择「模式」选项。
+Selects the node to use for custom accumulation.	选择用于自定义累积的节点。
+Selects the origin of texture coordinates.	选择纹理坐标的原点。
+Selects the outline of the generated shape.	选择生成形状的轮廓。
+Selects the output mesh file format.	选择输出网格文件格式。
+Selects the output port to use for custom accumulation.	选择用于自定义累积的输出端口。
+Selects the palette option.	选择「色板」选项。
+Selects the portion of the SatMap gradient used for mapping.	选择 SatMap 渐变用于映射的部分。
+Selects the power option.	选择「强度」选项。
+Selects the preference option.	选择「偏好」选项。
+Selects the processing quality of the composition.	选择合成的处理质量。
+Selects the profile option.	选择「轮廓」选项。
+Selects the quality option.	选择「质量」选项。
+Selects the range option.	选择「范围」选项。
+Selects the river valley width option.	选择「河谷宽度」选项。
+Selects the scale option.	选择「尺度」选项。
+Selects the shape of the mask.	选择遮罩的形状。
+Selects the shape option.	选择「形状」选项。
+Selects the source option.	选择「来源」选项。
+Selects the space option.	选择「空间」选项。
+Selects the strength option.	选择「强度」选项。
+Selects the style option.	选择「样式」选项。
+Selects the surface option.	选择「表面」选项。
+Selects the texture source used for color mapping.	选择用于颜色映射的纹理源。
+Selects the treatment of the terrain boundary.	选择地形边界的处理方式。
+Selects the trees option.	选择「树木」选项。
+Selects the type option.	选择「类型」选项。
+Selects the units used for exported coordinates.	选择导出坐标所用的单位。
+Selects the view layer option.	选择「视图图层」选项。
+Selects the visualization option.	选择「可视化」选项。
+Selects the way the vector shape is rendered.	选择矢量形状的渲染方式。
+Selects the wear mode option.	选择「磨损模式」选项。
+Separates a color input into channels.	将颜色输入拆分为通道。
+Sets the ambient light color.	设置环境光颜色。
+Sets the amount of distortion applied to the quick mask.	设置应用于快速遮罩的扭曲量。
+Sets the angle of repose for sand.	设置沙的休止角。
+Sets the angle used for sediment formation.	设置沉积物形成所用的角度。
+Sets the angular span of the arc.	设置弧线的角度范围。
+Sets the base elevation in kilometers.	以千米设置基准海拔。
+Sets the base elevation in meters.	以米设置基准海拔。
+Sets the base elevation in normalized units.	以归一化单位设置基准海拔。
+Sets the color at the high end of the two-color gradient.	设置双色渐变高端颜色。
+Sets the color at the low end of the two-color gradient.	设置双色渐变低端颜色。
+Sets the color for solid color fills.	设置纯色填充的颜色。
+Sets the color of deep water.	设置深水颜色。
+Sets the color of shallow water.	设置浅水颜色。
+Sets the depth of the crater.	设置陨石坑的深度。
+Sets the depth of the river channel.	设置河道的深度。
+Sets the direction of diagonal breakage.	设置对角破碎的方向。
+Sets the direction of the effect.	设置效果的方向。
+Sets the direction of the wind.	设置风向。
+Sets the elevation angle of the sun.	设置太阳高度角。
+Sets the height of the rim.	设置边缘高度。
+Sets the height of the shape.	设置形状高度。
+Sets the horizontal direction of the sun.	设置太阳的水平方位。
+Sets the inner radius of the shell.	设置外壳的内半径。
+Sets the inner radius of the star.	设置星形的内半径。
+Sets the length of the capsule.	设置胶囊长度。
+Sets the minimum density used for tree previews.	设置树木预览使用的最小密度。
+Sets the number of detail layers.	设置细节层数。
+Sets the number of drift passes.	设置漂移次数。
+Sets the number of noise layers in the warp.	设置扭曲中的噪波层数。
+Sets the number of polygon sides.	设置多边形的边数。
+Sets the number of processing iterations.	设置处理迭代次数。
+Sets the number of sediment passes.	设置沉积物模拟次数。
+Sets the number of star points.	设置星形的角数。
+Sets the number of steps in stepped profiles.	设置阶梯轮廓的阶数。
+Sets the number of tiles along each axis.	设置每个轴向上的分块数。
+Sets the number of uplift passes.	设置抬升次数。
+Sets the number of vertices along each side of the regular mesh.	设置规则网格每条边的顶点数。
+Sets the orientation of the gradient.	设置渐变的方向。
+Sets the overall size of the shape.	设置形状的整体大小。
+Sets the position along the X axis.	设置沿 X 轴的位置。
+Sets the position along the Y axis.	设置沿 Y 轴的位置。
+Sets the radius of the ring.	设置环形半径。
+Sets the range of directions included in the selection mask.	设置选择遮罩包含的方向范围。
+Sets the rotation angle.	设置旋转角度。
+Sets the scale of distortion applied to the quick mask.	设置应用于快速遮罩的扭曲尺度。
+Sets the scale of the natural color variation.	设置自然颜色变化的尺度。
+Sets the skirt depth in kilometers.	以千米设置裙边深度。
+Sets the skirt depth in meters.	以米设置裙边深度。
+Sets the skirt depth in normalized units.	以归一化单位设置裙边深度。
+Sets the slope angle at which snow slips away.	设置积雪滑落的坡度角。
+Sets the spacing between contours.	设置等高线之间的间距。
+Sets the starting angle of the arc.	设置弧线起始角度。
+Sets the sunlight color.	设置阳光颜色。
+Sets the target range used for extending the input values.	设置用于扩展输入值的目标范围。
+Sets the target vertex count for adaptive triangulation.	设置自适应三角剖分的目标顶点数。
+Sets the thickness of contours.	设置等高线粗细。
+Sets the thickness of the outline.	设置轮廓粗细。
+Sets the threshold for the selected combination operation.	设置所选组合操作的阈值。
+Sets the threshold of the target region.	设置目标区域的阈值。
+Sets the threshold used to define the mask.	设置用于定义遮罩的阈值。
+Sets the uniform color in Flat mode.	设置平坦模式下的均匀颜色。
+Sets the value range considered for filling.	设置填充时考虑的数值范围。
+Sets the vertical offset in kilometers.	以千米设置垂直偏移。
+Sets the vertical offset in meters.	以米设置垂直偏移。
+Sets the vertical offset in normalized units.	以归一化单位设置垂直偏移。
+Sets the water level within the channel.	设置河道内的水位。
+Sets the width of the rim.	设置边缘宽度。
+Sets the width of the ring.	设置环形宽度。
+Sets the width of the river channel.	设置河道宽度。
+Sets the width of the road.	设置道路宽度。
+Sets the width of the surrounding valley.	设置周围河谷宽度。
+Sets the width of the transition around the embedded feature.	设置嵌入特征周围过渡的宽度。
+Sets the width of the transition into surrounding terrain.	设置向周围地形过渡的宽度。
+Sets the wind direction for large noise features.	设置大尺度噪波特征的风向。
+Sets the wind direction for small noise features.	设置小尺度噪波特征的风向。
+Shifts the distribution of colors along the gradient.	沿渐变移动颜色分布。
+Shifts the distribution of the profile values.	移动轮廓值的分布。
+Shifts the hue of the input colors.	移动输入颜色的色相。
+Simplifies the surface used for displacement.	简化用于置换的表面。
+Smooths the edges of pixelated features.	平滑像素化特征的边缘。
+Softens the drawn features.	柔化绘制的特征。
+Softens the edges of the shaped mask.	柔化形状遮罩的边缘。
+Softens the transition around the threshold.	柔化阈值周围的过渡。
+Softens the transitions at the edges of the elevation range.	柔化海拔范围边缘的过渡。
+Softens the transitions at the edges of the slope range.	柔化坡度范围边缘的过渡。
+Specifies the destination color space for custom color management.	指定自定义色彩管理的目标色彩空间。
+Specifies the mathematical expression used to calculate the output.	指定用于计算输出的数学表达式。
+Splits or merges color channels, or combines masks into a splat map.	拆分或合并颜色通道，或将遮罩合并为混合贴图。
+Splits the exported mesh into tiles.	将导出的网格拆分为分块。
+Stores the drawn brush strokes.	存储绘制的笔触。
+Toggles the tiled preview.	切换分块预览。
+Treats the supplied loose material as added material.	将提供的松散物料视为添加的物料。
+Treats the supplied loose material as included material.	将提供的松散物料视为包含的物料。
+Treats the supplied sand as added material.	将提供的沙视为添加的沙。
+Treats the supplied sand as included material.	将提供的沙视为包含的沙。
+Trims the excluded regions.	修剪排除的区域。
+Uses a bell-shaped filter window.	使用钟形滤波窗口。
+Uses a bell-shaped profile.	使用钟形轮廓。
+Uses a circular outline.	使用圆形轮廓。
+Uses a connected custom mask.	使用连通的自定义遮罩。
+Uses a cosine-shaped profile.	使用余弦轮廓。
+Uses a custom color management configuration.	使用自定义色彩管理配置。
+Uses a custom water palette.	使用自定义水体色板。
+Uses a diagonal line pattern.	使用斜线图案。
+Uses a diamond-shaped outline.	使用菱形轮廓。
+Uses a Gaussian transition.	使用高斯过渡。
+Uses a horizontal line pattern.	使用水平线图案。
+Uses a linear height transition.	使用线性高度过渡。
+Uses a linear transition.	使用线性过渡。
+Uses a narrower peak selection range.	使用较窄的峰顶选择范围。
+Uses a parabolic profile.	使用抛物线轮廓。
+Uses a path relative to the project where possible.	尽可能使用相对于工程的路径。
+Uses a polygonal outline.	使用多边形轮廓。
+Uses a power-shaped interior profile.	使用幂次内部轮廓。
+Uses a power-shaped transition.	使用幂次过渡。
+Uses a randomized color.	使用随机颜色。
+Uses a rectangular outline.	使用矩形轮廓。
+Uses a ridge-like shape.	使用山脊形状。
+Uses a rounded hemispherical profile.	使用圆润半球形轮廓。
+Uses a scene-linear color space.	使用场景线性色彩空间。
+Uses a shared UV space across the terrain.	在整个地形上使用共享 UV 空间。
+Uses a smooth transition.	使用平滑过渡。
+Uses a smoother transition.	使用更平滑过渡。
+Uses a smootherstep transition.	使用 smootherstep 过渡。
+Uses a smoothstep transition.	使用 smoothstep 过渡。
+Uses a square outline.	使用方形轮廓。
+Uses a star-shaped outline.	使用星形轮廓。
+Uses a superelliptic outline.	使用超椭圆轮廓。
+Uses accumulated water maps.	使用累积的水体贴图。
+Uses adaptive triangulation to vary vertex density.	使用自适应三角剖分改变顶点密度。
+Uses an abrupt height transition.	使用突变高度过渡。
+Uses an alternate snowfall pattern.	使用交替降雪模式。
+Uses an elliptical outline.	使用椭圆轮廓。
+Uses an elongated rounded capsule outline.	使用细长圆润的胶囊轮廓。
+Uses an exponential profile.	使用指数轮廓。
+Uses an exponential transition.	使用指数过渡。
+Uses an inverse profile.	使用反向轮廓。
+Uses an S-shaped transition.	使用 S 形过渡。
+Uses BT.601 luminance weights.	使用 BT.601 亮度权重。
+Uses BT.709 luminance weights.	使用 BT.709 亮度权重。
+Uses directional precipitation for vegetation conditions.	对植被条件使用定向降水。
+Uses Display P3.	使用 Display P3。
+Uses draft processing quality.	使用草稿处理质量。
+Uses high processing quality.	使用高处理质量。
+Uses inverted shape guidance.	使用反向形状引导。
+Uses inverted space guidance.	使用反向空间引导。
+Uses kilometers.	使用千米。
+Uses linear gamma interpretation for imported image data.	对导入的图像数据采用线性伽马解释。
+Uses linear P3 with a D65 white point.	使用 D65 白点的线性 P3。
+Uses linear Rec. 2020.	使用线性 Rec. 2020。
+Uses linear Rec. 709.	使用线性 Rec. 709。
+Uses linear sRGB.	使用线性 sRGB。
+Uses low processing quality.	使用低处理质量。
+Uses medium processing quality.	使用中等处理质量。
+Uses meters.	使用米。
+Uses moderate creep.	使用适度蠕动。
+Uses more aggressive creep.	使用更强的蠕动。
+Uses normalized coordinates in the expression.	在表达式中使用归一化坐标。
+Uses normalized coordinates.	使用归一化坐标。
+Uses raw data without a destination color transformation.	使用原始数据，不做目标色彩变换。
+Uses Rec. 2020.	使用 Rec. 2020。
+Uses Rec. 709.	使用 Rec. 709。
+Uses separate UDIM tiles.	使用独立 UDIM 分块。
+Uses sRGB.	使用 sRGB。
+Uses terrain to guide distortion of the sand pattern.	使用地形引导沙地图案的扭曲。
+Uses the 127 target size preset.	使用 127 目标尺寸预设。
+Uses the 128 global illumination resolution setting.	使用 128 全局光照分辨率设置。
+Uses the 192 global illumination resolution setting.	使用 192 全局光照分辨率设置。
+Uses the 253 target size preset.	使用 253 目标尺寸预设。
+Uses the 256 global illumination resolution setting.	使用 256 全局光照分辨率设置。
+Uses the 32 global illumination resolution setting.	使用 32 全局光照分辨率设置。
+Uses the 48 global illumination resolution setting.	使用 48 全局光照分辨率设置。
+Uses the 64 global illumination resolution setting.	使用 64 全局光照分辨率设置。
+Uses the 96 global illumination resolution setting.	使用 96 全局光照分辨率设置。
+Uses the ACES2065-1 interchange color space.	使用 ACES2065-1 交换色彩空间。
+Uses the ACEScg working color space.	使用 ACEScg 工作色彩空间。
+Uses the advanced lake controls.	使用高级湖泊控制。
+Uses the alpine wear mode.	使用高山磨损模式。
+Uses the available erosion recipes.	使用可用的侵蚀配方。
+Uses the average of the color channels.	使用颜色通道的平均值。
+Uses the average region color.	使用区域平均颜色。
+Uses the bottom-left UV origin.	使用左下角 UV 原点。
+Uses the canopy shape.	使用树冠形状。
+Uses the classic mountain range style.	使用经典山脉样式。
+Uses the classic mountain style.	使用经典山体样式。
+Uses the classic sediment style.	使用经典沉积样式。
+Uses the color at the region center.	使用区域中心处的颜色。
+Uses the complex warp.	使用复杂扭曲。
+Uses the connected water input.	使用已连接的水体输入。
+Uses the default Gaea color management configuration.	使用默认 Gaea 色彩管理配置。
+Uses the dirty water palette.	使用污水色板。
+Uses the east direction.	使用东方向。
+Uses the embed combination mode.	使用嵌入组合模式。
+Uses the experimental version 3 of thermal erosion.	使用实验性的第 3 版热侵蚀。
+Uses the first erosion family.	使用第一种侵蚀类别。
+Uses the first marking preset.	使用第一种标线预设。
+Uses the floodplain embedding mode.	使用河漫滩嵌入模式。
+Uses the generic water palette.	使用通用水体色板。
+Uses the high bulk setting.	使用高体量设置。
+Uses the high channeldepth setting.	使用高河道深度设置。
+Uses the high channelwidth setting.	使用高河道宽度设置。
+Uses the high density setting.	使用高密度设置。
+Uses the high deposits setting.	使用高沉积设置。
+Uses the high depth setting.	使用高深度设置。
+Uses the high detail setting.	使用高细节设置。
+Uses the high flow setting.	使用高水流设置。
+Uses the high material setting.	使用高材质设置。
+Uses the high power setting.	使用高强度设置。
+Uses the high removal setting.	使用高移除设置。
+Uses the high scale setting.	使用高尺度设置。
+Uses the high shape setting.	使用高形状设置。
+Uses the high strength setting.	使用高强度设置。
+Uses the highest listed processing quality.	使用所列最高处理质量。
+Uses the highway texture preset.	使用公路纹理预设。
+Uses the insert combination mode.	使用插入组合模式。
+Uses the integrated height and slope mask controls.	使用集成的高度与坡度遮罩控制。
+Uses the jungle water palette.	使用丛林水体色板。
+Uses the low bulk setting.	使用低体量设置。
+Uses the low channeldepth setting.	使用低河道深度设置。
+Uses the low channelwidth setting.	使用低河道宽度设置。
+Uses the low density setting.	使用低密度设置。
+Uses the low deposits setting.	使用低沉积设置。
+Uses the low depth setting.	使用低深度设置。
+Uses the low detail setting.	使用低细节设置。
+Uses the low flow setting.	使用低水流设置。
+Uses the low material setting.	使用低材质设置。
+Uses the low power setting.	使用低强度设置。
+Uses the low removal setting.	使用低移除设置。
+Uses the low scale setting.	使用低尺度设置。
+Uses the low shape setting.	使用低形状设置。
+Uses the low strength setting.	使用低强度设置。
+Uses the medium bulk setting.	使用中等体量设置。
+Uses the medium channeldepth setting.	使用中等河道深度设置。
+Uses the medium channelwidth setting.	使用中等河道宽度设置。
+Uses the medium density setting.	使用中等密度设置。
+Uses the medium deposits setting.	使用中等沉积设置。
+Uses the medium depth setting.	使用中等深度设置。
+Uses the medium detail setting.	使用中等细节设置。
+Uses the medium flow setting.	使用中等水流设置。
+Uses the medium material setting.	使用中等材质设置。
+Uses the medium power setting.	使用中等强度设置。
+Uses the medium removal setting.	使用中等移除设置。
+Uses the medium scale setting.	使用中等尺度设置。
+Uses the medium shape setting.	使用中等形状设置。
+Uses the medium strength setting.	使用中等强度设置。
+Uses the muddy water palette.	使用泥水色板。
+Uses the murky water palette.	使用浑浊水体色板。
+Uses the newer mountain range style.	使用新版山脉样式。
+Uses the north direction.	使用北方向。
+Uses the oasis water palette.	使用绿洲水体色板。
+Uses the ocean blue water palette.	使用大洋水体色板（蓝）。
+Uses the ocean green water palette.	使用大洋水体色板（绿）。
+Uses the preserving wear mode.	使用保留磨损模式。
+Uses the red channel as the grayscale value.	使用红色通道作为灰度值。
+Uses the road texture preset.	使用道路纹理预设。
+Uses the second erosion family.	使用第二种侵蚀类别。
+Uses the second marking preset.	使用第二种标线预设。
+Uses the second natural color style.	使用第二种自然颜色样式。
+Uses the shape guide.	使用形状引导。
+Uses the simple lake controls.	使用简单湖泊控制。
+Uses the simple warp.	使用简单扭曲。
+Uses the south direction.	使用南方向。
+Uses the space guide.	使用空间引导。
+Uses the specified custom destination color space.	使用指定的自定义目标色彩空间。
+Uses the specified solid color.	使用指定的纯色。
+Uses the spin style.	使用旋转样式。
+Uses the standard gradient mapping.	使用标准渐变映射。
+Uses the standard peak selection range.	使用标准峰顶选择范围。
+Uses the stretch style.	使用拉伸样式。
+Uses the swirl mode.	使用漩涡模式。
+Uses the third natural color style.	使用第三种自然颜色样式。
+Uses the top-left UV origin.	使用左上角 UV 原点。
+Uses the transpose combination mode.	使用转置组合模式。
+Uses the ultra bulk setting.	使用极高体量设置。
+Uses the ultra channeldepth setting.	使用极高河道深度设置。
+Uses the ultra channelwidth setting.	使用极高河道宽度设置。
+Uses the ultra density setting.	使用极高密度设置。
+Uses the ultra deposits setting.	使用极高沉积设置。
+Uses the ultra depth setting.	使用极高深度设置。
+Uses the ultra detail setting.	使用极高细节设置。
+Uses the ultra flow setting.	使用极高水流设置。
+Uses the ultra material setting.	使用极高材质设置。
+Uses the ultra power setting.	使用极高强度设置。
+Uses the ultra removal setting.	使用极高移除设置。
+Uses the ultra scale setting.	使用极高尺度设置。
+Uses the ultra shape setting.	使用极高形状设置。
+Uses the ultra strength setting.	使用极高强度设置。
+Uses the uniform canopy shape.	使用均匀树冠形状。
+Uses the west direction.	使用西方向。
+Uses the whorl mode.	使用涡纹模式。
+Uses version 1 of thermal erosion.	使用第 1 版热侵蚀。
+Uses version 2 of thermal erosion.	使用第 2 版热侵蚀。

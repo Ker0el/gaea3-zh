@@ -1,0 +1,11 @@
+# 静态扫描补充词条（2026-10-31）
+# 这些是运行时整段/拼接显示、但词典里只有合并变体或完全缺失的句子
+
+Output size will be=输出尺寸将为
+Add additional ports to connect to masks or color maps.=可添加更多端口来接入遮罩或色彩贴图。
+To generate Tangent-space normal maps, check "General Normal Map".=要生成切线空间法线贴图，请勾选「General Normal Map」。
+NOTE: The heightfield should always be the primary input. You can drop a connection on the middle of a node to add additional ports.=注意：高度场应始终作为主输入。可以把连线拖到节点中部来添加额外的输入端口。
+This will prefix 'T_' in front of masks and textures and 'H_' in front of the heightfield.=会在遮罩与纹理前加 'T_' 前缀，在高度场前加 'H_' 前缀。
+Unreal Friendly Naming:=Unreal 友好命名：
+NOTE: TextureBaker works with Tris and Adaptive output, but not quads.=注意：纹理烘焙支持三角形与自适应输出，但不支持四边形。
+For more information, see Help in the Node menu.=更多信息请见「节点」菜单里的帮助。

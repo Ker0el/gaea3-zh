@@ -1,0 +1,21 @@
+# 构建产物
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+
+# 备份文件
+*.bak-*
+installer/installer.iss.keep
+
+# 安装包输出（发布到 Releases，不入库）
+installer/dist/
+
+# 运行时/调试产物
+*.log
+installer/payload/GaeaZh-dict/lang.txt
+installer/payload/GaeaZh-dict/untranslated.txt
+installer/payload/GaeaZh-dict/menu_dump.txt
+installer/payload/GaeaZh-dict/native-windows.txt
+installer/payload/GaeaZh-dict/native-strings.txt
