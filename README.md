@@ -31,7 +31,6 @@
 - 节点说明（`Help.json`）与节点属性提示、命令面板、各类对话框、原生文件对话框标题/按钮。
 - 运行时动态拼接文本：通过格式模板（`{0}` / `{0:fmt}`，如 `Real scale {0}m/px\nHeight-Scale Ratio: {1}`、`Undo: {0}`）翻译。
 - 词典共 **8793 条**（旧 Gaea 2 词条 + Gaea 3 新增 `13_g3_nodes` / `14_g3_help` / `15_g3_ui` / `16_g3_dynamic`），格式模板 **105 条**。
-- 核心汉化与署名相关方法使用 VMProtect Ultimate v3.12 做了 mutation / virtualization / ultra 保护。
 
 ## 卸载
 
@@ -41,20 +40,18 @@
 ## 已知限制
 
 - 补丁是显示层翻译：极少数由 Gaea 运行时临时拼接、未进词典/未命中模板的文本可能仍为英文。
-- 受保护后的 `GaeaZh.dll` 内嵌虚拟机代码，体积约 7.5 MB；部分杀毒软件可能对加壳程序误报。
-- VMProtect 只能提高修改门槛，无法保证绝对不可破解。
 
 ## 源码结构
 
 ```
 StartupHook.cs                 启动钩子主体（词典加载、格式模板、WPF 可视化树翻译、菜单/快捷键/署名 UI）
-ZombieWindowGuard.cs           僵尸窗口防护（反射调用 0Harmony，避免受保护 DLL 在启动钩子前解析依赖）
+ZombieWindowGuard.cs           僵尸窗口防护（反射调用 0Harmony，避免 DLL 在启动钩子初始化前提前解析 0Harmony 依赖）
 NativeDialogWatcher.cs         原生窗口探测
 GaeaZh.csproj                  钩子工程（net8.0-windows，WPF）
 Properties/AssemblyInfo.cs     程序集信息
 installer/installer.iss        Inno Setup 安装包脚本（Gaea 3 中文化 v1.0.0）
 installer/readme_preview.txt   安装向导说明页
-installer/payload/             安装包载荷：启动器、受保护钩子、原生挂钩、词典、说明
+installer/payload/             安装包载荷：启动器、钩子 DLL、原生挂钩、词典、说明
 installer/payload/GaeaZh-dict/ 词条文件（英文<TAB>中文）
 ```
 
@@ -65,16 +62,14 @@ installer/payload/GaeaZh-dict/ 词条文件（英文<TAB>中文）
 
 ## 构建
 
-环境：Windows、.NET 8 SDK（`dotnet`）、Inno Setup 6（`ISCC.exe`）、VMProtect Ultimate v3.12（可选，重新加壳用）。
+环境：Windows、.NET 8 SDK（`dotnet`）、Inno Setup 6（`ISCC.exe`）。
 
 ```powershell
 # 1. 编译钩子（输出 bin\Release\net8.0-windows\GaeaZh.dll）
 dotnet build -c Release
 
-# 2. 重新用 VMProtect 加壳（保护标记写在 StartupHook.cs 的 Obfuscation 特性里）
-#    VMProtect 输入目录需要同时放 0Harmony.dll
-VMProtect_Con.exe GaeaZh.dll GaeaZh.vmp.dll
-Copy-Item GaeaZh.vmp.dll installer\payload\GaeaZh.dll -Force
+# 2. 替换安装包载荷里的钩子 DLL
+Copy-Item bin\Release\net8.0-windows\GaeaZh.dll installer\payload\GaeaZh.dll -Force
 
 # 3. 编译安装包（输出 installer\dist\Gaea3-zh-CN-Setup_v1.0.0.exe）
 ISCC.exe installer\installer.iss
