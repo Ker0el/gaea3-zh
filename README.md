@@ -82,9 +82,3 @@ ISCC.exe installer\installer.iss
 译文与补丁以 **CC BY-SA 4.0** 发布（署名 + 相同方式共享），全文见 [LICENSE](LICENSE)；
 来源与权利归属见 [NOTICE.md](NOTICE.md)。
 
-## 声明
-
-- 本汉化补丁为无偿公益汉化，完全免费分享，禁止任何形式的售卖。
-- 如果你是付费购买的，请及时联系卖家申请退款。
-- B 站：<https://space.bilibili.com/177308205>
-- Gaea 版权归 QuadSpinner 所有，请支持正版。
